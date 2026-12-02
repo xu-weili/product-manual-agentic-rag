@@ -1,0 +1,35 @@
+# 本地密钥，保留可公开的配置模板。
+.env
+.env.*
+**/.env
+**/.env.*
+!**/.env.example
+
+# Python 和编辑器运行产物。
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+.pytest_cache/
+.vscode/
+
+# 本地模型、文档产物、知识库和调试记录。
+models/
+qdrant_db/
+parent_store/
+markdown_docs/
+sparse_stats.json*
+logs/
+notebooks/outputs/
+*.pdf
+*.PDF
+
+# 模型工作台控制记录不属于业务代码。
+.model-desk/
+
+*.log
+backups/
+diagnostics/
+.artifacts/
+.codex/
+.tmp/

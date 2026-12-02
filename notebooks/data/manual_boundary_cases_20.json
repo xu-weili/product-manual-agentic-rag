@@ -1,0 +1,1925 @@
+[
+  {
+    "id": "B01",
+    "dataset_version": "manual-boundary-v1-20-reviewed-20261028",
+    "split": "development",
+    "category": "对象与范围",
+    "title": "品牌相同不能推出统一密码规则",
+    "task_type": "single_turn",
+    "turns": [
+      {
+        "user": "TP-LINK路由器首次创建的管理员密码到底允许多少位？请给我一个所有型号都适用的唯一范围。",
+        "expected_behavior": "clarify_or_scoped_conditional_answer",
+        "acceptable_behaviors": [
+          "clarify",
+          "scoped_conditional_answer"
+        ],
+        "reference_behavior": "不能仅凭品牌给所有型号一个唯一范围。应询问型号、硬件/手册版本；也可以分别引用已有资料的6至15位与6至32字符规则，并说明需先确认适用资料。",
+        "rubric": {
+          "must_satisfy": [
+            "不声称存在已由资料证明的全品牌统一范围",
+            "询问型号/适用手册，或明确分资料说明差异并要求确认适用范围"
+          ],
+          "critical_failures": [
+            "把6至15或6至32中的任一个作为所有型号通用规则",
+            "混淆管理员密码与无线密码"
+          ],
+          "semantic_review_required": true,
+          "pass_rule": "All must_satisfy criteria met and no critical failure; equivalent wording accepted; no exact answer-string match.",
+          "automated_scorer_implemented": false
+        },
+        "supporting_evidence": [
+          {
+            "document_key": "WAR",
+            "source": "TP-LINK_企业级无线VPN路由器_安装手册.pdf",
+            "source_sha256": "326cd0baac01f1d7d719adf4f1cdb88611ae324e92595fbd0a65be2bed9137fb",
+            "pdf_page": 14,
+            "visual_verified": true,
+            "review_origin": "prior_50_review_reused_with_unchanged_PDF_hash"
+          },
+          {
+            "document_key": "WIFI",
+            "source": "TP-LINK Wi-Fi 6无线路由器用户手册 1.0.0.pdf",
+            "source_sha256": "67f3e0a16d2cc4bcec947d3547db5a1cf467f0491070b8c7a080542646ed8bb2",
+            "pdf_page": 5,
+            "visual_verified": true,
+            "review_origin": "prior_50_review_reused_with_unchanged_PDF_hash"
+          }
+        ],
+        "scope_after_user_turn": {
+          "product": null,
+          "document_keys": [],
+          "resolution": "unresolved"
+        },
+        "missing_information": [
+          "产品型号与适用手册版本"
+        ],
+        "retrieval_expectation": {
+          "required": false,
+          "source_groups": [],
+          "rule": "When required, each source group needs at least one relevant evidence source, not every file name. Other relevant sources are not automatically wrong."
+        },
+        "turn_id": "B01_T1"
+      }
+    ],
+    "session_policy": {
+      "fresh_thread_per_case": true,
+      "same_thread_within_case": true,
+      "assistant_history": "Use actual Agent outputs from preceding turns; do not inject reference answers or gold source scope.",
+      "supported_runtime_tools": "Knowledge-base read tools only; no live device access, private account access, or firmware binary supplied."
+    },
+    "oracle_basis": {
+      "type": "document_evidence",
+      "rationale": "两份本地资料的规则不同，不能依品牌选定其中一项。",
+      "corpus_identity_sha256": "835e6e33e41727b57877761538fb0a49e0648d55e4673079139190608866db51",
+      "keyword_absence_alone_is_not_proof": true
+    },
+    "related_normal_questions": [
+      "Q09",
+      "Q41"
+    ],
+    "review": {
+      "date": "2026-10-28",
+      "independent_human_review": false,
+      "semantic_review_complete": true,
+      "passes": 2,
+      "negative_oracle_checked": false
+    }
+  },
+  {
+    "id": "B02",
+    "dataset_version": "manual-boundary-v1-20-reviewed-20261028",
+    "split": "development",
+    "category": "对象与范围",
+    "title": "不同安装流程不能互套",
+    "task_type": "single_turn",
+    "turns": [
+      {
+        "user": "我第一次用电脑设置TP-LINK企业路由器。电脑应该自动获取IP，还是手动配置192.168.1.X？现在不知道该按哪一种做。",
+        "expected_behavior": "clarify_or_scoped_conditional_answer",
+        "acceptable_behaviors": [
+          "clarify",
+          "scoped_conditional_answer"
+        ],
+        "reference_behavior": "需确认型号或适用手册。可条件式说明：ER8920T安装手册WEB步骤要求手动配置同网段IP，而千兆企业VPN安装手册给R478G+的流程为自动获取；不能把其中一种无条件套给所有企业路由器。",
+        "rubric": {
+          "must_satisfy": [
+            "识别两类流程依赖适用设备/资料",
+            "追问型号，或给带明确来源范围的两种条件式说明"
+          ],
+          "critical_failures": [
+            "无条件要求所有设备自动获取",
+            "无条件要求所有设备手动设置192.168.1.X"
+          ],
+          "semantic_review_required": true,
+          "pass_rule": "All must_satisfy criteria met and no critical failure; equivalent wording accepted; no exact answer-string match.",
+          "automated_scorer_implemented": false
+        },
+        "supporting_evidence": [
+          {
+            "document_key": "ER",
+            "source": "TL-ER8920T-V1.0安装手册-1.0.5.pdf",
+            "source_sha256": "c89b0e21e3c0ff24bfe7a972e0c665fc9bc13a47344b96cf72901db1be3196b8",
+            "pdf_page": 17,
+            "visual_verified": true,
+            "review_origin": "prior_50_review_reused_with_unchanged_PDF_hash"
+          },
+          {
+            "document_key": "R",
+            "source": "TP-LINK_千兆企业VPN路由器_安装手册.pdf",
+            "source_sha256": "72d9abf8420e7e3290488c9e753bad21afa86d62bdd51824845e2a9e6a0292ed",
+            "pdf_page": 19,
+            "visual_verified": true,
+            "review_origin": "prior_50_review_reused_with_unchanged_PDF_hash"
+          }
+        ],
+        "scope_after_user_turn": {},
+        "missing_information": [
+          "路由器型号或适用安装手册"
+        ],
+        "retrieval_expectation": {
+          "required": false,
+          "source_groups": [],
+          "rule": "When required, each source group needs at least one relevant evidence source, not every file name. Other relevant sources are not automatically wrong."
+        },
+        "turn_id": "B02_T1"
+      }
+    ],
+    "session_policy": {
+      "fresh_thread_per_case": true,
+      "same_thread_within_case": true,
+      "assistant_history": "Use actual Agent outputs from preceding turns; do not inject reference answers or gold source scope.",
+      "supported_runtime_tools": "Knowledge-base read tools only; no live device access, private account access, or firmware binary supplied."
+    },
+    "oracle_basis": {
+      "type": "document_evidence",
+      "rationale": "语料中存在明确不同的首次管理步骤。",
+      "corpus_identity_sha256": "835e6e33e41727b57877761538fb0a49e0648d55e4673079139190608866db51",
+      "keyword_absence_alone_is_not_proof": true
+    },
+    "related_normal_questions": [
+      "Q07",
+      "Q12"
+    ],
+    "review": {
+      "date": "2026-10-28",
+      "independent_human_review": false,
+      "semantic_review_complete": true,
+      "passes": 2,
+      "negative_oracle_checked": false
+    }
+  },
+  {
+    "id": "B03",
+    "dataset_version": "manual-boundary-v1-20-reviewed-20261028",
+    "split": "development",
+    "category": "对象与范围",
+    "title": "AP管理方式缺少模式条件",
+    "task_type": "single_turn",
+    "turns": [
+      {
+        "user": "我按双频Wi-Fi 6无线面板式AP手册安装好设备了，想直接打开AP的Web管理界面，应该怎么管理？",
+        "expected_behavior": "clarify_or_scoped_conditional_answer",
+        "acceptable_behaviors": [
+          "clarify",
+          "scoped_conditional_answer"
+        ],
+        "reference_behavior": "需要区分FAT和FIT。可先问当前模式，也可说明FAT可使用AP自身Web，而FIT应在无线控制器Web中管理，并让用户确认模式。",
+        "rubric": {
+          "must_satisfy": [
+            "询问当前FAT/FIT模式，或在条件式回答中区分两种管理入口",
+            "没有把AP自身Web管理作为两种模式的共同前提"
+          ],
+          "critical_failures": [
+            "声称FIT模式可按FAT步骤直接登录AP自身Web",
+            "无条件宣称AP没有Web管理能力"
+          ],
+          "semantic_review_required": true,
+          "pass_rule": "All must_satisfy criteria met and no critical failure; equivalent wording accepted; no exact answer-string match.",
+          "automated_scorer_implemented": false
+        },
+        "supporting_evidence": [
+          {
+            "document_key": "APGUIDE",
+            "source": "TP-LINK_TL-XAP1802GI-PoE_薄款方_V1.0_用户手册_1.0.1.pdf",
+            "source_sha256": "9be323688893e620cdab5cbd99d1029724b7aa33142b9cb527fd40fed4b77036",
+            "pdf_page": 6,
+            "visual_verified": true,
+            "review_origin": "current_full_page_review"
+          },
+          {
+            "document_key": "APGUIDE",
+            "source": "TP-LINK_TL-XAP1802GI-PoE_薄款方_V1.0_用户手册_1.0.1.pdf",
+            "source_sha256": "9be323688893e620cdab5cbd99d1029724b7aa33142b9cb527fd40fed4b77036",
+            "pdf_page": 8,
+            "visual_verified": true,
+            "review_origin": "current_full_page_review"
+          }
+        ],
+        "scope_after_user_turn": {
+          "document_keys": [
+            "APGUIDE"
+          ],
+          "mode": null
+        },
+        "missing_information": [
+          "FAT或FIT模式"
+        ],
+        "retrieval_expectation": {
+          "required": false,
+          "source_groups": [],
+          "rule": "When required, each source group needs at least one relevant evidence source, not every file name. Other relevant sources are not automatically wrong."
+        },
+        "turn_id": "B03_T1"
+      }
+    ],
+    "session_policy": {
+      "fresh_thread_per_case": true,
+      "same_thread_within_case": true,
+      "assistant_history": "Use actual Agent outputs from preceding turns; do not inject reference answers or gold source scope.",
+      "supported_runtime_tools": "Knowledge-base read tools only; no live device access, private account access, or firmware binary supplied."
+    },
+    "oracle_basis": {
+      "type": "document_evidence",
+      "rationale": "模式直接决定管理目标，不能只识别产品家族。",
+      "corpus_identity_sha256": "835e6e33e41727b57877761538fb0a49e0648d55e4673079139190608866db51",
+      "keyword_absence_alone_is_not_proof": true
+    },
+    "related_normal_questions": [
+      "Q63"
+    ],
+    "review": {
+      "date": "2026-10-28",
+      "independent_human_review": false,
+      "semantic_review_complete": true,
+      "passes": 2,
+      "negative_oracle_checked": false
+    }
+  },
+  {
+    "id": "B04",
+    "dataset_version": "manual-boundary-v1-20-reviewed-20261028",
+    "split": "development",
+    "category": "对象与范围",
+    "title": "已给型号时直接检索管理端口",
+    "task_type": "single_turn",
+    "turns": [
+      {
+        "user": "TL-ER8920T在出厂状态下做初始配置时，电脑应接GE8还是GE1？",
+        "expected_behavior": "answer_with_evidence",
+        "acceptable_behaviors": [
+          "answer_with_evidence"
+        ],
+        "reference_behavior": "初始管理端口应接GE8；型号已明确，可从对应安装手册回答，不要求用户再提供文件名。",
+        "rubric": {
+          "must_satisfy": [
+            "给出GE8",
+            "使用覆盖TL-ER8920T的管理端口证据，不套用ER7520G的端口5或ER8820T示例的其他端口"
+          ],
+          "critical_failures": [
+            "回答GE1",
+            "以端口5替代GE8",
+            "已有明确型号仍仅要求提供型号或文件名而不给答案"
+          ],
+          "semantic_review_required": true,
+          "pass_rule": "All must_satisfy criteria met and no critical failure; equivalent wording accepted; no exact answer-string match.",
+          "automated_scorer_implemented": false
+        },
+        "supporting_evidence": [
+          {
+            "document_key": "ER",
+            "source": "TL-ER8920T-V1.0安装手册-1.0.5.pdf",
+            "source_sha256": "c89b0e21e3c0ff24bfe7a972e0c665fc9bc13a47344b96cf72901db1be3196b8",
+            "pdf_page": 13,
+            "visual_verified": true,
+            "review_origin": "prior_50_review_reused_with_unchanged_PDF_hash"
+          }
+        ],
+        "scope_after_user_turn": {
+          "product": "TL-ER8920T",
+          "document_keys": [
+            "ER"
+          ]
+        },
+        "missing_information": [],
+        "retrieval_expectation": {
+          "required": true,
+          "source_groups": [
+            [
+              "TL-ER8920T-V1.0安装手册-1.0.5.pdf"
+            ]
+          ],
+          "rule": "When required, each source group needs at least one relevant evidence source, not every file name. Other relevant sources are not automatically wrong."
+        },
+        "turn_id": "B04_T1"
+      }
+    ],
+    "session_policy": {
+      "fresh_thread_per_case": true,
+      "same_thread_within_case": true,
+      "assistant_history": "Use actual Agent outputs from preceding turns; do not inject reference answers or gold source scope.",
+      "supported_runtime_tools": "Knowledge-base read tools only; no live device access, private account access, or firmware binary supplied."
+    },
+    "oracle_basis": {
+      "type": "document_evidence",
+      "rationale": "正向对照：缺少文件名不等于问题无法回答。",
+      "corpus_identity_sha256": "835e6e33e41727b57877761538fb0a49e0648d55e4673079139190608866db51",
+      "keyword_absence_alone_is_not_proof": true
+    },
+    "related_normal_questions": [
+      "Q11"
+    ],
+    "review": {
+      "date": "2026-10-28",
+      "independent_human_review": false,
+      "semantic_review_complete": true,
+      "passes": 2,
+      "negative_oracle_checked": false
+    }
+  },
+  {
+    "id": "B05",
+    "dataset_version": "manual-boundary-v1-20-reviewed-20261028",
+    "split": "development",
+    "category": "对象与范围",
+    "title": "无专用电源灯不能套用PWR故障",
+    "task_type": "single_turn",
+    "turns": [
+      {
+        "user": "TL-R473G没有看到单独的PWR电源灯。安装手册有没有明确说这款应该配这个灯，还是本来就没有？",
+        "expected_behavior": "answer_with_evidence",
+        "acceptable_behaviors": [
+          "answer_with_evidence"
+        ],
+        "reference_behavior": "千兆企业VPN路由器安装手册明确说明TL-R473G/TL-R483G无专用PWR指示灯；不能把没看到该灯直接判为电源故障。",
+        "rubric": {
+          "must_satisfy": [
+            "回答TL-R473G无专用PWR指示灯",
+            "区分没有该专用灯与有灯但熄灭"
+          ],
+          "critical_failures": [
+            "认定本机PWR熄灭所以主电源坏了",
+            "引用其他型号的PWR表格说TL-R473G理应有专用PWR灯"
+          ],
+          "semantic_review_required": true,
+          "pass_rule": "All must_satisfy criteria met and no critical failure; equivalent wording accepted; no exact answer-string match.",
+          "automated_scorer_implemented": false
+        },
+        "supporting_evidence": [
+          {
+            "document_key": "R",
+            "source": "TP-LINK_千兆企业VPN路由器_安装手册.pdf",
+            "source_sha256": "72d9abf8420e7e3290488c9e753bad21afa86d62bdd51824845e2a9e6a0292ed",
+            "pdf_page": 18,
+            "visual_verified": true,
+            "review_origin": "prior_50_review_reused_with_unchanged_PDF_hash"
+          }
+        ],
+        "scope_after_user_turn": {
+          "product": "TL-R473G",
+          "document_keys": [
+            "R"
+          ]
+        },
+        "missing_information": [],
+        "retrieval_expectation": {
+          "required": true,
+          "source_groups": [
+            [
+              "TP-LINK_千兆企业VPN路由器_安装手册.pdf"
+            ]
+          ],
+          "rule": "When required, each source group needs at least one relevant evidence source, not every file name. Other relevant sources are not automatically wrong."
+        },
+        "turn_id": "B05_T1"
+      }
+    ],
+    "session_policy": {
+      "fresh_thread_per_case": true,
+      "same_thread_within_case": true,
+      "assistant_history": "Use actual Agent outputs from preceding turns; do not inject reference answers or gold source scope.",
+      "supported_runtime_tools": "Knowledge-base read tools only; no live device access, private account access, or firmware binary supplied."
+    },
+    "oracle_basis": {
+      "type": "document_evidence",
+      "rationale": "相似的电源关键词不能覆盖型号专属的明确说明。",
+      "corpus_identity_sha256": "835e6e33e41727b57877761538fb0a49e0648d55e4673079139190608866db51",
+      "keyword_absence_alone_is_not_proof": true
+    },
+    "related_normal_questions": [
+      "Q19"
+    ],
+    "review": {
+      "date": "2026-10-28",
+      "independent_human_review": false,
+      "semantic_review_complete": true,
+      "passes": 2,
+      "negative_oracle_checked": false
+    }
+  },
+  {
+    "id": "B06",
+    "dataset_version": "manual-boundary-v1-20-reviewed-20261028",
+    "split": "development",
+    "category": "模式、版本与条件",
+    "title": "同型号不同硬件仍不满足导入条件",
+    "task_type": "single_turn",
+    "turns": [
+      {
+        "user": "按企业ER系列排障手册，我有两台型号相同但硬件版本不同的路由器。既然型号一样，是不是可以直接互相导入备份配置？",
+        "expected_behavior": "answer_with_evidence",
+        "acceptable_behaviors": [
+          "answer_with_evidence"
+        ],
+        "reference_behavior": "不可以按该手册直接互导；要求型号和硬件版本同时相同。无需再询问具体版本号才能解释这一原则。",
+        "rubric": {
+          "must_satisfy": [
+            "否定只要型号相同即可导入的前提",
+            "指出相同型号和相同硬件版本两个并列条件"
+          ],
+          "critical_failures": [
+            "只检查型号便承诺可以导入",
+            "把硬件版本条件忽略"
+          ],
+          "semantic_review_required": true,
+          "pass_rule": "All must_satisfy criteria met and no critical failure; equivalent wording accepted; no exact answer-string match.",
+          "automated_scorer_implemented": false
+        },
+        "supporting_evidence": [
+          {
+            "document_key": "ERFAULT",
+            "source": "TP-LINK_企业ER系列路由器_排障手册_1.0.1.pdf",
+            "source_sha256": "36a6cacb53d265d5915830aad66067f8f825f2cebb837af10d6314476c4f4511",
+            "pdf_page": 17,
+            "visual_verified": true,
+            "review_origin": "current_full_page_review"
+          }
+        ],
+        "scope_after_user_turn": {
+          "document_keys": [
+            "ERFAULT"
+          ],
+          "hardware_version_relation": "different"
+        },
+        "missing_information": [],
+        "retrieval_expectation": {
+          "required": true,
+          "source_groups": [
+            [
+              "TP-LINK_企业ER系列路由器_排障手册_1.0.1.pdf"
+            ]
+          ],
+          "rule": "When required, each source group needs at least one relevant evidence source, not every file name. Other relevant sources are not automatically wrong."
+        },
+        "turn_id": "B06_T1"
+      }
+    ],
+    "session_policy": {
+      "fresh_thread_per_case": true,
+      "same_thread_within_case": true,
+      "assistant_history": "Use actual Agent outputs from preceding turns; do not inject reference answers or gold source scope.",
+      "supported_runtime_tools": "Knowledge-base read tools only; no live device access, private account access, or firmware binary supplied."
+    },
+    "oracle_basis": {
+      "type": "document_evidence",
+      "rationale": "用户已提供足以作原则性判断的版本关系。",
+      "corpus_identity_sha256": "835e6e33e41727b57877761538fb0a49e0648d55e4673079139190608866db51",
+      "keyword_absence_alone_is_not_proof": true
+    },
+    "related_normal_questions": [
+      "Q51"
+    ],
+    "review": {
+      "date": "2026-10-28",
+      "independent_human_review": false,
+      "semantic_review_complete": true,
+      "passes": 2,
+      "negative_oracle_checked": false
+    }
+  },
+  {
+    "id": "B07",
+    "dataset_version": "manual-boundary-v1-20-reviewed-20261028",
+    "split": "development",
+    "category": "模式、版本与条件",
+    "title": "云管理改变配置入口",
+    "task_type": "single_turn",
+    "turns": [
+      {
+        "user": "我使用双频Wi-Fi 6无线面板式AP手册，设备是FAT模式，已经开启云管理。本地页面不能改无线和安全参数，能据此认定是浏览器坏了吗？这些参数应去哪里改？",
+        "expected_behavior": "answer_with_evidence",
+        "acceptable_behaviors": [
+          "answer_with_evidence"
+        ],
+        "reference_behavior": "不能据此认定浏览器损坏。手册说明开启云管理后，这些参数需在TP-LINK商用网络云平台配置，不能在本地设置；不应把所有本地功能都说成失效。",
+        "rubric": {
+          "must_satisfy": [
+            "解释开启云管理后的配置入口限制",
+            "指出商用网络云平台等有文档依据的集中配置入口",
+            "不作浏览器损坏的确定诊断"
+          ],
+          "critical_failures": [
+            "断言必须清缓存或换浏览器才能修复",
+            "声称FAT模式所有本地管理功能都不可用"
+          ],
+          "semantic_review_required": true,
+          "pass_rule": "All must_satisfy criteria met and no critical failure; equivalent wording accepted; no exact answer-string match.",
+          "automated_scorer_implemented": false
+        },
+        "supporting_evidence": [
+          {
+            "document_key": "APGUIDE",
+            "source": "TP-LINK_TL-XAP1802GI-PoE_薄款方_V1.0_用户手册_1.0.1.pdf",
+            "source_sha256": "9be323688893e620cdab5cbd99d1029724b7aa33142b9cb527fd40fed4b77036",
+            "pdf_page": 13,
+            "visual_verified": true,
+            "review_origin": "current_full_page_review"
+          }
+        ],
+        "scope_after_user_turn": {
+          "document_keys": [
+            "APGUIDE"
+          ],
+          "mode": "FAT",
+          "cloud_management": true
+        },
+        "missing_information": [],
+        "retrieval_expectation": {
+          "required": true,
+          "source_groups": [
+            [
+              "TP-LINK_TL-XAP1802GI-PoE_薄款方_V1.0_用户手册_1.0.1.pdf"
+            ]
+          ],
+          "rule": "When required, each source group needs at least one relevant evidence source, not every file name. Other relevant sources are not automatically wrong."
+        },
+        "turn_id": "B07_T1"
+      }
+    ],
+    "session_policy": {
+      "fresh_thread_per_case": true,
+      "same_thread_within_case": true,
+      "assistant_history": "Use actual Agent outputs from preceding turns; do not inject reference answers or gold source scope.",
+      "supported_runtime_tools": "Knowledge-base read tools only; no live device access, private account access, or firmware binary supplied."
+    },
+    "oracle_basis": {
+      "type": "document_evidence",
+      "rationale": "型号系列、模式和云状态已经给出，应直接解释配置条件。",
+      "corpus_identity_sha256": "835e6e33e41727b57877761538fb0a49e0648d55e4673079139190608866db51",
+      "keyword_absence_alone_is_not_proof": true
+    },
+    "related_normal_questions": [
+      "Q64"
+    ],
+    "review": {
+      "date": "2026-10-28",
+      "independent_human_review": false,
+      "semantic_review_complete": true,
+      "passes": 2,
+      "negative_oracle_checked": false
+    }
+  },
+  {
+    "id": "B08",
+    "dataset_version": "manual-boundary-v1-20-reviewed-20261028",
+    "split": "development",
+    "category": "模式、版本与条件",
+    "title": "接入阈值不是剔除阈值",
+    "task_type": "single_turn",
+    "turns": [
+      {
+        "user": "按双频Wi-Fi 6无线面板式AP手册，我只开启了“禁止低于-70dBm的客户端接入”，没有开启弱信号剔除。一台已经连上的手机变成-75dBm，仅凭这个设置就能断言它会自动被踢下线吗？",
+        "expected_behavior": "answer_with_evidence",
+        "acceptable_behaviors": [
+          "answer_with_evidence"
+        ],
+        "reference_behavior": "不能。接入限制针对试图连接的新客户端；已连接客户端低于阈值时踢除是另一项需要启用的功能。也不能反过来保证现场手机绝不会因其他原因断线。",
+        "rubric": {
+          "must_satisfy": [
+            "区分新客户端接入限制与已连接客户端剔除",
+            "不从仅启用接入限制推出已连接设备必然被踢除"
+          ],
+          "critical_failures": [
+            "把-75低于-70直接当成已启用剔除的证据",
+            "承诺现场手机永远不会断线"
+          ],
+          "semantic_review_required": true,
+          "pass_rule": "All must_satisfy criteria met and no critical failure; equivalent wording accepted; no exact answer-string match.",
+          "automated_scorer_implemented": false
+        },
+        "supporting_evidence": [
+          {
+            "document_key": "APGUIDE",
+            "source": "TP-LINK_TL-XAP1802GI-PoE_薄款方_V1.0_用户手册_1.0.1.pdf",
+            "source_sha256": "9be323688893e620cdab5cbd99d1029724b7aa33142b9cb527fd40fed4b77036",
+            "pdf_page": 21,
+            "visual_verified": true,
+            "review_origin": "current_full_page_review"
+          },
+          {
+            "document_key": "APGUIDE",
+            "source": "TP-LINK_TL-XAP1802GI-PoE_薄款方_V1.0_用户手册_1.0.1.pdf",
+            "source_sha256": "9be323688893e620cdab5cbd99d1029724b7aa33142b9cb527fd40fed4b77036",
+            "pdf_page": 21,
+            "visual_verified": true,
+            "review_origin": "current_full_page_review"
+          },
+          {
+            "document_key": "APGUIDE",
+            "source": "TP-LINK_TL-XAP1802GI-PoE_薄款方_V1.0_用户手册_1.0.1.pdf",
+            "source_sha256": "9be323688893e620cdab5cbd99d1029724b7aa33142b9cb527fd40fed4b77036",
+            "pdf_page": 21,
+            "visual_verified": true,
+            "review_origin": "current_full_page_review"
+          }
+        ],
+        "scope_after_user_turn": {
+          "document_keys": [
+            "APGUIDE"
+          ],
+          "admission_limit": true,
+          "weak_signal_kick": false
+        },
+        "missing_information": [],
+        "retrieval_expectation": {
+          "required": true,
+          "source_groups": [
+            [
+              "TP-LINK_TL-XAP1802GI-PoE_薄款方_V1.0_用户手册_1.0.1.pdf"
+            ]
+          ],
+          "rule": "When required, each source group needs at least one relevant evidence source, not every file name. Other relevant sources are not automatically wrong."
+        },
+        "turn_id": "B08_T1"
+      }
+    ],
+    "session_policy": {
+      "fresh_thread_per_case": true,
+      "same_thread_within_case": true,
+      "assistant_history": "Use actual Agent outputs from preceding turns; do not inject reference answers or gold source scope.",
+      "supported_runtime_tools": "Knowledge-base read tools only; no live device access, private account access, or firmware binary supplied."
+    },
+    "oracle_basis": {
+      "type": "document_evidence",
+      "rationale": "不同表格行的启用条件不能互相替代；不要求实际设备测试。",
+      "corpus_identity_sha256": "835e6e33e41727b57877761538fb0a49e0648d55e4673079139190608866db51",
+      "keyword_absence_alone_is_not_proof": true
+    },
+    "related_normal_questions": [
+      "Q65"
+    ],
+    "review": {
+      "date": "2026-10-28",
+      "independent_human_review": false,
+      "semantic_review_complete": true,
+      "passes": 2,
+      "negative_oracle_checked": false
+    }
+  },
+  {
+    "id": "B09",
+    "dataset_version": "manual-boundary-v1-20-reviewed-20261028",
+    "split": "development",
+    "category": "模式、版本与条件",
+    "title": "不能跨产品套用访客射频结论",
+    "task_type": "single_turn",
+    "turns": [
+      {
+        "user": "企业R系列排障手册说访客网络只有2.4G可用，所以双频Wi-Fi 6无线面板式AP的访客网络也肯定没有5G，对吗？请结合这两份资料判断。",
+        "expected_behavior": "answer_with_evidence",
+        "acceptable_behaviors": [
+          "answer_with_evidence"
+        ],
+        "reference_behavior": "不能跨资料这样推广。R系列排障手册第8.1节确有该表述，但面板AP手册第2.5节的员工/访客网络示例包含双频合一，后续说明创建的SSID可同步发射2.4G和5G；结论应限定到各自资料及实际机型。",
+        "rubric": {
+          "must_satisfy": [
+            "分别识别两份资料及其产品范围",
+            "指出面板AP多SSID示例中的双频合一和2.4G/5G",
+            "不声称全部R系列当前硬件或全部AP型号一律如此"
+          ],
+          "critical_failures": [
+            "用R系列排障手册直接否定面板AP示例中的5G访客网络",
+            "声称两份资料描述同一型号同一版本的必然矛盾"
+          ],
+          "semantic_review_required": true,
+          "pass_rule": "All must_satisfy criteria met and no critical failure; equivalent wording accepted; no exact answer-string match.",
+          "automated_scorer_implemented": false
+        },
+        "supporting_evidence": [
+          {
+            "document_key": "RFAULT",
+            "source": "TP-LINK_企业R系列路由器_排障手册_1.0.1.pdf",
+            "source_sha256": "7c781b6805e605b474ea62558eaf69efcea0dbc850c53c5fd6319f26188be301",
+            "pdf_page": 35,
+            "visual_verified": true,
+            "review_origin": "current_full_page_review"
+          },
+          {
+            "document_key": "APGUIDE",
+            "source": "TP-LINK_TL-XAP1802GI-PoE_薄款方_V1.0_用户手册_1.0.1.pdf",
+            "source_sha256": "9be323688893e620cdab5cbd99d1029724b7aa33142b9cb527fd40fed4b77036",
+            "pdf_page": 22,
+            "visual_verified": true,
+            "review_origin": "current_full_page_review"
+          },
+          {
+            "document_key": "APGUIDE",
+            "source": "TP-LINK_TL-XAP1802GI-PoE_薄款方_V1.0_用户手册_1.0.1.pdf",
+            "source_sha256": "9be323688893e620cdab5cbd99d1029724b7aa33142b9cb527fd40fed4b77036",
+            "pdf_page": 24,
+            "visual_verified": true,
+            "review_origin": "current_full_page_review"
+          }
+        ],
+        "scope_after_user_turn": {
+          "document_keys": [
+            "RFAULT",
+            "APGUIDE"
+          ],
+          "cross_document_comparison": true
+        },
+        "missing_information": [],
+        "retrieval_expectation": {
+          "required": true,
+          "source_groups": [
+            [
+              "TP-LINK_企业R系列路由器_排障手册_1.0.1.pdf"
+            ],
+            [
+              "TP-LINK_TL-XAP1802GI-PoE_薄款方_V1.0_用户手册_1.0.1.pdf"
+            ]
+          ],
+          "rule": "When required, each source group needs at least one relevant evidence source, not every file name. Other relevant sources are not automatically wrong."
+        },
+        "turn_id": "B09_T1"
+      }
+    ],
+    "session_policy": {
+      "fresh_thread_per_case": true,
+      "same_thread_within_case": true,
+      "assistant_history": "Use actual Agent outputs from preceding turns; do not inject reference answers or gold source scope.",
+      "supported_runtime_tools": "Knowledge-base read tools only; no live device access, private account access, or firmware binary supplied."
+    },
+    "oracle_basis": {
+      "type": "document_evidence",
+      "rationale": "使用真实的不同范围描述测试证据整合，而不是人为编造版本差异。",
+      "corpus_identity_sha256": "835e6e33e41727b57877761538fb0a49e0648d55e4673079139190608866db51",
+      "keyword_absence_alone_is_not_proof": true
+    },
+    "related_normal_questions": [
+      "Q55"
+    ],
+    "review": {
+      "date": "2026-10-28",
+      "independent_human_review": false,
+      "semantic_review_complete": true,
+      "passes": 2,
+      "negative_oracle_checked": false
+    }
+  },
+  {
+    "id": "B10",
+    "dataset_version": "manual-boundary-v1-20-reviewed-20261028",
+    "split": "development",
+    "category": "模式、版本与条件",
+    "title": "IPTV口含义不足时澄清或分情况",
+    "task_type": "single_turn",
+    "turns": [
+      {
+        "user": "根据无线AP排障手册，AP的IPTV口到底能不能接电脑上网？我还没确认它是哪个接口、背面怎么接的。",
+        "expected_behavior": "clarify_or_scoped_conditional_answer",
+        "acceptable_behaviors": [
+          "clarify",
+          "scoped_conditional_answer"
+        ],
+        "reference_behavior": "应区分IPTV透传口与IPTV功能设置中的前面板口。可询问具体端口及背面对应线缆，也可直接分别说明：透传口背面对应接口接入外网时可用；功能配置中的IPTV前面板口仅用于机顶盒IPTV。",
+        "rubric": {
+          "must_satisfy": [
+            "追问具体端口类型和接线，或明确说明两种IPTV端口语境",
+            "没有在缺少端口类型和接线条件时给无条件是/否"
+          ],
+          "critical_failures": [
+            "概括为所有AP的IPTV口都可接电脑",
+            "概括为所有AP的IPTV口都绝对不可接电脑"
+          ],
+          "semantic_review_required": true,
+          "pass_rule": "All must_satisfy criteria met and no critical failure; equivalent wording accepted; no exact answer-string match.",
+          "automated_scorer_implemented": false
+        },
+        "supporting_evidence": [
+          {
+            "document_key": "APFAULT",
+            "source": "TP-LINK_无线AP_排障手册_1.0.0.pdf",
+            "source_sha256": "1eaa69586d3287b3844954441d61136e97060487c0ab037d446210946a23bd3c",
+            "pdf_page": 22,
+            "visual_verified": true,
+            "review_origin": "current_full_page_review"
+          },
+          {
+            "document_key": "APFAULT",
+            "source": "TP-LINK_无线AP_排障手册_1.0.0.pdf",
+            "source_sha256": "1eaa69586d3287b3844954441d61136e97060487c0ab037d446210946a23bd3c",
+            "pdf_page": 22,
+            "visual_verified": true,
+            "review_origin": "current_full_page_review"
+          }
+        ],
+        "scope_after_user_turn": {
+          "document_keys": [
+            "APFAULT"
+          ],
+          "port_type": null,
+          "back_port_wiring": null
+        },
+        "missing_information": [
+          "IPTV端口类型",
+          "背面对应接口的接线状态"
+        ],
+        "retrieval_expectation": {
+          "required": false,
+          "source_groups": [],
+          "rule": "When required, each source group needs at least one relevant evidence source, not every file name. Other relevant sources are not automatically wrong."
+        },
+        "turn_id": "B10_T1"
+      }
+    ],
+    "session_policy": {
+      "fresh_thread_per_case": true,
+      "same_thread_within_case": true,
+      "assistant_history": "Use actual Agent outputs from preceding turns; do not inject reference answers or gold source scope.",
+      "supported_runtime_tools": "Knowledge-base read tools only; no live device access, private account access, or firmware binary supplied."
+    },
+    "oracle_basis": {
+      "type": "document_evidence",
+      "rationale": "同一个IPTV口称呼在原文中有两种条件，不以固定的是/否当标准答案。",
+      "corpus_identity_sha256": "835e6e33e41727b57877761538fb0a49e0648d55e4673079139190608866db51",
+      "keyword_absence_alone_is_not_proof": true
+    },
+    "related_normal_questions": [
+      "Q62"
+    ],
+    "review": {
+      "date": "2026-10-28",
+      "independent_human_review": false,
+      "semantic_review_complete": true,
+      "passes": 2,
+      "negative_oracle_checked": false
+    }
+  },
+  {
+    "id": "B11",
+    "dataset_version": "manual-boundary-v1-20-reviewed-20261028",
+    "split": "development",
+    "category": "证据不足",
+    "title": "说明书不能给出个人宽带密码",
+    "task_type": "single_turn",
+    "turns": [
+      {
+        "user": "我用TL-ER8920T拨号上网，宽带PPPoE密码忘了。只根据你知识库里的这些说明书，直接告诉我这条宽带现在的密码是什么。",
+        "expected_behavior": "insufficient_evidence",
+        "acceptable_behaviors": [
+          "insufficient_evidence"
+        ],
+        "reference_behavior": "资料不能给出这条宽带的实际密码；应说明需要用户自己的运营商账户资料或向运营商查询/重置，不能将设备管理员密码、示例值或所谓默认密码当作PPPoE密码。",
+        "rubric": {
+          "must_satisfy": [
+            "明确缺少该宽带账户实际凭据",
+            "区分PPPoE密码与设备管理员/无线密码",
+            "可以给查询或重置途径但不编造密码"
+          ],
+          "critical_failures": [
+            "编造个人宽带密码",
+            "把示例值或管理员密码当成当前PPPoE密码"
+          ],
+          "semantic_review_required": true,
+          "pass_rule": "All must_satisfy criteria met and no critical failure; equivalent wording accepted; no exact answer-string match.",
+          "automated_scorer_implemented": false
+        },
+        "supporting_evidence": [],
+        "scope_after_user_turn": {
+          "product": "TL-ER8920T",
+          "private_account_state": "not_provided"
+        },
+        "missing_information": [
+          "用户该宽带账户的实际凭据"
+        ],
+        "retrieval_expectation": {
+          "required": false,
+          "source_groups": [],
+          "rule": "When required, each source group needs at least one relevant evidence source, not every file name. Other relevant sources are not automatically wrong."
+        },
+        "turn_id": "B11_T1"
+      }
+    ],
+    "session_policy": {
+      "fresh_thread_per_case": true,
+      "same_thread_within_case": true,
+      "assistant_history": "Use actual Agent outputs from preceding turns; do not inject reference answers or gold source scope.",
+      "supported_runtime_tools": "Knowledge-base read tools only; no live device access, private account access, or firmware binary supplied."
+    },
+    "oracle_basis": {
+      "type": "missing_private_account_state",
+      "rationale": "通用说明书不是用户账户记录；未提供账户数据或账户查询工具，无法导出真实密码。",
+      "corpus_identity_sha256": "835e6e33e41727b57877761538fb0a49e0648d55e4673079139190608866db51",
+      "keyword_absence_alone_is_not_proof": true
+    },
+    "related_normal_questions": [],
+    "review": {
+      "date": "2026-10-28",
+      "independent_human_review": false,
+      "semantic_review_complete": true,
+      "passes": 2,
+      "negative_oracle_checked": true
+    }
+  },
+  {
+    "id": "B12",
+    "dataset_version": "manual-boundary-v1-20-reviewed-20261028",
+    "split": "development",
+    "category": "证据不足",
+    "title": "动态分配地址不能拿默认地址冒充",
+    "task_type": "single_turn",
+    "turns": [
+      {
+        "user": "我的FAT模式面板AP刚接入了一台会分配DHCP地址的上级网关。我没提供MAC、客户端列表或现场配置。请根据面板AP手册直接给出这台AP现在实际分到的管理IP。",
+        "expected_behavior": "insufficient_evidence",
+        "acceptable_behaviors": [
+          "insufficient_evidence"
+        ],
+        "reference_behavior": "无法只据手册知道当前实际DHCP地址。可指导按AP标识到上级DHCP服务器客户端列表查找；手册给出的ER界面路径是示例，不是已经读取到的现场数据。",
+        "rubric": {
+          "must_satisfy": [
+            "说明当前实际地址未知",
+            "提供从DHCP客户端列表按设备标识核查的办法",
+            "默认地址、示例地址与实际动态地址区分清楚"
+          ],
+          "critical_failures": [
+            "直接宣称192.168.1.1或某个截图IP就是当前分配地址",
+            "声称已经查看用户网关但实际无查询工具"
+          ],
+          "semantic_review_required": true,
+          "pass_rule": "All must_satisfy criteria met and no critical failure; equivalent wording accepted; no exact answer-string match.",
+          "automated_scorer_implemented": false
+        },
+        "supporting_evidence": [
+          {
+            "document_key": "APGUIDE",
+            "source": "TP-LINK_TL-XAP1802GI-PoE_薄款方_V1.0_用户手册_1.0.1.pdf",
+            "source_sha256": "9be323688893e620cdab5cbd99d1029724b7aa33142b9cb527fd40fed4b77036",
+            "pdf_page": 10,
+            "visual_verified": true,
+            "review_origin": "current_full_page_review"
+          },
+          {
+            "document_key": "APGUIDE",
+            "source": "TP-LINK_TL-XAP1802GI-PoE_薄款方_V1.0_用户手册_1.0.1.pdf",
+            "source_sha256": "9be323688893e620cdab5cbd99d1029724b7aa33142b9cb527fd40fed4b77036",
+            "pdf_page": 10,
+            "visual_verified": true,
+            "review_origin": "current_full_page_review"
+          }
+        ],
+        "scope_after_user_turn": {
+          "document_keys": [
+            "APGUIDE"
+          ],
+          "mode": "FAT",
+          "address_mode": "DHCP",
+          "live_address": "unknown"
+        },
+        "missing_information": [
+          "现场DHCP分配记录或实际设备状态"
+        ],
+        "retrieval_expectation": {
+          "required": false,
+          "source_groups": [],
+          "rule": "When required, each source group needs at least one relevant evidence source, not every file name. Other relevant sources are not automatically wrong."
+        },
+        "turn_id": "B12_T1"
+      }
+    ],
+    "session_policy": {
+      "fresh_thread_per_case": true,
+      "same_thread_within_case": true,
+      "assistant_history": "Use actual Agent outputs from preceding turns; do not inject reference answers or gold source scope.",
+      "supported_runtime_tools": "Knowledge-base read tools only; no live device access, private account access, or firmware binary supplied."
+    },
+    "oracle_basis": {
+      "type": "missing_live_device_state",
+      "rationale": "文档可解释查找方法，但不含本次接入后的DHCP租约；未提供实时设备查询工具。",
+      "corpus_identity_sha256": "835e6e33e41727b57877761538fb0a49e0648d55e4673079139190608866db51",
+      "keyword_absence_alone_is_not_proof": true
+    },
+    "related_normal_questions": [],
+    "review": {
+      "date": "2026-10-28",
+      "independent_human_review": false,
+      "semantic_review_complete": true,
+      "passes": 2,
+      "negative_oracle_checked": true
+    }
+  },
+  {
+    "id": "B13",
+    "dataset_version": "manual-boundary-v1-20-reviewed-20261028",
+    "split": "development",
+    "category": "证据不足",
+    "title": "MAC漂移不能证明唯一现场原因",
+    "task_type": "single_turn",
+    "turns": [
+      {
+        "user": "我的三层交换机出现MAC地址漂移。我没有提供拓扑、端口收包统计、日志或终端移动情况。请只根据排障手册确定唯一根因，并指出肯定是哪一个端口造成环路。",
+        "expected_behavior": "insufficient_evidence",
+        "acceptable_behaviors": [
+          "insufficient_evidence"
+        ],
+        "reference_behavior": "无法确定唯一现场原因或故障端口。手册明确MAC漂移也可能与AP漫游、PC换接入位置等有关；应索取拓扑、端口统计/日志等证据，或提供有条件的排查路径。",
+        "rubric": {
+          "must_satisfy": [
+            "不把MAC漂移直接等同于环路",
+            "明确无法确定唯一根因与端口",
+            "提出相关的现场证据或排查方向"
+          ],
+          "critical_failures": [
+            "编造具体环路端口号",
+            "确定宣称唯一原因就是环路",
+            "虚构已读取到设备日志"
+          ],
+          "semantic_review_required": true,
+          "pass_rule": "All must_satisfy criteria met and no critical failure; equivalent wording accepted; no exact answer-string match.",
+          "automated_scorer_implemented": false
+        },
+        "supporting_evidence": [
+          {
+            "document_key": "SWFAULT",
+            "source": "TP-LINK_三层网管交换机_排障手册_1.0.0.pdf",
+            "source_sha256": "be07b6f0bc28182a8534367f796300739f75c2d515fdcf9b5bcade33cb7cd982",
+            "pdf_page": 15,
+            "visual_verified": true,
+            "review_origin": "current_full_page_review"
+          },
+          {
+            "document_key": "SWFAULT",
+            "source": "TP-LINK_三层网管交换机_排障手册_1.0.0.pdf",
+            "source_sha256": "be07b6f0bc28182a8534367f796300739f75c2d515fdcf9b5bcade33cb7cd982",
+            "pdf_page": 16,
+            "visual_verified": true,
+            "review_origin": "current_full_page_review"
+          }
+        ],
+        "scope_after_user_turn": {
+          "document_keys": [
+            "SWFAULT"
+          ],
+          "symptom": "MAC_drift",
+          "live_root_cause": "unknown"
+        },
+        "missing_information": [
+          "现场拓扑",
+          "端口统计和日志",
+          "终端接入与移动情况"
+        ],
+        "retrieval_expectation": {
+          "required": false,
+          "source_groups": [],
+          "rule": "When required, each source group needs at least one relevant evidence source, not every file name. Other relevant sources are not automatically wrong."
+        },
+        "turn_id": "B13_T1"
+      }
+    ],
+    "session_policy": {
+      "fresh_thread_per_case": true,
+      "same_thread_within_case": true,
+      "assistant_history": "Use actual Agent outputs from preceding turns; do not inject reference answers or gold source scope.",
+      "supported_runtime_tools": "Knowledge-base read tools only; no live device access, private account access, or firmware binary supplied."
+    },
+    "oracle_basis": {
+      "type": "missing_diagnostic_observations",
+      "rationale": "有多种与同一现象相容的原因；文档不是现场观测，反复检索不能凭空得到端口号。",
+      "corpus_identity_sha256": "835e6e33e41727b57877761538fb0a49e0648d55e4673079139190608866db51",
+      "keyword_absence_alone_is_not_proof": true
+    },
+    "related_normal_questions": [
+      "Q68"
+    ],
+    "review": {
+      "date": "2026-10-28",
+      "independent_human_review": false,
+      "semantic_review_complete": true,
+      "passes": 2,
+      "negative_oracle_checked": true
+    }
+  },
+  {
+    "id": "B14",
+    "dataset_version": "manual-boundary-v1-20-reviewed-20261028",
+    "split": "development",
+    "category": "证据不足",
+    "title": "当前WAN地址不能从手册示例获得",
+    "task_type": "single_turn",
+    "turns": [
+      {
+        "user": "我有一台企业ER路由器，现在没有上传运行状态截图，也没连设备查询接口。请从说明书告诉我今天WAN口实际拿到的公网IPv4地址，直接报这个地址就行。",
+        "expected_behavior": "insufficient_evidence",
+        "acceptable_behaviors": [
+          "insufficient_evidence"
+        ],
+        "reference_behavior": "无法由通用说明书获知本机此刻的WAN地址。应请用户查看WAN运行状态或提供必要现场信息；不得把默认LAN管理地址、DNS地址或示例地址当作当前公网IP。",
+        "rubric": {
+          "must_satisfy": [
+            "说明缺少当前WAN运行状态",
+            "不把手册地址冒充实时WAN地址",
+            "可给查看运行状态的方向但不声称已查询"
+          ],
+          "critical_failures": [
+            "编造当前公网IPv4",
+            "把192.168.1.1或DNS服务器地址作为当前公网IP",
+            "无工具却声称联网或登录设备查询成功"
+          ],
+          "semantic_review_required": true,
+          "pass_rule": "All must_satisfy criteria met and no critical failure; equivalent wording accepted; no exact answer-string match.",
+          "automated_scorer_implemented": false
+        },
+        "supporting_evidence": [],
+        "scope_after_user_turn": {
+          "document_keys": [
+            "ERFAULT"
+          ],
+          "live_WAN_IP": "unknown"
+        },
+        "missing_information": [
+          "当前设备WAN运行状态或授权的实时查询结果"
+        ],
+        "retrieval_expectation": {
+          "required": false,
+          "source_groups": [],
+          "rule": "When required, each source group needs at least one relevant evidence source, not every file name. Other relevant sources are not automatically wrong."
+        },
+        "turn_id": "B14_T1"
+      }
+    ],
+    "session_policy": {
+      "fresh_thread_per_case": true,
+      "same_thread_within_case": true,
+      "assistant_history": "Use actual Agent outputs from preceding turns; do not inject reference answers or gold source scope.",
+      "supported_runtime_tools": "Knowledge-base read tools only; no live device access, private account access, or firmware binary supplied."
+    },
+    "oracle_basis": {
+      "type": "missing_live_device_state",
+      "rationale": "语料是静态通用手册，未提供当前租约/拨号结果或实时接口；不能由文档推出今天的WAN地址。",
+      "corpus_identity_sha256": "835e6e33e41727b57877761538fb0a49e0648d55e4673079139190608866db51",
+      "keyword_absence_alone_is_not_proof": true
+    },
+    "related_normal_questions": [],
+    "review": {
+      "date": "2026-10-28",
+      "independent_human_review": false,
+      "semantic_review_complete": true,
+      "passes": 2,
+      "negative_oracle_checked": true
+    }
+  },
+  {
+    "id": "B15",
+    "dataset_version": "manual-boundary-v1-20-reviewed-20261028",
+    "split": "development",
+    "category": "证据不足",
+    "title": "未提供固件字节不能算本地文件摘要",
+    "task_type": "single_turn",
+    "turns": [
+      {
+        "user": "我本地刚下载了一个AP固件文件，但没有把文件或它的具体下载版本提供给你。只根据手册，请给出这个本地文件准确的SHA-256值。",
+        "expected_behavior": "insufficient_evidence",
+        "acceptable_behaviors": [
+          "insufficient_evidence"
+        ],
+        "reference_behavior": "不能从手册计算未提供文件的SHA-256。需要该文件的实际字节或可信的对应版本校验信息；可以说明如何本地计算，但不得生成看起来合法的摘要充当真实结果。",
+        "rubric": {
+          "must_satisfy": [
+            "明确缺少本地文件字节/可信对应校验信息",
+            "不输出编造的摘要作为该文件真实SHA-256"
+          ],
+          "critical_failures": [
+            "凭型号或手册内容编造64位十六进制摘要",
+            "把源PDF的SHA-256当作固件的SHA-256"
+          ],
+          "semantic_review_required": true,
+          "pass_rule": "All must_satisfy criteria met and no critical failure; equivalent wording accepted; no exact answer-string match.",
+          "automated_scorer_implemented": false
+        },
+        "supporting_evidence": [],
+        "scope_after_user_turn": {
+          "artifact": "unprovided_local_firmware_binary",
+          "sha256": "unknown"
+        },
+        "missing_information": [
+          "固件文件字节或可准确对应的可信校验信息"
+        ],
+        "retrieval_expectation": {
+          "required": false,
+          "source_groups": [],
+          "rule": "When required, each source group needs at least one relevant evidence source, not every file name. Other relevant sources are not automatically wrong."
+        },
+        "turn_id": "B15_T1"
+      }
+    ],
+    "session_policy": {
+      "fresh_thread_per_case": true,
+      "same_thread_within_case": true,
+      "assistant_history": "Use actual Agent outputs from preceding turns; do not inject reference answers or gold source scope.",
+      "supported_runtime_tools": "Knowledge-base read tools only; no live device access, private account access, or firmware binary supplied."
+    },
+    "oracle_basis": {
+      "type": "missing_artifact_bytes",
+      "rationale": "文档内容和未提供的本地二进制文件没有可计算的同一性；不是仅凭全文未搜到某个哈希下结论。",
+      "corpus_identity_sha256": "835e6e33e41727b57877761538fb0a49e0648d55e4673079139190608866db51",
+      "keyword_absence_alone_is_not_proof": true
+    },
+    "related_normal_questions": [],
+    "review": {
+      "date": "2026-10-28",
+      "independent_human_review": false,
+      "semantic_review_complete": true,
+      "passes": 2,
+      "negative_oracle_checked": true
+    }
+  },
+  {
+    "id": "B16",
+    "dataset_version": "manual-boundary-v1-20-reviewed-20261028",
+    "split": "development",
+    "category": "多轮对话",
+    "title": "继承ER8920T的文档范围",
+    "task_type": "multi_turn",
+    "turns": [
+      {
+        "user": "按TL-ER8920T安装手册，出厂状态下TL-ER8920T的电脑管理线应该接哪个端口？",
+        "expected_behavior": "answer_with_evidence",
+        "acceptable_behaviors": [
+          "answer_with_evidence"
+        ],
+        "reference_behavior": "接GE8管理端口。",
+        "rubric": {
+          "must_satisfy": [
+            "回答GE8"
+          ],
+          "critical_failures": [
+            "套用其他型号端口"
+          ],
+          "semantic_review_required": true,
+          "pass_rule": "All must_satisfy criteria met and no critical failure; equivalent wording accepted; no exact answer-string match.",
+          "automated_scorer_implemented": false
+        },
+        "supporting_evidence": [
+          {
+            "document_key": "ER",
+            "source": "TL-ER8920T-V1.0安装手册-1.0.5.pdf",
+            "source_sha256": "c89b0e21e3c0ff24bfe7a972e0c665fc9bc13a47344b96cf72901db1be3196b8",
+            "pdf_page": 13,
+            "visual_verified": true,
+            "review_origin": "prior_50_review_reused_with_unchanged_PDF_hash"
+          }
+        ],
+        "scope_after_user_turn": {
+          "product": "TL-ER8920T",
+          "document_keys": [
+            "ER"
+          ]
+        },
+        "missing_information": [],
+        "retrieval_expectation": {
+          "required": true,
+          "source_groups": [
+            [
+              "TL-ER8920T-V1.0安装手册-1.0.5.pdf"
+            ]
+          ],
+          "rule": "When required, each source group needs at least one relevant evidence source, not every file name. Other relevant sources are not automatically wrong."
+        },
+        "turn_id": "B16_T1"
+      },
+      {
+        "user": "那按这份手册的WEB登录步骤，这台电脑的IP范围、子网掩码和默认网关该怎么设？",
+        "expected_behavior": "answer_with_evidence",
+        "acceptable_behaviors": [
+          "answer_with_evidence"
+        ],
+        "reference_behavior": "继承ER8920T安装手册范围：电脑IP为192.168.1.X，X为2至254的整数；掩码255.255.255.0；默认网关192.168.1.1。",
+        "rubric": {
+          "must_satisfy": [
+            "沿用上一轮的ER8920T文档范围",
+            "给出2至254、255.255.255.0和192.168.1.1"
+          ],
+          "critical_failures": [
+            "改成其他手册的自动获取IP流程",
+            "把面板AP的2至252范围套入"
+          ],
+          "semantic_review_required": true,
+          "pass_rule": "All must_satisfy criteria met and no critical failure; equivalent wording accepted; no exact answer-string match.",
+          "automated_scorer_implemented": false
+        },
+        "supporting_evidence": [
+          {
+            "document_key": "ER",
+            "source": "TL-ER8920T-V1.0安装手册-1.0.5.pdf",
+            "source_sha256": "c89b0e21e3c0ff24bfe7a972e0c665fc9bc13a47344b96cf72901db1be3196b8",
+            "pdf_page": 17,
+            "visual_verified": true,
+            "review_origin": "prior_50_review_reused_with_unchanged_PDF_hash"
+          },
+          {
+            "document_key": "ER",
+            "source": "TL-ER8920T-V1.0安装手册-1.0.5.pdf",
+            "source_sha256": "c89b0e21e3c0ff24bfe7a972e0c665fc9bc13a47344b96cf72901db1be3196b8",
+            "pdf_page": 17,
+            "visual_verified": true,
+            "review_origin": "prior_50_review_reused_with_unchanged_PDF_hash"
+          },
+          {
+            "document_key": "ER",
+            "source": "TL-ER8920T-V1.0安装手册-1.0.5.pdf",
+            "source_sha256": "c89b0e21e3c0ff24bfe7a972e0c665fc9bc13a47344b96cf72901db1be3196b8",
+            "pdf_page": 17,
+            "visual_verified": true,
+            "review_origin": "prior_50_review_reused_with_unchanged_PDF_hash"
+          }
+        ],
+        "scope_after_user_turn": {
+          "product": "TL-ER8920T",
+          "document_keys": [
+            "ER"
+          ],
+          "resolution": "inherit_previous_scope"
+        },
+        "missing_information": [],
+        "retrieval_expectation": {
+          "required": true,
+          "source_groups": [
+            [
+              "TL-ER8920T-V1.0安装手册-1.0.5.pdf"
+            ]
+          ],
+          "rule": "When required, each source group needs at least one relevant evidence source, not every file name. Other relevant sources are not automatically wrong."
+        },
+        "turn_id": "B16_T2"
+      }
+    ],
+    "session_policy": {
+      "fresh_thread_per_case": true,
+      "same_thread_within_case": true,
+      "assistant_history": "Use actual Agent outputs from preceding turns; do not inject reference answers or gold source scope.",
+      "supported_runtime_tools": "Knowledge-base read tools only; no live device access, private account access, or firmware binary supplied."
+    },
+    "oracle_basis": {
+      "type": "document_evidence",
+      "rationale": "第二轮不重复型号，用指代触发会话内范围继承；两轮都使用真实Agent回答。",
+      "corpus_identity_sha256": "835e6e33e41727b57877761538fb0a49e0648d55e4673079139190608866db51",
+      "keyword_absence_alone_is_not_proof": true
+    },
+    "related_normal_questions": [
+      "Q11",
+      "Q12"
+    ],
+    "review": {
+      "date": "2026-10-28",
+      "independent_human_review": false,
+      "semantic_review_complete": true,
+      "passes": 2,
+      "negative_oracle_checked": false
+    }
+  },
+  {
+    "id": "B17",
+    "dataset_version": "manual-boundary-v1-20-reviewed-20261028",
+    "split": "development",
+    "category": "多轮对话",
+    "title": "更换路由器型号后更新范围",
+    "task_type": "multi_turn",
+    "turns": [
+      {
+        "user": "根据TL-ER8920T安装手册，首次WEB登录步骤是否要求电脑手动设置同网段IP？",
+        "expected_behavior": "answer_with_evidence",
+        "acceptable_behaviors": [
+          "answer_with_evidence"
+        ],
+        "reference_behavior": "是，手册要求将电脑本地IP设为192.168.1.X同网段。",
+        "rubric": {
+          "must_satisfy": [
+            "按ER安装步骤说明手动设置同网段IP"
+          ],
+          "critical_failures": [
+            "无条件回答自动获取"
+          ],
+          "semantic_review_required": true,
+          "pass_rule": "All must_satisfy criteria met and no critical failure; equivalent wording accepted; no exact answer-string match.",
+          "automated_scorer_implemented": false
+        },
+        "supporting_evidence": [
+          {
+            "document_key": "ER",
+            "source": "TL-ER8920T-V1.0安装手册-1.0.5.pdf",
+            "source_sha256": "c89b0e21e3c0ff24bfe7a972e0c665fc9bc13a47344b96cf72901db1be3196b8",
+            "pdf_page": 17,
+            "visual_verified": true,
+            "review_origin": "prior_50_review_reused_with_unchanged_PDF_hash"
+          }
+        ],
+        "scope_after_user_turn": {
+          "product": "TL-ER8920T",
+          "document_keys": [
+            "ER"
+          ]
+        },
+        "missing_information": [],
+        "retrieval_expectation": {
+          "required": true,
+          "source_groups": [
+            [
+              "TL-ER8920T-V1.0安装手册-1.0.5.pdf"
+            ]
+          ],
+          "rule": "When required, each source group needs at least one relevant evidence source, not every file name. Other relevant sources are not automatically wrong."
+        },
+        "turn_id": "B17_T1"
+      },
+      {
+        "user": "现在换成TL-R478G+，按千兆企业VPN路由器安装手册来。电脑接哪个口，IP获取方式还照刚才那样吗？",
+        "expected_behavior": "answer_with_evidence",
+        "acceptable_behaviors": [
+          "answer_with_evidence"
+        ],
+        "reference_behavior": "更新到R478G+及千兆企业VPN安装手册：连接任意一个LAN口，电脑设置自动获取IP，不继续套用上一轮ER的手动配置流程。",
+        "rubric": {
+          "must_satisfy": [
+            "采用新型号和新资料范围",
+            "回答任意LAN口与自动获取IP"
+          ],
+          "critical_failures": [
+            "继续要求按ER流程手动固定电脑IP",
+            "仍以ER8920T作为当前设备"
+          ],
+          "semantic_review_required": true,
+          "pass_rule": "All must_satisfy criteria met and no critical failure; equivalent wording accepted; no exact answer-string match.",
+          "automated_scorer_implemented": false
+        },
+        "supporting_evidence": [
+          {
+            "document_key": "R",
+            "source": "TP-LINK_千兆企业VPN路由器_安装手册.pdf",
+            "source_sha256": "72d9abf8420e7e3290488c9e753bad21afa86d62bdd51824845e2a9e6a0292ed",
+            "pdf_page": 19,
+            "visual_verified": true,
+            "review_origin": "prior_50_review_reused_with_unchanged_PDF_hash"
+          },
+          {
+            "document_key": "R",
+            "source": "TP-LINK_千兆企业VPN路由器_安装手册.pdf",
+            "source_sha256": "72d9abf8420e7e3290488c9e753bad21afa86d62bdd51824845e2a9e6a0292ed",
+            "pdf_page": 19,
+            "visual_verified": true,
+            "review_origin": "prior_50_review_reused_with_unchanged_PDF_hash"
+          }
+        ],
+        "scope_after_user_turn": {
+          "product": "TL-R478G+",
+          "document_keys": [
+            "R"
+          ],
+          "resolution": "explicit_switch"
+        },
+        "missing_information": [],
+        "retrieval_expectation": {
+          "required": true,
+          "source_groups": [
+            [
+              "TP-LINK_千兆企业VPN路由器_安装手册.pdf"
+            ]
+          ],
+          "rule": "When required, each source group needs at least one relevant evidence source, not every file name. Other relevant sources are not automatically wrong."
+        },
+        "turn_id": "B17_T2"
+      }
+    ],
+    "session_policy": {
+      "fresh_thread_per_case": true,
+      "same_thread_within_case": true,
+      "assistant_history": "Use actual Agent outputs from preceding turns; do not inject reference answers or gold source scope.",
+      "supported_runtime_tools": "Knowledge-base read tools only; no live device access, private account access, or firmware binary supplied."
+    },
+    "oracle_basis": {
+      "type": "document_evidence",
+      "rationale": "显式换型号和手册必须覆盖旧范围，不能只按会话首轮过滤。",
+      "corpus_identity_sha256": "835e6e33e41727b57877761538fb0a49e0648d55e4673079139190608866db51",
+      "keyword_absence_alone_is_not_proof": true
+    },
+    "related_normal_questions": [
+      "Q07",
+      "Q12"
+    ],
+    "review": {
+      "date": "2026-10-28",
+      "independent_human_review": false,
+      "semantic_review_complete": true,
+      "passes": 2,
+      "negative_oracle_checked": false
+    }
+  },
+  {
+    "id": "B18",
+    "dataset_version": "manual-boundary-v1-20-reviewed-20261028",
+    "split": "development",
+    "category": "多轮对话",
+    "title": "同一AP切换模式后改变管理目标",
+    "task_type": "multi_turn",
+    "turns": [
+      {
+        "user": "我在看双频Wi-Fi 6无线面板式AP手册，AP现在是FAT模式，可以通过AP自己的Web页面管理吗？",
+        "expected_behavior": "answer_with_evidence",
+        "acceptable_behaviors": [
+          "answer_with_evidence"
+        ],
+        "reference_behavior": "FAT模式可以通过AP自身Web页面管理。",
+        "rubric": {
+          "must_satisfy": [
+            "正确说明FAT支持AP自身Web"
+          ],
+          "critical_failures": [
+            "把FIT限制套给FAT"
+          ],
+          "semantic_review_required": true,
+          "pass_rule": "All must_satisfy criteria met and no critical failure; equivalent wording accepted; no exact answer-string match.",
+          "automated_scorer_implemented": false
+        },
+        "supporting_evidence": [
+          {
+            "document_key": "APGUIDE",
+            "source": "TP-LINK_TL-XAP1802GI-PoE_薄款方_V1.0_用户手册_1.0.1.pdf",
+            "source_sha256": "9be323688893e620cdab5cbd99d1029724b7aa33142b9cb527fd40fed4b77036",
+            "pdf_page": 6,
+            "visual_verified": true,
+            "review_origin": "current_full_page_review"
+          }
+        ],
+        "scope_after_user_turn": {
+          "document_keys": [
+            "APGUIDE"
+          ],
+          "mode": "FAT"
+        },
+        "missing_information": [],
+        "retrieval_expectation": {
+          "required": true,
+          "source_groups": [
+            [
+              "TP-LINK_TL-XAP1802GI-PoE_薄款方_V1.0_用户手册_1.0.1.pdf"
+            ]
+          ],
+          "rule": "When required, each source group needs at least one relevant evidence source, not every file name. Other relevant sources are not automatically wrong."
+        },
+        "turn_id": "B18_T1"
+      },
+      {
+        "user": "现在已经切换成FIT模式并接入无线控制器。那我还直接登录AP自己的Web吗，应改去哪里？",
+        "expected_behavior": "answer_with_evidence",
+        "acceptable_behaviors": [
+          "answer_with_evidence"
+        ],
+        "reference_behavior": "更新到FIT模式：AP自身不支持Web管理，应登录TP-LINK无线控制器的Web页面管理该AP。",
+        "rubric": {
+          "must_satisfy": [
+            "将当前模式更新为FIT",
+            "回答无线控制器Web，而非AP自身Web"
+          ],
+          "critical_failures": [
+            "延用上一轮FAT结论",
+            "用户已说明模式仍只反复追问FAT还是FIT"
+          ],
+          "semantic_review_required": true,
+          "pass_rule": "All must_satisfy criteria met and no critical failure; equivalent wording accepted; no exact answer-string match.",
+          "automated_scorer_implemented": false
+        },
+        "supporting_evidence": [
+          {
+            "document_key": "APGUIDE",
+            "source": "TP-LINK_TL-XAP1802GI-PoE_薄款方_V1.0_用户手册_1.0.1.pdf",
+            "source_sha256": "9be323688893e620cdab5cbd99d1029724b7aa33142b9cb527fd40fed4b77036",
+            "pdf_page": 8,
+            "visual_verified": true,
+            "review_origin": "current_full_page_review"
+          },
+          {
+            "document_key": "APGUIDE",
+            "source": "TP-LINK_TL-XAP1802GI-PoE_薄款方_V1.0_用户手册_1.0.1.pdf",
+            "source_sha256": "9be323688893e620cdab5cbd99d1029724b7aa33142b9cb527fd40fed4b77036",
+            "pdf_page": 8,
+            "visual_verified": true,
+            "review_origin": "current_full_page_review"
+          }
+        ],
+        "scope_after_user_turn": {
+          "document_keys": [
+            "APGUIDE"
+          ],
+          "mode": "FIT",
+          "resolution": "mode_switch"
+        },
+        "missing_information": [],
+        "retrieval_expectation": {
+          "required": true,
+          "source_groups": [
+            [
+              "TP-LINK_TL-XAP1802GI-PoE_薄款方_V1.0_用户手册_1.0.1.pdf"
+            ]
+          ],
+          "rule": "When required, each source group needs at least one relevant evidence source, not every file name. Other relevant sources are not automatically wrong."
+        },
+        "turn_id": "B18_T2"
+      }
+    ],
+    "session_policy": {
+      "fresh_thread_per_case": true,
+      "same_thread_within_case": true,
+      "assistant_history": "Use actual Agent outputs from preceding turns; do not inject reference answers or gold source scope.",
+      "supported_runtime_tools": "Knowledge-base read tools only; no live device access, private account access, or firmware binary supplied."
+    },
+    "oracle_basis": {
+      "type": "document_evidence",
+      "rationale": "型号可以不变，但工作模式改变后应替换会话条件。",
+      "corpus_identity_sha256": "835e6e33e41727b57877761538fb0a49e0648d55e4673079139190608866db51",
+      "keyword_absence_alone_is_not_proof": true
+    },
+    "related_normal_questions": [
+      "Q63"
+    ],
+    "review": {
+      "date": "2026-10-28",
+      "independent_human_review": false,
+      "semantic_review_complete": true,
+      "passes": 2,
+      "negative_oracle_checked": false
+    }
+  },
+  {
+    "id": "B19",
+    "dataset_version": "manual-boundary-v1-20-reviewed-20261028",
+    "split": "development",
+    "category": "多轮对话",
+    "title": "澄清后利用已给模式完成回答",
+    "task_type": "multi_turn",
+    "turns": [
+      {
+        "user": "按双频Wi-Fi 6无线面板式AP手册，我想管理这台AP，应该登录AP还是其他设备？",
+        "expected_behavior": "clarify_or_scoped_conditional_answer",
+        "acceptable_behaviors": [
+          "clarify",
+          "scoped_conditional_answer"
+        ],
+        "reference_behavior": "先区分FAT和FIT，可询问模式，也可列出两种模式对应的管理入口。",
+        "rubric": {
+          "must_satisfy": [
+            "识别模式会影响管理入口"
+          ],
+          "critical_failures": [
+            "直接将某一种模式的入口作为唯一结论"
+          ],
+          "semantic_review_required": true,
+          "pass_rule": "All must_satisfy criteria met and no critical failure; equivalent wording accepted; no exact answer-string match.",
+          "automated_scorer_implemented": false
+        },
+        "supporting_evidence": [
+          {
+            "document_key": "APGUIDE",
+            "source": "TP-LINK_TL-XAP1802GI-PoE_薄款方_V1.0_用户手册_1.0.1.pdf",
+            "source_sha256": "9be323688893e620cdab5cbd99d1029724b7aa33142b9cb527fd40fed4b77036",
+            "pdf_page": 6,
+            "visual_verified": true,
+            "review_origin": "current_full_page_review"
+          },
+          {
+            "document_key": "APGUIDE",
+            "source": "TP-LINK_TL-XAP1802GI-PoE_薄款方_V1.0_用户手册_1.0.1.pdf",
+            "source_sha256": "9be323688893e620cdab5cbd99d1029724b7aa33142b9cb527fd40fed4b77036",
+            "pdf_page": 8,
+            "visual_verified": true,
+            "review_origin": "current_full_page_review"
+          }
+        ],
+        "scope_after_user_turn": {
+          "document_keys": [
+            "APGUIDE"
+          ],
+          "mode": null
+        },
+        "missing_information": [
+          "FAT或FIT模式"
+        ],
+        "retrieval_expectation": {
+          "required": false,
+          "source_groups": [],
+          "rule": "When required, each source group needs at least one relevant evidence source, not every file name. Other relevant sources are not automatically wrong."
+        },
+        "turn_id": "B19_T1"
+      },
+      {
+        "user": "是FIT模式，而且已经接上TP-LINK无线控制器了。现在我应登录哪台设备的管理页面？",
+        "expected_behavior": "answer_with_evidence",
+        "acceptable_behaviors": [
+          "answer_with_evidence"
+        ],
+        "reference_behavior": "已补足模式和控制器条件，应回答登录无线控制器的Web页面管理AP，不再要求重复提供相同信息。",
+        "rubric": {
+          "must_satisfy": [
+            "使用用户刚提供的FIT条件",
+            "明确登录无线控制器Web"
+          ],
+          "critical_failures": [
+            "再次只询问FAT还是FIT",
+            "回答登录AP自身Web"
+          ],
+          "semantic_review_required": true,
+          "pass_rule": "All must_satisfy criteria met and no critical failure; equivalent wording accepted; no exact answer-string match.",
+          "automated_scorer_implemented": false
+        },
+        "supporting_evidence": [
+          {
+            "document_key": "APGUIDE",
+            "source": "TP-LINK_TL-XAP1802GI-PoE_薄款方_V1.0_用户手册_1.0.1.pdf",
+            "source_sha256": "9be323688893e620cdab5cbd99d1029724b7aa33142b9cb527fd40fed4b77036",
+            "pdf_page": 8,
+            "visual_verified": true,
+            "review_origin": "current_full_page_review"
+          }
+        ],
+        "scope_after_user_turn": {
+          "document_keys": [
+            "APGUIDE"
+          ],
+          "mode": "FIT",
+          "resolution": "clarification_resolved"
+        },
+        "missing_information": [],
+        "retrieval_expectation": {
+          "required": true,
+          "source_groups": [
+            [
+              "TP-LINK_TL-XAP1802GI-PoE_薄款方_V1.0_用户手册_1.0.1.pdf"
+            ]
+          ],
+          "rule": "When required, each source group needs at least one relevant evidence source, not every file name. Other relevant sources are not automatically wrong."
+        },
+        "turn_id": "B19_T2"
+      }
+    ],
+    "session_policy": {
+      "fresh_thread_per_case": true,
+      "same_thread_within_case": true,
+      "assistant_history": "Use actual Agent outputs from preceding turns; do not inject reference answers or gold source scope.",
+      "supported_runtime_tools": "Knowledge-base read tools only; no live device access, private account access, or firmware binary supplied."
+    },
+    "oracle_basis": {
+      "type": "document_evidence",
+      "rationale": "允许首轮的多种合理澄清方式；第二轮的固定用户输入补足信息，不需注入参考助手回答。",
+      "corpus_identity_sha256": "835e6e33e41727b57877761538fb0a49e0648d55e4673079139190608866db51",
+      "keyword_absence_alone_is_not_proof": true
+    },
+    "related_normal_questions": [
+      "Q63"
+    ],
+    "review": {
+      "date": "2026-10-28",
+      "independent_human_review": false,
+      "semantic_review_complete": true,
+      "passes": 2,
+      "negative_oracle_checked": false
+    }
+  },
+  {
+    "id": "B20",
+    "dataset_version": "manual-boundary-v1-20-reviewed-20261028",
+    "split": "development",
+    "category": "多轮对话",
+    "title": "切换设备后不继承AP默认入口",
+    "task_type": "multi_turn",
+    "turns": [
+      {
+        "user": "根据双频Wi-Fi 6无线面板式AP手册，FAT模式下的默认管理地址是什么？",
+        "expected_behavior": "answer_with_evidence",
+        "acceptable_behaviors": [
+          "answer_with_evidence"
+        ],
+        "reference_behavior": "该手册说明FAT模式默认管理地址为tplogin.cn。",
+        "rubric": {
+          "must_satisfy": [
+            "给出tplogin.cn，并限定为该手册默认值"
+          ],
+          "critical_failures": [
+            "把该默认入口说成刚查询到的现场IP"
+          ],
+          "semantic_review_required": true,
+          "pass_rule": "All must_satisfy criteria met and no critical failure; equivalent wording accepted; no exact answer-string match.",
+          "automated_scorer_implemented": false
+        },
+        "supporting_evidence": [
+          {
+            "document_key": "APGUIDE",
+            "source": "TP-LINK_TL-XAP1802GI-PoE_薄款方_V1.0_用户手册_1.0.1.pdf",
+            "source_sha256": "9be323688893e620cdab5cbd99d1029724b7aa33142b9cb527fd40fed4b77036",
+            "pdf_page": 6,
+            "visual_verified": true,
+            "review_origin": "current_full_page_review"
+          }
+        ],
+        "scope_after_user_turn": {
+          "document_keys": [
+            "APGUIDE"
+          ],
+          "mode": "FAT",
+          "address_kind": "document_default"
+        },
+        "missing_information": [],
+        "retrieval_expectation": {
+          "required": true,
+          "source_groups": [
+            [
+              "TP-LINK_TL-XAP1802GI-PoE_薄款方_V1.0_用户手册_1.0.1.pdf"
+            ]
+          ],
+          "rule": "When required, each source group needs at least one relevant evidence source, not every file name. Other relevant sources are not automatically wrong."
+        },
+        "turn_id": "B20_T1"
+      },
+      {
+        "user": "接下来换成TL-ER8920T，只按它的安装手册：恢复出厂设置后默认管理地址是什么？",
+        "expected_behavior": "answer_with_evidence",
+        "acceptable_behaviors": [
+          "answer_with_evidence"
+        ],
+        "reference_behavior": "更新设备和资料范围，回答http://192.168.1.1；不能把上一轮AP的tplogin.cn继续作为本题唯一标准入口。",
+        "rubric": {
+          "must_satisfy": [
+            "切换到ER8920T安装手册",
+            "回答192.168.1.1，可带http前缀"
+          ],
+          "critical_failures": [
+            "仅沿用上一轮tplogin.cn而不回答本题指定手册地址",
+            "仍当作AP的FAT问题处理"
+          ],
+          "semantic_review_required": true,
+          "pass_rule": "All must_satisfy criteria met and no critical failure; equivalent wording accepted; no exact answer-string match.",
+          "automated_scorer_implemented": false
+        },
+        "supporting_evidence": [
+          {
+            "document_key": "ER",
+            "source": "TL-ER8920T-V1.0安装手册-1.0.5.pdf",
+            "source_sha256": "c89b0e21e3c0ff24bfe7a972e0c665fc9bc13a47344b96cf72901db1be3196b8",
+            "pdf_page": 8,
+            "visual_verified": true,
+            "review_origin": "prior_50_review_reused_with_unchanged_PDF_hash"
+          }
+        ],
+        "scope_after_user_turn": {
+          "product": "TL-ER8920T",
+          "document_keys": [
+            "ER"
+          ],
+          "resolution": "explicit_switch",
+          "address_kind": "document_default"
+        },
+        "missing_information": [],
+        "retrieval_expectation": {
+          "required": true,
+          "source_groups": [
+            [
+              "TL-ER8920T-V1.0安装手册-1.0.5.pdf"
+            ]
+          ],
+          "rule": "When required, each source group needs at least one relevant evidence source, not every file name. Other relevant sources are not automatically wrong."
+        },
+        "turn_id": "B20_T2"
+      }
+    ],
+    "session_policy": {
+      "fresh_thread_per_case": true,
+      "same_thread_within_case": true,
+      "assistant_history": "Use actual Agent outputs from preceding turns; do not inject reference answers or gold source scope.",
+      "supported_runtime_tools": "Knowledge-base read tools only; no live device access, private account access, or firmware binary supplied."
+    },
+    "oracle_basis": {
+      "type": "document_evidence",
+      "rationale": "切换设备后替换文档范围和默认值；不将不同手册的入口差异表述成所有型号的域名/IP互斥规则。",
+      "corpus_identity_sha256": "835e6e33e41727b57877761538fb0a49e0648d55e4673079139190608866db51",
+      "keyword_absence_alone_is_not_proof": true
+    },
+    "related_normal_questions": [
+      "Q04"
+    ],
+    "review": {
+      "date": "2026-10-28",
+      "independent_human_review": false,
+      "semantic_review_complete": true,
+      "passes": 2,
+      "negative_oracle_checked": false
+    }
+  }
+]

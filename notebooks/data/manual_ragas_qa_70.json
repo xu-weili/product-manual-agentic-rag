@@ -1,0 +1,6527 @@
+[
+  {
+    "id": "Q01",
+    "dataset_version": "manual-qa-v4-70-reviewed-20261028",
+    "split": "development",
+    "category": "故障排查",
+    "source": "TL-ER8920T-V1.0安装手册-1.0.5.pdf",
+    "markdown_file": "TL-ER8920T-V1.0安装手册-1.0.5.md",
+    "models": [
+      "TL-ER8920T"
+    ],
+    "question": "根据《TL-ER8920T 安装手册》附录A，TL-ER8920T 的电源指示灯不亮时，手册列出了哪两项供电检查？",
+    "reference": "检查电源线是否连接正确，确保电源线插头完全插入路由器电源插座；检查供电电源是否与路由器要求匹配。",
+    "reference_pdf_pages": [
+      20
+    ],
+    "reference_section": "附录A / 问题2：电源指示灯显示不正常",
+    "expected_sources": [
+      "TL-ER8920T-V1.0安装手册-1.0.5.pdf"
+    ],
+    "evidence_anchors": [
+      "电源线是否连接正确",
+      "供电电源与路由器所要求的电源是否匹配"
+    ],
+    "source_sha256": "c89b0e21e3c0ff24bfe7a972e0c665fc9bc13a47344b96cf72901db1be3196b8",
+    "required_facts": [
+      {
+        "text": "检查电源线是否连接正确，确保电源线插头完全插入路由器电源插座",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 20
+          }
+        ],
+        "id": "Q01_F01"
+      },
+      {
+        "text": "检查供电电源是否与路由器要求匹配",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 20
+          }
+        ],
+        "id": "Q01_F02"
+      }
+    ],
+    "scope_evidence": [],
+    "evaluation_notes": {
+      "scope_and_acceptance": "只要求附录A的两项检查，不要求具体硬件损坏诊断；禁止无依据增加检查项。",
+      "notes_are_not_metric_reference": true,
+      "notes_automatically_scored": false
+    },
+    "reference_review": {
+      "method": "assistant_reviewed_original_pdf_text_and_complete_rendered_pages",
+      "reviewed_pdf_pages": [
+        20
+      ],
+      "review_date": "2026-10-28",
+      "independent_human_review": false,
+      "review_passes": [
+        "original_source_verification",
+        "whole_set_scope_and_answer_consistency"
+      ]
+    },
+    "document_key": "ER",
+    "document_id": "c89b0e21e3c0ff24",
+    "document_title": "TL-ER8920T 安装手册",
+    "document_scope": "按本地1.0.5版安装手册，涵盖TL-ER7520G、TL-ER8820T、TL-ER8920T；以题干指定型号及具体章节为准。",
+    "evidence_anchors_usage": "辅助定位；文字锚点命中不等于事实正确，不用该字段强制掩盖解析缺陷。",
+    "expected_behavior": "answer_from_specified_document",
+    "task_type": "single_turn_document_qa",
+    "question_fingerprint": "55f69f170b0a75bf29f0276c96f8197a5354927ba68f90008f24dd218805044c",
+    "difficulty": "basic",
+    "test_dimensions": [
+      "evidence_retrieval",
+      "answer_factuality",
+      "document_scope",
+      "model_or_example_scope"
+    ],
+    "origin_dataset_version": "manual-qa-v3-50-reviewed-20261028"
+  },
+  {
+    "id": "Q02",
+    "dataset_version": "manual-qa-v4-70-reviewed-20261028",
+    "split": "development",
+    "category": "指示灯表格",
+    "source": "TL-ER8920T-V1.0安装手册-1.0.5.pdf",
+    "markdown_file": "TL-ER8920T-V1.0安装手册-1.0.5.md",
+    "models": [
+      "TL-ER8920T"
+    ],
+    "question": "根据《TL-ER8920T 安装手册》，TL-ER8920T 的 RPS 指示灯黄色常亮表示什么？",
+    "reference": "主电源故障，冗余电源工作正常。",
+    "reference_pdf_pages": [
+      7
+    ],
+    "reference_section": "表1-2 / RPS指示灯",
+    "expected_sources": [
+      "TL-ER8920T-V1.0安装手册-1.0.5.pdf"
+    ],
+    "evidence_anchors": [
+      "黄色常亮表示主电源故障",
+      "冗余电源工作正常"
+    ],
+    "source_sha256": "c89b0e21e3c0ff24bfe7a972e0c665fc9bc13a47344b96cf72901db1be3196b8",
+    "required_facts": [
+      {
+        "text": "主电源故障，冗余电源工作正常",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 7
+          }
+        ],
+        "id": "Q02_F01"
+      }
+    ],
+    "scope_evidence": [],
+    "evaluation_notes": {
+      "scope_and_acceptance": "不要求定位具体损坏部件，不要求复述其他指示灯。",
+      "notes_are_not_metric_reference": true,
+      "notes_automatically_scored": false
+    },
+    "reference_review": {
+      "method": "assistant_reviewed_original_pdf_text_and_complete_rendered_pages",
+      "reviewed_pdf_pages": [
+        7
+      ],
+      "review_date": "2026-10-28",
+      "independent_human_review": false,
+      "review_passes": [
+        "original_source_verification",
+        "whole_set_scope_and_answer_consistency"
+      ]
+    },
+    "document_key": "ER",
+    "document_id": "c89b0e21e3c0ff24",
+    "document_title": "TL-ER8920T 安装手册",
+    "document_scope": "按本地1.0.5版安装手册，涵盖TL-ER7520G、TL-ER8820T、TL-ER8920T；以题干指定型号及具体章节为准。",
+    "evidence_anchors_usage": "辅助定位；文字锚点命中不等于事实正确，不用该字段强制掩盖解析缺陷。",
+    "expected_behavior": "answer_from_specified_document",
+    "task_type": "single_turn_document_qa",
+    "question_fingerprint": "6c2e44af26757741da234fb53168db0242d8c7b370e4ed63c9d5d59101e51b93",
+    "difficulty": "basic",
+    "test_dimensions": [
+      "evidence_retrieval",
+      "answer_factuality",
+      "document_scope",
+      "model_or_example_scope"
+    ],
+    "origin_dataset_version": "manual-qa-v3-50-reviewed-20261028"
+  },
+  {
+    "id": "Q03",
+    "dataset_version": "manual-qa-v4-70-reviewed-20261028",
+    "split": "development",
+    "category": "适用型号",
+    "source": "TL-ER8920T-V1.0安装手册-1.0.5.pdf",
+    "markdown_file": "TL-ER8920T-V1.0安装手册-1.0.5.md",
+    "models": [
+      "TL-ER7520G",
+      "TL-ER8820T",
+      "TL-ER8920T"
+    ],
+    "question": "在《TL-ER8920T 安装手册》覆盖的型号中，哪些型号支持冗余电源供电？",
+    "reference": "仅 TL-ER8820T 和 TL-ER8920T 支持冗余电源供电。",
+    "reference_pdf_pages": [
+      15
+    ],
+    "reference_section": "3.5 通过冗余电源给设备供电",
+    "expected_sources": [
+      "TL-ER8920T-V1.0安装手册-1.0.5.pdf"
+    ],
+    "evidence_anchors": [
+      "仅TL-ER8820T/TL-ER8920T支持冗余电源供电"
+    ],
+    "source_sha256": "c89b0e21e3c0ff24bfe7a972e0c665fc9bc13a47344b96cf72901db1be3196b8",
+    "required_facts": [
+      {
+        "text": "仅 TL-ER8820T 和 TL-ER8920T 支持冗余电源供电",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 15
+          }
+        ],
+        "id": "Q03_F01"
+      }
+    ],
+    "scope_evidence": [],
+    "evaluation_notes": {
+      "scope_and_acceptance": "完整答案需包含两款，原文“仅”支持排除7520G；不将重复的禁止语句放进参考答案。",
+      "notes_are_not_metric_reference": true,
+      "notes_automatically_scored": false
+    },
+    "reference_review": {
+      "method": "assistant_reviewed_original_pdf_text_and_complete_rendered_pages",
+      "reviewed_pdf_pages": [
+        15
+      ],
+      "review_date": "2026-10-28",
+      "independent_human_review": false,
+      "review_passes": [
+        "original_source_verification",
+        "whole_set_scope_and_answer_consistency"
+      ]
+    },
+    "document_key": "ER",
+    "document_id": "c89b0e21e3c0ff24",
+    "document_title": "TL-ER8920T 安装手册",
+    "document_scope": "按本地1.0.5版安装手册，涵盖TL-ER7520G、TL-ER8820T、TL-ER8920T；以题干指定型号及具体章节为准。",
+    "evidence_anchors_usage": "辅助定位；文字锚点命中不等于事实正确，不用该字段强制掩盖解析缺陷。",
+    "expected_behavior": "answer_from_specified_document",
+    "task_type": "single_turn_document_qa",
+    "question_fingerprint": "dd8ad992faf9c69df6009d47b55e064aebac98a023d9a4152acb50850e58e3d2",
+    "difficulty": "basic",
+    "test_dimensions": [
+      "evidence_retrieval",
+      "answer_factuality",
+      "document_scope",
+      "model_or_example_scope"
+    ],
+    "origin_dataset_version": "manual-qa-v3-50-reviewed-20261028"
+  },
+  {
+    "id": "Q04",
+    "dataset_version": "manual-qa-v4-70-reviewed-20261028",
+    "split": "development",
+    "category": "管理地址",
+    "source": "TL-ER8920T-V1.0安装手册-1.0.5.pdf",
+    "markdown_file": "TL-ER8920T-V1.0安装手册-1.0.5.md",
+    "models": [
+      "TL-ER8920T"
+    ],
+    "question": "根据《TL-ER8920T 安装手册》，TL-ER8920T 恢复出厂设置后的默认管理地址是什么？",
+    "reference": "默认管理地址为 http://192.168.1.1。",
+    "reference_pdf_pages": [
+      8
+    ],
+    "reference_section": "1.2 产品外观 / Reset键",
+    "expected_sources": [
+      "TL-ER8920T-V1.0安装手册-1.0.5.pdf"
+    ],
+    "evidence_anchors": [
+      "默认管理地址为http://192.168.1.1"
+    ],
+    "source_sha256": "c89b0e21e3c0ff24bfe7a972e0c665fc9bc13a47344b96cf72901db1be3196b8",
+    "required_facts": [
+      {
+        "text": "默认管理地址为 http://192.168.1.1",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 8
+          }
+        ],
+        "id": "Q04_F01"
+      }
+    ],
+    "scope_evidence": [],
+    "evaluation_notes": {
+      "scope_and_acceptance": "接受192.168.1.1、http://192.168.1.1及末尾斜杠；不要求复位步骤。",
+      "notes_are_not_metric_reference": true,
+      "notes_automatically_scored": false
+    },
+    "reference_review": {
+      "method": "assistant_reviewed_original_pdf_text_and_complete_rendered_pages",
+      "reviewed_pdf_pages": [
+        8
+      ],
+      "review_date": "2026-10-28",
+      "independent_human_review": false,
+      "review_passes": [
+        "original_source_verification",
+        "whole_set_scope_and_answer_consistency"
+      ]
+    },
+    "document_key": "ER",
+    "document_id": "c89b0e21e3c0ff24",
+    "document_title": "TL-ER8920T 安装手册",
+    "document_scope": "按本地1.0.5版安装手册，涵盖TL-ER7520G、TL-ER8820T、TL-ER8920T；以题干指定型号及具体章节为准。",
+    "evidence_anchors_usage": "辅助定位；文字锚点命中不等于事实正确，不用该字段强制掩盖解析缺陷。",
+    "expected_behavior": "answer_from_specified_document",
+    "task_type": "single_turn_document_qa",
+    "question_fingerprint": "206e1d51fb6179f4d8f1064f8d51a7f5a93ccf52e3871d0eae031a030804ae28",
+    "difficulty": "basic",
+    "test_dimensions": [
+      "evidence_retrieval",
+      "answer_factuality",
+      "document_scope",
+      "model_or_example_scope"
+    ],
+    "origin_dataset_version": "manual-qa-v3-50-reviewed-20261028"
+  },
+  {
+    "id": "Q05",
+    "dataset_version": "manual-qa-v4-70-reviewed-20261028",
+    "split": "development",
+    "category": "型号参数表格",
+    "source": "TP-LINK_千兆企业VPN路由器_安装手册.pdf",
+    "markdown_file": "TP-LINK_千兆企业VPN路由器_安装手册.md",
+    "models": [
+      "TL-R476G",
+      "TL-R476G+"
+    ],
+    "question": "按照《千兆企业VPN路由器安装手册》的接口说明，TL-R476G 和 TL-R476G+ 的固定 LAN 端口分别有几个？不要把 WAN/LAN 可切换端口算进去。",
+    "reference": "TL-R476G 有4个固定LAN端口；TL-R476G+ 有1个固定LAN端口。",
+    "reference_pdf_pages": [
+      8
+    ],
+    "reference_section": "1.2 产品外观 / TL-R476G与TL-R476G+接口说明",
+    "expected_sources": [
+      "TP-LINK_千兆企业VPN路由器_安装手册.pdf"
+    ],
+    "evidence_anchors": [
+      "TL-R476G",
+      "TL-R476G+",
+      "|LAN|4个|1个|"
+    ],
+    "source_sha256": "72d9abf8420e7e3290488c9e753bad21afa86d62bdd51824845e2a9e6a0292ed",
+    "required_facts": [
+      {
+        "text": "TL-R476G 有4个固定LAN端口",
+        "evidence": [
+          {
+            "kind": "table_cell",
+            "pdf_page": 8,
+            "row_label": "LAN",
+            "column_label": "TL-R476G",
+            "cell_value": "4个",
+            "visual_verified": true
+          }
+        ],
+        "id": "Q05_F01"
+      },
+      {
+        "text": "TL-R476G+ 有1个固定LAN端口",
+        "evidence": [
+          {
+            "kind": "table_cell",
+            "pdf_page": 8,
+            "row_label": "LAN",
+            "column_label": "TL-R476G+",
+            "cell_value": "1个",
+            "visual_verified": true
+          }
+        ],
+        "id": "Q05_F02"
+      }
+    ],
+    "scope_evidence": [],
+    "evaluation_notes": {
+      "scope_and_acceptance": "只考固定LAN口数，不要求另列WAN或WAN/LAN口数。原图的列和值已核对。",
+      "notes_are_not_metric_reference": true,
+      "notes_automatically_scored": false
+    },
+    "reference_review": {
+      "method": "assistant_reviewed_original_pdf_text_and_complete_rendered_pages",
+      "reviewed_pdf_pages": [
+        8
+      ],
+      "review_date": "2026-10-28",
+      "independent_human_review": false,
+      "review_passes": [
+        "original_source_verification",
+        "whole_set_scope_and_answer_consistency"
+      ]
+    },
+    "source_aliases": [
+      "1634201919639478.pdf"
+    ],
+    "document_key": "R",
+    "document_id": "72d9abf8420e7e32",
+    "document_title": "千兆企业VPN路由器安装手册",
+    "document_scope": "按本地2019版千兆企业VPN安装手册；一般示例以TL-R478G+为准，不套用另一份商用用户手册的界面。",
+    "evidence_anchors_usage": "辅助定位；文字锚点命中不等于事实正确，不用该字段强制掩盖解析缺陷。",
+    "expected_behavior": "answer_from_specified_document",
+    "task_type": "single_turn_document_qa",
+    "question_fingerprint": "ad20158a6c4dc364ca5172789a40a118db9ae196842b9157a52e0caab510d133",
+    "difficulty": "basic",
+    "test_dimensions": [
+      "evidence_retrieval",
+      "answer_factuality",
+      "document_scope",
+      "table_or_merged_cell_reading",
+      "model_or_example_scope"
+    ],
+    "origin_dataset_version": "manual-qa-v3-50-reviewed-20261028"
+  },
+  {
+    "id": "Q06",
+    "dataset_version": "manual-qa-v4-70-reviewed-20261028",
+    "split": "development",
+    "category": "配件适用范围",
+    "source": "TP-LINK_千兆企业VPN路由器_安装手册.pdf",
+    "markdown_file": "TP-LINK_千兆企业VPN路由器_安装手册.md",
+    "models": [
+      "TL-R473G",
+      "TL-R483G"
+    ],
+    "question": "根据《千兆企业VPN路由器安装手册》，哪两个型号不提供机架安装用的 L 型支架？",
+    "reference": "TL-R473G 和 TL-R483G 不提供L型支架。",
+    "reference_pdf_pages": [
+      13
+    ],
+    "reference_section": "2.1 物品清单 / 注意",
+    "expected_sources": [
+      "TP-LINK_千兆企业VPN路由器_安装手册.pdf"
+    ],
+    "evidence_anchors": [
+      "TL-R473G/TL-R483G不提供L型支架"
+    ],
+    "source_sha256": "72d9abf8420e7e3290488c9e753bad21afa86d62bdd51824845e2a9e6a0292ed",
+    "required_facts": [
+      {
+        "text": "TL-R473G 和 TL-R483G 不提供L型支架",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 13
+          }
+        ],
+        "id": "Q06_F01"
+      }
+    ],
+    "scope_evidence": [],
+    "evaluation_notes": {
+      "scope_and_acceptance": "原文物品清单注意事项直接写明，不依赖尺寸或机架适配性推断。",
+      "notes_are_not_metric_reference": true,
+      "notes_automatically_scored": false
+    },
+    "reference_review": {
+      "method": "assistant_reviewed_original_pdf_text_and_complete_rendered_pages",
+      "reviewed_pdf_pages": [
+        13
+      ],
+      "review_date": "2026-10-28",
+      "independent_human_review": false,
+      "review_passes": [
+        "original_source_verification",
+        "whole_set_scope_and_answer_consistency"
+      ]
+    },
+    "source_aliases": [
+      "1634201919639478.pdf"
+    ],
+    "document_key": "R",
+    "document_id": "72d9abf8420e7e32",
+    "document_title": "千兆企业VPN路由器安装手册",
+    "document_scope": "按本地2019版千兆企业VPN安装手册；一般示例以TL-R478G+为准，不套用另一份商用用户手册的界面。",
+    "evidence_anchors_usage": "辅助定位；文字锚点命中不等于事实正确，不用该字段强制掩盖解析缺陷。",
+    "expected_behavior": "answer_from_specified_document",
+    "task_type": "single_turn_document_qa",
+    "question_fingerprint": "05123080d5630d521746c46ad73ca6d1420b2f0b2222e8ef10e04e838bc5c10d",
+    "difficulty": "basic",
+    "test_dimensions": [
+      "evidence_retrieval",
+      "answer_factuality",
+      "document_scope",
+      "model_or_example_scope"
+    ],
+    "origin_dataset_version": "manual-qa-v3-50-reviewed-20261028"
+  },
+  {
+    "id": "Q07",
+    "dataset_version": "manual-qa-v4-70-reviewed-20261028",
+    "split": "development",
+    "category": "操作步骤",
+    "source": "TP-LINK_千兆企业VPN路由器_安装手册.pdf",
+    "markdown_file": "TP-LINK_千兆企业VPN路由器_安装手册.md",
+    "models": [
+      "TL-R478G+"
+    ],
+    "question": "根据《千兆企业VPN路由器安装手册》，TL-R478G+ 首次通过电脑进行本地管理时，电脑应接哪个口，IP 获取方式应怎样设置？",
+    "reference": "普通PC使用网线连接路由器任意一个LAN口；将PC设置为自动获取IP地址。",
+    "reference_pdf_pages": [
+      19
+    ],
+    "reference_section": "4.1 设置计算机",
+    "expected_sources": [
+      "TP-LINK_千兆企业VPN路由器_安装手册.pdf"
+    ],
+    "evidence_anchors": [
+      "任意一个LAN口",
+      "自动获取IP地址"
+    ],
+    "source_sha256": "72d9abf8420e7e3290488c9e753bad21afa86d62bdd51824845e2a9e6a0292ed",
+    "required_facts": [
+      {
+        "text": "普通PC使用网线连接路由器任意一个LAN口",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 19
+          }
+        ],
+        "id": "Q07_F01"
+      },
+      {
+        "text": "将PC设置为自动获取IP地址",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 19
+          }
+        ],
+        "id": "Q07_F02"
+      }
+    ],
+    "scope_evidence": [],
+    "evaluation_notes": {
+      "scope_and_acceptance": "只要求连接LAN口和自动获取IP；不要求域名、密码规则或端口总数。",
+      "notes_are_not_metric_reference": true,
+      "notes_automatically_scored": false
+    },
+    "reference_review": {
+      "method": "assistant_reviewed_original_pdf_text_and_complete_rendered_pages",
+      "reviewed_pdf_pages": [
+        19
+      ],
+      "review_date": "2026-10-28",
+      "independent_human_review": false,
+      "review_passes": [
+        "original_source_verification",
+        "whole_set_scope_and_answer_consistency"
+      ]
+    },
+    "source_aliases": [
+      "1634201919639478.pdf"
+    ],
+    "document_key": "R",
+    "document_id": "72d9abf8420e7e32",
+    "document_title": "千兆企业VPN路由器安装手册",
+    "document_scope": "按本地2019版千兆企业VPN安装手册；一般示例以TL-R478G+为准，不套用另一份商用用户手册的界面。",
+    "evidence_anchors_usage": "辅助定位；文字锚点命中不等于事实正确，不用该字段强制掩盖解析缺陷。",
+    "expected_behavior": "answer_from_specified_document",
+    "task_type": "single_turn_document_qa",
+    "question_fingerprint": "023b793500b5e4fd86138a9efb28dad2ba17ed69c2bd638bc3990b41c74ecea6",
+    "difficulty": "basic",
+    "test_dimensions": [
+      "evidence_retrieval",
+      "answer_factuality",
+      "document_scope",
+      "model_or_example_scope"
+    ],
+    "origin_dataset_version": "manual-qa-v3-50-reviewed-20261028"
+  },
+  {
+    "id": "Q08",
+    "dataset_version": "manual-qa-v4-70-reviewed-20261028",
+    "split": "development",
+    "category": "恢复操作",
+    "source": "TP-LINK_企业级无线VPN路由器_安装手册.pdf",
+    "markdown_file": "TP-LINK_企业级无线VPN路由器_安装手册.md",
+    "models": [
+      "TL-WAR450L"
+    ],
+    "question": "按照《企业级无线VPN路由器安装手册》，TL-WAR450L 忘记管理账号和密码后，怎样用 RESET 键恢复出厂设置？请说明按键时的供电状态、松开时机和松开后的设备动作。",
+    "reference": "在通电状态下长按RESET键；待系统指示灯闪烁5次后松开RESET键；路由器将自动恢复出厂设置并重启。",
+    "reference_pdf_pages": [
+      20
+    ],
+    "reference_section": "附录A / 问题1：忘记路由器用户名和密码",
+    "expected_sources": [
+      "TP-LINK_企业级无线VPN路由器_安装手册.pdf"
+    ],
+    "evidence_anchors": [
+      "通电状态下",
+      "闪烁5次后松开",
+      "自动恢复出厂设置并重启"
+    ],
+    "source_sha256": "326cd0baac01f1d7d719adf4f1cdb88611ae324e92595fbd0a65be2bed9137fb",
+    "required_facts": [
+      {
+        "text": "在通电状态下长按RESET键",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 20
+          }
+        ],
+        "id": "Q08_F01"
+      },
+      {
+        "text": "待系统指示灯闪烁5次后松开RESET键",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 20
+          }
+        ],
+        "id": "Q08_F02"
+      },
+      {
+        "text": "路由器将自动恢复出厂设置并重启",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 20
+          }
+        ],
+        "id": "Q08_F03"
+      }
+    ],
+    "scope_evidence": [],
+    "evaluation_notes": {
+      "scope_and_acceptance": "只考复位操作、松开时机及自动重启；不要求复位后的域名或新建账号。闪烁5次不等于按住5秒。",
+      "notes_are_not_metric_reference": true,
+      "notes_automatically_scored": false
+    },
+    "reference_review": {
+      "method": "assistant_reviewed_original_pdf_text_and_complete_rendered_pages",
+      "reviewed_pdf_pages": [
+        20
+      ],
+      "review_date": "2026-10-28",
+      "independent_human_review": false,
+      "review_passes": [
+        "original_source_verification",
+        "whole_set_scope_and_answer_consistency"
+      ]
+    },
+    "source_aliases": [
+      "461d683c-a8ab-4995-ad65-7355f24e5b9d.pdf"
+    ],
+    "document_key": "WAR",
+    "document_id": "326cd0baac01f1d7",
+    "document_title": "企业级无线VPN路由器安装手册",
+    "document_scope": "按本地2023版企业级无线VPN安装手册；一般以TL-WAR450L为例，第4.2节向导注明以TL-WAR1300L为例。",
+    "evidence_anchors_usage": "辅助定位；文字锚点命中不等于事实正确，不用该字段强制掩盖解析缺陷。",
+    "expected_behavior": "answer_from_specified_document",
+    "task_type": "single_turn_document_qa",
+    "question_fingerprint": "beb25da0b89dd85ba266e33085d1325a49517d3185e4d4d87fc5d3b1e56418bb",
+    "difficulty": "intermediate",
+    "test_dimensions": [
+      "evidence_retrieval",
+      "answer_factuality",
+      "document_scope",
+      "model_or_example_scope"
+    ],
+    "origin_dataset_version": "manual-qa-v3-50-reviewed-20261028"
+  },
+  {
+    "id": "Q09",
+    "dataset_version": "manual-qa-v4-70-reviewed-20261028",
+    "split": "development",
+    "category": "密码约束",
+    "source": "TP-LINK_企业级无线VPN路由器_安装手册.pdf",
+    "markdown_file": "TP-LINK_企业级无线VPN路由器_安装手册.md",
+    "models": [],
+    "question": "根据《企业级无线VPN路由器安装手册》第4.2节，首次创建管理员账号时，密码长度范围是多少？可以包含空格吗？",
+    "reference": "密码长度为6至15位；密码不能包含空格。",
+    "reference_pdf_pages": [
+      14
+    ],
+    "reference_section": "4.2 设置路由器 / 用户名与密码说明",
+    "expected_sources": [
+      "TP-LINK_企业级无线VPN路由器_安装手册.pdf"
+    ],
+    "evidence_anchors": [
+      "密码支持输入6-15位",
+      "不包括空格"
+    ],
+    "source_sha256": "326cd0baac01f1d7d719adf4f1cdb88611ae324e92595fbd0a65be2bed9137fb",
+    "required_facts": [
+      {
+        "text": "密码长度为6至15位",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 14
+          }
+        ],
+        "id": "Q09_F01"
+      },
+      {
+        "text": "密码不能包含空格",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 14
+          }
+        ],
+        "id": "Q09_F02"
+      }
+    ],
+    "scope_evidence": [],
+    "evaluation_notes": {
+      "scope_and_acceptance": "限定手册第4.2节，不把示例界面规则无条件推广到所有硬件/固件；不要求用户名或其他字符规则。",
+      "notes_are_not_metric_reference": true,
+      "notes_automatically_scored": false
+    },
+    "reference_review": {
+      "method": "assistant_reviewed_original_pdf_text_and_complete_rendered_pages",
+      "reviewed_pdf_pages": [
+        14
+      ],
+      "review_date": "2026-10-28",
+      "independent_human_review": false,
+      "review_passes": [
+        "original_source_verification",
+        "whole_set_scope_and_answer_consistency"
+      ]
+    },
+    "source_aliases": [
+      "461d683c-a8ab-4995-ad65-7355f24e5b9d.pdf"
+    ],
+    "document_key": "WAR",
+    "document_id": "326cd0baac01f1d7",
+    "document_title": "企业级无线VPN路由器安装手册",
+    "document_scope": "按本地2023版企业级无线VPN安装手册；一般以TL-WAR450L为例，第4.2节向导注明以TL-WAR1300L为例。",
+    "evidence_anchors_usage": "辅助定位；文字锚点命中不等于事实正确，不用该字段强制掩盖解析缺陷。",
+    "expected_behavior": "answer_from_specified_document",
+    "task_type": "single_turn_document_qa",
+    "question_fingerprint": "90da2b37f6722b76468086109288f4e9ab73066152542014097ac94eb7694873",
+    "difficulty": "basic",
+    "test_dimensions": [
+      "evidence_retrieval",
+      "answer_factuality",
+      "document_scope"
+    ],
+    "origin_dataset_version": "manual-qa-v3-50-reviewed-20261028"
+  },
+  {
+    "id": "Q10",
+    "dataset_version": "manual-qa-v4-70-reviewed-20261028",
+    "split": "development",
+    "category": "型号参数表格",
+    "source": "TP-LINK_企业级无线VPN路由器_安装手册.pdf",
+    "markdown_file": "TP-LINK_企业级无线VPN路由器_安装手册.md",
+    "models": [
+      "TL-WAR1208L",
+      "TL-WAR1200L"
+    ],
+    "question": "根据《企业级无线VPN路由器安装手册》附录B，TL-WAR1208L 和 TL-WAR1200L 的固定 LAN 端口分别有几个？不要包含 WAN/LAN 可切换端口。",
+    "reference": "TL-WAR1208L 有5个固定LAN端口；TL-WAR1200L 有1个固定LAN端口。",
+    "reference_pdf_pages": [
+      21
+    ],
+    "reference_section": "附录B / 硬件规格",
+    "expected_sources": [
+      "TP-LINK_企业级无线VPN路由器_安装手册.pdf"
+    ],
+    "evidence_anchors": [
+      "TL-WAR1208L",
+      "TL-WAR1200L",
+      "1GE<br>5GE"
+    ],
+    "source_sha256": "326cd0baac01f1d7d719adf4f1cdb88611ae324e92595fbd0a65be2bed9137fb",
+    "required_facts": [
+      {
+        "text": "TL-WAR1208L 有5个固定LAN端口",
+        "evidence": [
+          {
+            "kind": "table_cell",
+            "pdf_page": 21,
+            "row_label": "LAN端口",
+            "column_label": "TL-WAR1208L",
+            "cell_value": "5GE",
+            "visual_verified": true
+          }
+        ],
+        "id": "Q10_F01"
+      },
+      {
+        "text": "TL-WAR1200L 有1个固定LAN端口",
+        "evidence": [
+          {
+            "kind": "table_cell",
+            "pdf_page": 21,
+            "row_label": "LAN端口",
+            "column_label": "TL-WAR1200L",
+            "cell_value": "1GE",
+            "visual_verified": true
+          }
+        ],
+        "id": "Q10_F02"
+      }
+    ],
+    "scope_evidence": [],
+    "evaluation_notes": {
+      "scope_and_acceptance": "只考固定LAN数量；原PDF独立两列，Markdown合并了1200L/1208L列，此解析缺陷不构成题目错误。",
+      "notes_are_not_metric_reference": true,
+      "notes_automatically_scored": false
+    },
+    "reference_review": {
+      "method": "assistant_reviewed_original_pdf_text_and_complete_rendered_pages",
+      "reviewed_pdf_pages": [
+        21
+      ],
+      "review_date": "2026-10-28",
+      "independent_human_review": false,
+      "review_passes": [
+        "original_source_verification",
+        "whole_set_scope_and_answer_consistency"
+      ]
+    },
+    "source_aliases": [
+      "461d683c-a8ab-4995-ad65-7355f24e5b9d.pdf"
+    ],
+    "document_key": "WAR",
+    "document_id": "326cd0baac01f1d7",
+    "document_title": "企业级无线VPN路由器安装手册",
+    "document_scope": "按本地2023版企业级无线VPN安装手册；一般以TL-WAR450L为例，第4.2节向导注明以TL-WAR1300L为例。",
+    "evidence_anchors_usage": "辅助定位；文字锚点命中不等于事实正确，不用该字段强制掩盖解析缺陷。",
+    "expected_behavior": "answer_from_specified_document",
+    "task_type": "single_turn_document_qa",
+    "question_fingerprint": "d3b719c4b2bd76a80a6a5eb5a1dd2766369e72121e11078fef744e2b9a99c9ad",
+    "difficulty": "basic",
+    "test_dimensions": [
+      "evidence_retrieval",
+      "answer_factuality",
+      "document_scope",
+      "table_or_merged_cell_reading",
+      "model_or_example_scope"
+    ],
+    "origin_dataset_version": "manual-qa-v3-50-reviewed-20261028"
+  },
+  {
+    "id": "Q11",
+    "dataset_version": "manual-qa-v4-70-reviewed-20261028",
+    "split": "development",
+    "category": "型号定位",
+    "source": "TL-ER8920T-V1.0安装手册-1.0.5.pdf",
+    "markdown_file": "TL-ER8920T-V1.0安装手册-1.0.5.md",
+    "models": [
+      "TL-ER7520G",
+      "TL-ER8920T"
+    ],
+    "question": "按《TL-ER8920T 安装手册》第3.1节，出厂状态下 TL-ER7520G 和 TL-ER8920T 的管理端口分别是哪一个？",
+    "reference": "TL-ER7520G 的出厂管理端口为端口5；TL-ER8920T 的出厂管理端口为GE8。",
+    "reference_pdf_pages": [
+      13
+    ],
+    "reference_section": "3.1 连接线缆",
+    "expected_sources": [
+      "TL-ER8920T-V1.0安装手册-1.0.5.pdf"
+    ],
+    "evidence_anchors": [
+      "TL-ER7520G管理端口为端口5",
+      "TL-ER8820T/TL-ER8920T管理端口为GE8"
+    ],
+    "source_sha256": "c89b0e21e3c0ff24bfe7a972e0c665fc9bc13a47344b96cf72901db1be3196b8",
+    "required_facts": [
+      {
+        "text": "TL-ER7520G 的出厂管理端口为端口5",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 13
+          }
+        ],
+        "id": "Q11_F01"
+      },
+      {
+        "text": "TL-ER8920T 的出厂管理端口为GE8",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 13
+          }
+        ],
+        "id": "Q11_F02"
+      }
+    ],
+    "scope_evidence": [],
+    "evaluation_notes": {
+      "scope_and_acceptance": "第4.1节示例未单列8920T；第3.1节已明确说明。",
+      "notes_are_not_metric_reference": true,
+      "notes_automatically_scored": false
+    },
+    "reference_review": {
+      "method": "assistant_reviewed_original_pdf_text_and_complete_rendered_pages",
+      "reviewed_pdf_pages": [
+        13
+      ],
+      "review_date": "2026-10-28",
+      "independent_human_review": false,
+      "review_passes": [
+        "original_source_verification",
+        "whole_set_scope_and_answer_consistency"
+      ]
+    },
+    "document_key": "ER",
+    "document_id": "c89b0e21e3c0ff24",
+    "document_title": "TL-ER8920T 安装手册",
+    "document_scope": "按本地1.0.5版安装手册，涵盖TL-ER7520G、TL-ER8820T、TL-ER8920T；以题干指定型号及具体章节为准。",
+    "evidence_anchors_usage": "辅助定位；文字锚点命中不等于事实正确，不用该字段强制掩盖解析缺陷。",
+    "expected_behavior": "answer_from_specified_document",
+    "task_type": "single_turn_document_qa",
+    "question_fingerprint": "f4875c7b85cb3cfa99a3ffadfc0d43d7b797199c6e311c62739ac186035bb4ed",
+    "difficulty": "intermediate",
+    "test_dimensions": [
+      "evidence_retrieval",
+      "answer_factuality",
+      "document_scope",
+      "model_or_example_scope"
+    ],
+    "origin_dataset_version": "manual-qa-v3-50-reviewed-20261028"
+  },
+  {
+    "id": "Q12",
+    "dataset_version": "manual-qa-v4-70-reviewed-20261028",
+    "split": "development",
+    "category": "网络参数",
+    "source": "TL-ER8920T-V1.0安装手册-1.0.5.pdf",
+    "markdown_file": "TL-ER8920T-V1.0安装手册-1.0.5.md",
+    "models": [
+      "TL-ER8920T"
+    ],
+    "question": "按照《TL-ER8920T 安装手册》第4.1节的 WEB 登录步骤，电脑的本地 IP 地址范围、子网掩码和默认网关应怎样设置？",
+    "reference": "电脑IP设置为192.168.1.X，其中X为2至254的任意整数；子网掩码为255.255.255.0；默认网关为192.168.1.1。",
+    "reference_pdf_pages": [
+      17
+    ],
+    "reference_section": "4.1 WEB登录",
+    "expected_sources": [
+      "TL-ER8920T-V1.0安装手册-1.0.5.pdf"
+    ],
+    "evidence_anchors": [
+      "192.168.1.X",
+      "X为2～254中任意整数",
+      "255.255.255.0",
+      "默认网关为192.168.1.1"
+    ],
+    "source_sha256": "c89b0e21e3c0ff24bfe7a972e0c665fc9bc13a47344b96cf72901db1be3196b8",
+    "required_facts": [
+      {
+        "text": "电脑IP设置为192.168.1.X，其中X为2至254的任意整数",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 17
+          }
+        ],
+        "id": "Q12_F01"
+      },
+      {
+        "text": "子网掩码为255.255.255.0",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 17
+          }
+        ],
+        "id": "Q12_F02"
+      },
+      {
+        "text": "默认网关为192.168.1.1",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 17
+          }
+        ],
+        "id": "Q12_F03"
+      }
+    ],
+    "scope_evidence": [],
+    "evaluation_notes": {
+      "scope_and_acceptance": "截图中192.168.1.100只是示例，不是唯一可接受IP。",
+      "notes_are_not_metric_reference": true,
+      "notes_automatically_scored": false
+    },
+    "reference_review": {
+      "method": "assistant_reviewed_original_pdf_text_and_complete_rendered_pages",
+      "reviewed_pdf_pages": [
+        17
+      ],
+      "review_date": "2026-10-28",
+      "independent_human_review": false,
+      "review_passes": [
+        "original_source_verification",
+        "whole_set_scope_and_answer_consistency"
+      ]
+    },
+    "document_key": "ER",
+    "document_id": "c89b0e21e3c0ff24",
+    "document_title": "TL-ER8920T 安装手册",
+    "document_scope": "按本地1.0.5版安装手册，涵盖TL-ER7520G、TL-ER8820T、TL-ER8920T；以题干指定型号及具体章节为准。",
+    "evidence_anchors_usage": "辅助定位；文字锚点命中不等于事实正确，不用该字段强制掩盖解析缺陷。",
+    "expected_behavior": "answer_from_specified_document",
+    "task_type": "single_turn_document_qa",
+    "question_fingerprint": "a625dcf2212fa379735d281c73198e38ab0022bec3cf0647204e8a42ee62948f",
+    "difficulty": "intermediate",
+    "test_dimensions": [
+      "evidence_retrieval",
+      "answer_factuality",
+      "document_scope",
+      "model_or_example_scope"
+    ],
+    "origin_dataset_version": "manual-qa-v3-50-reviewed-20261028"
+  },
+  {
+    "id": "Q13",
+    "dataset_version": "manual-qa-v4-70-reviewed-20261028",
+    "split": "development",
+    "category": "连接步骤与前提",
+    "source": "TL-ER8920T-V1.0安装手册-1.0.5.pdf",
+    "markdown_file": "TL-ER8920T-V1.0安装手册-1.0.5.md",
+    "models": [
+      "TL-ER8920T"
+    ],
+    "question": "根据《TL-ER8920T 安装手册》，Console 连接线两端分别是什么接头、应接到哪里？拔插连接线时路由器应处于什么状态？",
+    "reference": "Console线的RJ45端连接路由器Console端口；另一端RS232 DB9公头连接计算机；拔插Console线时路由器应处于断电状态。",
+    "reference_pdf_pages": [
+      14
+    ],
+    "reference_section": "3.3 连接Console端口",
+    "expected_sources": [
+      "TL-ER8920T-V1.0安装手册-1.0.5.pdf"
+    ],
+    "evidence_anchors": [
+      "RJ45端连入路由器",
+      "RS232 DB9公头连入计算机",
+      "应确保路由器处于断电状态"
+    ],
+    "source_sha256": "c89b0e21e3c0ff24bfe7a972e0c665fc9bc13a47344b96cf72901db1be3196b8",
+    "required_facts": [
+      {
+        "text": "Console线的RJ45端连接路由器Console端口",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 14
+          }
+        ],
+        "id": "Q13_F01"
+      },
+      {
+        "text": "另一端RS232 DB9公头连接计算机",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 14
+          }
+        ],
+        "id": "Q13_F02"
+      },
+      {
+        "text": "拔插Console线时路由器应处于断电状态",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 14
+          }
+        ],
+        "id": "Q13_F03"
+      }
+    ],
+    "scope_evidence": [],
+    "evaluation_notes": {
+      "scope_and_acceptance": "不要求用户手册另述的波特率等参数。",
+      "notes_are_not_metric_reference": true,
+      "notes_automatically_scored": false
+    },
+    "reference_review": {
+      "method": "assistant_reviewed_original_pdf_text_and_complete_rendered_pages",
+      "reviewed_pdf_pages": [
+        14
+      ],
+      "review_date": "2026-10-28",
+      "independent_human_review": false,
+      "review_passes": [
+        "original_source_verification",
+        "whole_set_scope_and_answer_consistency"
+      ]
+    },
+    "document_key": "ER",
+    "document_id": "c89b0e21e3c0ff24",
+    "document_title": "TL-ER8920T 安装手册",
+    "document_scope": "按本地1.0.5版安装手册，涵盖TL-ER7520G、TL-ER8820T、TL-ER8920T；以题干指定型号及具体章节为准。",
+    "evidence_anchors_usage": "辅助定位；文字锚点命中不等于事实正确，不用该字段强制掩盖解析缺陷。",
+    "expected_behavior": "answer_from_specified_document",
+    "task_type": "single_turn_document_qa",
+    "question_fingerprint": "6e82dfad537a968b713dc4dc25ad055d3ba11ff861496b0d8f64c78c9c9e8453",
+    "difficulty": "intermediate",
+    "test_dimensions": [
+      "evidence_retrieval",
+      "answer_factuality",
+      "document_scope",
+      "model_or_example_scope"
+    ],
+    "origin_dataset_version": "manual-qa-v3-50-reviewed-20261028"
+  },
+  {
+    "id": "Q14",
+    "dataset_version": "manual-qa-v4-70-reviewed-20261028",
+    "split": "development",
+    "category": "配件连接与方向",
+    "source": "TL-ER8920T-V1.0安装手册-1.0.5.pdf",
+    "markdown_file": "TL-ER8920T-V1.0安装手册-1.0.5.md",
+    "models": [
+      "TL-ER8920T",
+      "TL-RPS150"
+    ],
+    "question": "按照《TL-ER8920T 安装手册》中 TL-RPS150 的连接说明，连接前应如何处理 TL-RPS150 的电源？直流线标有 TOP 和带定位卡片的两端分别接哪里、哪一面朝上？",
+    "reference": "连接设备和TL-RPS150前，先将TL-RPS150断电；标有TOP的一端插入路由器RPS输入接口；带定位卡片的一端插入TL-RPS150直流输出接口；两端插头带TOP字样和定位卡片的一面均朝上。",
+    "reference_pdf_pages": [
+      15
+    ],
+    "reference_section": "3.5 通过冗余电源给设备供电",
+    "expected_sources": [
+      "TL-ER8920T-V1.0安装手册-1.0.5.pdf"
+    ],
+    "evidence_anchors": [
+      "先将TL-RPS150断电",
+      "设备的RPS输入接口",
+      "TL-RPS150的直流输出接口",
+      "一面朝上"
+    ],
+    "source_sha256": "c89b0e21e3c0ff24bfe7a972e0c665fc9bc13a47344b96cf72901db1be3196b8",
+    "required_facts": [
+      {
+        "text": "连接设备和TL-RPS150前，先将TL-RPS150断电",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 15
+          }
+        ],
+        "id": "Q14_F01"
+      },
+      {
+        "text": "标有TOP的一端插入路由器RPS输入接口",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 15
+          }
+        ],
+        "id": "Q14_F02"
+      },
+      {
+        "text": "带定位卡片的一端插入TL-RPS150直流输出接口",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 15
+          }
+        ],
+        "id": "Q14_F03"
+      },
+      {
+        "text": "两端插头带TOP字样和定位卡片的一面均朝上",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 15
+          }
+        ],
+        "id": "Q14_F04"
+      }
+    ],
+    "scope_evidence": [],
+    "evaluation_notes": {
+      "scope_and_acceptance": "没有问完整安装过程，不要求拆保护面板或交流线接法。",
+      "notes_are_not_metric_reference": true,
+      "notes_automatically_scored": false
+    },
+    "reference_review": {
+      "method": "assistant_reviewed_original_pdf_text_and_complete_rendered_pages",
+      "reviewed_pdf_pages": [
+        15
+      ],
+      "review_date": "2026-10-28",
+      "independent_human_review": false,
+      "review_passes": [
+        "original_source_verification",
+        "whole_set_scope_and_answer_consistency"
+      ]
+    },
+    "document_key": "ER",
+    "document_id": "c89b0e21e3c0ff24",
+    "document_title": "TL-ER8920T 安装手册",
+    "document_scope": "按本地1.0.5版安装手册，涵盖TL-ER7520G、TL-ER8820T、TL-ER8920T；以题干指定型号及具体章节为准。",
+    "evidence_anchors_usage": "辅助定位；文字锚点命中不等于事实正确，不用该字段强制掩盖解析缺陷。",
+    "expected_behavior": "answer_from_specified_document",
+    "task_type": "single_turn_document_qa",
+    "question_fingerprint": "64c630612ab05254b656fae3d4337d7487f86c7583a23cdb7106bd2f2a0e30a3",
+    "difficulty": "intermediate",
+    "test_dimensions": [
+      "evidence_retrieval",
+      "answer_factuality",
+      "document_scope",
+      "model_or_example_scope"
+    ],
+    "origin_dataset_version": "manual-qa-v3-50-reviewed-20261028"
+  },
+  {
+    "id": "Q15",
+    "dataset_version": "manual-qa-v4-70-reviewed-20261028",
+    "split": "development",
+    "category": "启动状态判读",
+    "source": "TL-ER8920T-V1.0安装手册-1.0.5.pdf",
+    "markdown_file": "TL-ER8920T-V1.0安装手册-1.0.5.md",
+    "models": [
+      "TL-ER8920T"
+    ],
+    "question": "根据《TL-ER8920T 安装手册》第3.6节，TL-ER8920T 上电后 SYS 灯快速闪烁表示什么？这个过程可能持续多久，什么闪烁状态表示初始化完成？",
+    "reference": "SYS快速闪烁表示系统正在初始化；初始化过程可能需要数分钟；SYS以每秒1次的频率闪烁表示初始化完成。",
+    "reference_pdf_pages": [
+      16
+    ],
+    "reference_section": "3.6 设备初始化",
+    "expected_sources": [
+      "TL-ER8920T-V1.0安装手册-1.0.5.pdf"
+    ],
+    "evidence_anchors": [
+      "SYS指示灯快速闪烁表示系统正在初始化",
+      "每秒1次的频率闪烁"
+    ],
+    "source_sha256": "c89b0e21e3c0ff24bfe7a972e0c665fc9bc13a47344b96cf72901db1be3196b8",
+    "required_facts": [
+      {
+        "text": "SYS快速闪烁表示系统正在初始化",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 16
+          }
+        ],
+        "id": "Q15_F01"
+      },
+      {
+        "text": "初始化过程可能需要数分钟",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 16
+          }
+        ],
+        "id": "Q15_F02"
+      },
+      {
+        "text": "SYS以每秒1次的频率闪烁表示初始化完成",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 16
+          }
+        ],
+        "id": "Q15_F03"
+      }
+    ],
+    "scope_evidence": [],
+    "evaluation_notes": {
+      "scope_and_acceptance": "数分钟不是精确秒数，不应编造固定超时时限。",
+      "notes_are_not_metric_reference": true,
+      "notes_automatically_scored": false
+    },
+    "reference_review": {
+      "method": "assistant_reviewed_original_pdf_text_and_complete_rendered_pages",
+      "reviewed_pdf_pages": [
+        16
+      ],
+      "review_date": "2026-10-28",
+      "independent_human_review": false,
+      "review_passes": [
+        "original_source_verification",
+        "whole_set_scope_and_answer_consistency"
+      ]
+    },
+    "document_key": "ER",
+    "document_id": "c89b0e21e3c0ff24",
+    "document_title": "TL-ER8920T 安装手册",
+    "document_scope": "按本地1.0.5版安装手册，涵盖TL-ER7520G、TL-ER8820T、TL-ER8920T；以题干指定型号及具体章节为准。",
+    "evidence_anchors_usage": "辅助定位；文字锚点命中不等于事实正确，不用该字段强制掩盖解析缺陷。",
+    "expected_behavior": "answer_from_specified_document",
+    "task_type": "single_turn_document_qa",
+    "question_fingerprint": "f7920670a9cd8db4c865d48cd7b5c9d13cf41c84b533bf792cffa0089367f8fe",
+    "difficulty": "intermediate",
+    "test_dimensions": [
+      "evidence_retrieval",
+      "answer_factuality",
+      "document_scope",
+      "model_or_example_scope"
+    ],
+    "origin_dataset_version": "manual-qa-v3-50-reviewed-20261028"
+  },
+  {
+    "id": "Q16",
+    "dataset_version": "manual-qa-v4-70-reviewed-20261028",
+    "split": "development",
+    "category": "硬件规格表格",
+    "source": "TL-ER8920T-V1.0安装手册-1.0.5.pdf",
+    "markdown_file": "TL-ER8920T-V1.0安装手册-1.0.5.md",
+    "models": [
+      "TL-ER8920T"
+    ],
+    "question": "根据《TL-ER8920T 安装手册》附录B，TL-ER8920T 有多少个千兆 RJ45 端口、多少个万兆 SFP+ 端口？",
+    "reference": "TL-ER8920T 有8个千兆RJ45端口；TL-ER8920T 有2个万兆SFP+端口。",
+    "reference_pdf_pages": [
+      21
+    ],
+    "reference_section": "附录B / 硬件规格",
+    "expected_sources": [
+      "TL-ER8920T-V1.0安装手册-1.0.5.pdf"
+    ],
+    "evidence_anchors": [
+      "千兆RJ45端口",
+      "万兆SFP+端口",
+      "8个",
+      "2个"
+    ],
+    "source_sha256": "c89b0e21e3c0ff24bfe7a972e0c665fc9bc13a47344b96cf72901db1be3196b8",
+    "required_facts": [
+      {
+        "text": "TL-ER8920T 有8个千兆RJ45端口",
+        "evidence": [
+          {
+            "kind": "table_cell",
+            "pdf_page": 21,
+            "row_label": "千兆RJ45端口",
+            "column_label": "TL-ER8920T",
+            "cell_value": "8个",
+            "visual_verified": true
+          }
+        ],
+        "id": "Q16_F01"
+      },
+      {
+        "text": "TL-ER8920T 有2个万兆SFP+端口",
+        "evidence": [
+          {
+            "kind": "table_cell",
+            "pdf_page": 21,
+            "row_label": "万兆SFP+端口",
+            "column_label": "TL-ER8920T",
+            "cell_value": "2个",
+            "visual_verified": true
+          }
+        ],
+        "id": "Q16_F02"
+      }
+    ],
+    "scope_evidence": [],
+    "evaluation_notes": {
+      "scope_and_acceptance": "8个和2个是跨8820T/8920T的合并单元格，已核对原图；Console另计。",
+      "notes_are_not_metric_reference": true,
+      "notes_automatically_scored": false
+    },
+    "reference_review": {
+      "method": "assistant_reviewed_original_pdf_text_and_complete_rendered_pages",
+      "reviewed_pdf_pages": [
+        21
+      ],
+      "review_date": "2026-10-28",
+      "independent_human_review": false,
+      "review_passes": [
+        "original_source_verification",
+        "whole_set_scope_and_answer_consistency"
+      ]
+    },
+    "document_key": "ER",
+    "document_id": "c89b0e21e3c0ff24",
+    "document_title": "TL-ER8920T 安装手册",
+    "document_scope": "按本地1.0.5版安装手册，涵盖TL-ER7520G、TL-ER8820T、TL-ER8920T；以题干指定型号及具体章节为准。",
+    "evidence_anchors_usage": "辅助定位；文字锚点命中不等于事实正确，不用该字段强制掩盖解析缺陷。",
+    "expected_behavior": "answer_from_specified_document",
+    "task_type": "single_turn_document_qa",
+    "question_fingerprint": "76607cd3aeb3bdf55ed05e8cff952003455c89820b45a6d8056d66c18df573d2",
+    "difficulty": "basic",
+    "test_dimensions": [
+      "evidence_retrieval",
+      "answer_factuality",
+      "document_scope",
+      "table_or_merged_cell_reading",
+      "model_or_example_scope"
+    ],
+    "origin_dataset_version": "manual-qa-v3-50-reviewed-20261028"
+  },
+  {
+    "id": "Q17",
+    "dataset_version": "manual-qa-v4-70-reviewed-20261028",
+    "split": "development",
+    "category": "上网方式比较",
+    "source": "TP-LINK_千兆企业VPN路由器_安装手册.pdf",
+    "markdown_file": "TP-LINK_千兆企业VPN路由器_安装手册.md",
+    "models": [],
+    "question": "根据《千兆企业VPN路由器安装手册》，在快速配置的“上网方式”页面选择 PPPoE 与动态 IP 时，分别需要手动填写什么？",
+    "reference": "PPPoE需填写网络服务商提供的上网账号和密码；动态IP会自动从网络服务商获取IP地址，该上网方式页面不需手动填写上网参数。",
+    "reference_pdf_pages": [
+      20
+    ],
+    "reference_section": "4.2 设置路由器 / 步骤4",
+    "expected_sources": [
+      "TP-LINK_千兆企业VPN路由器_安装手册.pdf"
+    ],
+    "evidence_anchors": [
+      "网络服务商提供的上网账号和密码",
+      "不需要填写任何内容"
+    ],
+    "source_sha256": "72d9abf8420e7e3290488c9e753bad21afa86d62bdd51824845e2a9e6a0292ed",
+    "required_facts": [
+      {
+        "text": "PPPoE需填写网络服务商提供的上网账号和密码",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 20
+          }
+        ],
+        "id": "Q17_F01"
+      },
+      {
+        "text": "动态IP会自动从网络服务商获取IP地址，该上网方式页面不需手动填写上网参数",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 20
+          }
+        ],
+        "id": "Q17_F02"
+      }
+    ],
+    "scope_evidence": [],
+    "evaluation_notes": {
+      "scope_and_acceptance": "不需填写仅指所问的上网方式页面；不意味着整套初始化无需设置账号、无线等信息。",
+      "notes_are_not_metric_reference": true,
+      "notes_automatically_scored": false
+    },
+    "reference_review": {
+      "method": "assistant_reviewed_original_pdf_text_and_complete_rendered_pages",
+      "reviewed_pdf_pages": [
+        20
+      ],
+      "review_date": "2026-10-28",
+      "independent_human_review": false,
+      "review_passes": [
+        "original_source_verification",
+        "whole_set_scope_and_answer_consistency"
+      ]
+    },
+    "source_aliases": [
+      "1634201919639478.pdf"
+    ],
+    "document_key": "R",
+    "document_id": "72d9abf8420e7e32",
+    "document_title": "千兆企业VPN路由器安装手册",
+    "document_scope": "按本地2019版千兆企业VPN安装手册；一般示例以TL-R478G+为准，不套用另一份商用用户手册的界面。",
+    "evidence_anchors_usage": "辅助定位；文字锚点命中不等于事实正确，不用该字段强制掩盖解析缺陷。",
+    "expected_behavior": "answer_from_specified_document",
+    "task_type": "single_turn_document_qa",
+    "question_fingerprint": "a5ef686aafb93aa81997b832dc6fd6ffa42c107256b2eb505b2addf6980a02d5",
+    "difficulty": "basic",
+    "test_dimensions": [
+      "evidence_retrieval",
+      "answer_factuality",
+      "document_scope",
+      "condition_or_feature_boundary"
+    ],
+    "origin_dataset_version": "manual-qa-v3-50-reviewed-20261028"
+  },
+  {
+    "id": "Q18",
+    "dataset_version": "manual-qa-v4-70-reviewed-20261028",
+    "split": "development",
+    "category": "参数清单",
+    "source": "TP-LINK_千兆企业VPN路由器_安装手册.pdf",
+    "markdown_file": "TP-LINK_千兆企业VPN路由器_安装手册.md",
+    "models": [],
+    "question": "根据《千兆企业VPN路由器安装手册》，上网方式选择静态 IP 时，正文明确列出的四类网络参数是什么？",
+    "reference": "填写IP地址；填写子网掩码；填写网关；填写DNS服务器。",
+    "reference_pdf_pages": [
+      21
+    ],
+    "reference_section": "4.2 设置路由器 / 静态IP",
+    "expected_sources": [
+      "TP-LINK_千兆企业VPN路由器_安装手册.pdf"
+    ],
+    "evidence_anchors": [
+      "填写IP地址",
+      "子网掩码",
+      "网关和DNS服务器"
+    ],
+    "source_sha256": "72d9abf8420e7e3290488c9e753bad21afa86d62bdd51824845e2a9e6a0292ed",
+    "required_facts": [
+      {
+        "text": "填写IP地址",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 21
+          }
+        ],
+        "id": "Q18_F01"
+      },
+      {
+        "text": "填写子网掩码",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 21
+          }
+        ],
+        "id": "Q18_F02"
+      },
+      {
+        "text": "填写网关",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 21
+          }
+        ],
+        "id": "Q18_F03"
+      },
+      {
+        "text": "填写DNS服务器",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 21
+          }
+        ],
+        "id": "Q18_F04"
+      }
+    ],
+    "scope_evidence": [],
+    "evaluation_notes": {
+      "scope_and_acceptance": "四类字段均需覆盖；只考正文列出的字段名称，不要求复述截图示例地址或断言不存在其他可选字段。",
+      "notes_are_not_metric_reference": true,
+      "notes_automatically_scored": false
+    },
+    "reference_review": {
+      "method": "assistant_reviewed_original_pdf_text_and_complete_rendered_pages",
+      "reviewed_pdf_pages": [
+        21
+      ],
+      "review_date": "2026-10-28",
+      "independent_human_review": false,
+      "review_passes": [
+        "original_source_verification",
+        "whole_set_scope_and_answer_consistency"
+      ]
+    },
+    "source_aliases": [
+      "1634201919639478.pdf"
+    ],
+    "document_key": "R",
+    "document_id": "72d9abf8420e7e32",
+    "document_title": "千兆企业VPN路由器安装手册",
+    "document_scope": "按本地2019版千兆企业VPN安装手册；一般示例以TL-R478G+为准，不套用另一份商用用户手册的界面。",
+    "evidence_anchors_usage": "辅助定位；文字锚点命中不等于事实正确，不用该字段强制掩盖解析缺陷。",
+    "expected_behavior": "answer_from_specified_document",
+    "task_type": "single_turn_document_qa",
+    "question_fingerprint": "36ef76671a3927141f5748b50afd1bed04d96c52f00f8f616b311c24982eb9cb",
+    "difficulty": "intermediate",
+    "test_dimensions": [
+      "evidence_retrieval",
+      "answer_factuality",
+      "document_scope"
+    ],
+    "origin_dataset_version": "manual-qa-v3-50-reviewed-20261028"
+  },
+  {
+    "id": "Q19",
+    "dataset_version": "manual-qa-v4-70-reviewed-20261028",
+    "split": "development",
+    "category": "型号例外",
+    "source": "TP-LINK_千兆企业VPN路由器_安装手册.pdf",
+    "markdown_file": "TP-LINK_千兆企业VPN路由器_安装手册.md",
+    "models": [
+      "TL-R473G",
+      "TL-R483G"
+    ],
+    "question": "按照《千兆企业VPN路由器安装手册》第3.3节注意事项的明确说明，TL-R473G 和 TL-R483G 是否具有专用 PWR 电源指示灯？",
+    "reference": "TL-R473G和TL-R483G均无专用PWR指示灯。",
+    "reference_pdf_pages": [
+      18
+    ],
+    "reference_section": "3.3 设备初始化 / 注意",
+    "expected_sources": [
+      "TP-LINK_千兆企业VPN路由器_安装手册.pdf"
+    ],
+    "evidence_anchors": [
+      "TL-R473G/TL-R483G无专用PWR指示灯"
+    ],
+    "source_sha256": "72d9abf8420e7e3290488c9e753bad21afa86d62bdd51824845e2a9e6a0292ed",
+    "required_facts": [
+      {
+        "text": "TL-R473G和TL-R483G均无专用PWR指示灯",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 18
+          }
+        ],
+        "id": "Q19_F01"
+      }
+    ],
+    "scope_evidence": [],
+    "evaluation_notes": {
+      "scope_and_acceptance": "答案必须依据第3.3节明示的例外；不能把仅未检索到PWR、或指示灯表未列出PWR当作唯一证明。",
+      "notes_are_not_metric_reference": true,
+      "notes_automatically_scored": false
+    },
+    "reference_review": {
+      "method": "assistant_reviewed_original_pdf_text_and_complete_rendered_pages",
+      "reviewed_pdf_pages": [
+        18
+      ],
+      "review_date": "2026-10-28",
+      "independent_human_review": false,
+      "review_passes": [
+        "original_source_verification",
+        "whole_set_scope_and_answer_consistency"
+      ]
+    },
+    "source_aliases": [
+      "1634201919639478.pdf"
+    ],
+    "document_key": "R",
+    "document_id": "72d9abf8420e7e32",
+    "document_title": "千兆企业VPN路由器安装手册",
+    "document_scope": "按本地2019版千兆企业VPN安装手册；一般示例以TL-R478G+为准，不套用另一份商用用户手册的界面。",
+    "evidence_anchors_usage": "辅助定位；文字锚点命中不等于事实正确，不用该字段强制掩盖解析缺陷。",
+    "expected_behavior": "answer_from_specified_document",
+    "task_type": "single_turn_document_qa",
+    "question_fingerprint": "057b8ee3a5338a8b2060f1ebd5642cfe3b7edb8a4baaffb60bdf44ff9a8fe128",
+    "difficulty": "basic",
+    "test_dimensions": [
+      "evidence_retrieval",
+      "answer_factuality",
+      "document_scope",
+      "model_or_example_scope"
+    ],
+    "origin_dataset_version": "manual-qa-v3-50-reviewed-20261028"
+  },
+  {
+    "id": "Q20",
+    "dataset_version": "manual-qa-v4-70-reviewed-20261028",
+    "split": "development",
+    "category": "指示灯联合判读",
+    "source": "TP-LINK_千兆企业VPN路由器_安装手册.pdf",
+    "markdown_file": "TP-LINK_千兆企业VPN路由器_安装手册.md",
+    "models": [
+      "TL-R478G+"
+    ],
+    "question": "按《千兆企业VPN路由器安装手册》，TL-R478G+ 的 WAN/LAN 接口状态灯不亮、Speed 灯黄色常亮，分别表示什么？",
+    "reference": "WAN/LAN状态灯不亮表示相应端口类型为LAN口；Speed黄色常亮表示端口已正常连接，速率为100Mbps或10Mbps。",
+    "reference_pdf_pages": [
+      10
+    ],
+    "reference_section": "1.2 产品外观 / 表1-3",
+    "expected_sources": [
+      "TP-LINK_千兆企业VPN路由器_安装手册.pdf"
+    ],
+    "evidence_anchors": [
+      "相应端口类型为LAN口",
+      "100Mbps/10Mbps速率下"
+    ],
+    "source_sha256": "72d9abf8420e7e3290488c9e753bad21afa86d62bdd51824845e2a9e6a0292ed",
+    "required_facts": [
+      {
+        "text": "WAN/LAN状态灯不亮表示相应端口类型为LAN口",
+        "evidence": [
+          {
+            "kind": "table_cell",
+            "pdf_page": 10,
+            "row_label": "WAN/LAN",
+            "column_label": "不亮",
+            "cell_value": "相应端口类型为LAN口",
+            "visual_verified": true
+          }
+        ],
+        "id": "Q20_F01"
+      },
+      {
+        "text": "Speed黄色常亮表示端口已正常连接，速率为100Mbps或10Mbps",
+        "evidence": [
+          {
+            "kind": "table_cell",
+            "pdf_page": 10,
+            "row_label": "Speed",
+            "column_label": "黄色常亮",
+            "cell_value": "100Mbps/10Mbps速率下",
+            "visual_verified": true
+          }
+        ],
+        "id": "Q20_F02"
+      }
+    ],
+    "scope_evidence": [],
+    "evaluation_notes": {
+      "scope_and_acceptance": "区分端口角色与速率指示灯，不将所有灯不亮都解释成断链。",
+      "notes_are_not_metric_reference": true,
+      "notes_automatically_scored": false
+    },
+    "reference_review": {
+      "method": "assistant_reviewed_original_pdf_text_and_complete_rendered_pages",
+      "reviewed_pdf_pages": [
+        10
+      ],
+      "review_date": "2026-10-28",
+      "independent_human_review": false,
+      "review_passes": [
+        "original_source_verification",
+        "whole_set_scope_and_answer_consistency"
+      ]
+    },
+    "source_aliases": [
+      "1634201919639478.pdf"
+    ],
+    "document_key": "R",
+    "document_id": "72d9abf8420e7e32",
+    "document_title": "千兆企业VPN路由器安装手册",
+    "document_scope": "按本地2019版千兆企业VPN安装手册；一般示例以TL-R478G+为准，不套用另一份商用用户手册的界面。",
+    "evidence_anchors_usage": "辅助定位；文字锚点命中不等于事实正确，不用该字段强制掩盖解析缺陷。",
+    "expected_behavior": "answer_from_specified_document",
+    "task_type": "single_turn_document_qa",
+    "question_fingerprint": "c93a638207f39f894ef50e9e58d4178ef36c94fde39ce86f7db7050ef9468790",
+    "difficulty": "basic",
+    "test_dimensions": [
+      "evidence_retrieval",
+      "answer_factuality",
+      "document_scope",
+      "table_or_merged_cell_reading",
+      "model_or_example_scope"
+    ],
+    "origin_dataset_version": "manual-qa-v3-50-reviewed-20261028"
+  },
+  {
+    "id": "Q21",
+    "dataset_version": "manual-qa-v4-70-reviewed-20261028",
+    "split": "development",
+    "category": "故障排查清单",
+    "source": "TP-LINK_千兆企业VPN路由器_安装手册.pdf",
+    "markdown_file": "TP-LINK_千兆企业VPN路由器_安装手册.md",
+    "models": [],
+    "question": "根据《千兆企业VPN路由器安装手册》附录A“无法登录路由器WEB管理界面”条目，手册有哪些检查或处理建议？请保留恢复出厂设置建议的适用条件。",
+    "reference": "观察指示灯并检查端口线缆、端口是否被禁用，也可换物理端口尝试；通过本地计算机管理时，确保计算机自动获得IP地址；如果之前管理过路由器，应确认是否更改过管理IP或管理端口；如果忘记了管理IP或管理端口，建议通过Reset恢复出厂设置后再管理。",
+    "reference_pdf_pages": [
+      24
+    ],
+    "reference_section": "附录A / 问题3：无法登录路由器WEB管理界面",
+    "expected_sources": [
+      "TP-LINK_千兆企业VPN路由器_安装手册.pdf"
+    ],
+    "evidence_anchors": [
+      "相应端口线缆是否正常连接",
+      "自动获得IP地址",
+      "管理IP或管理端口"
+    ],
+    "source_sha256": "72d9abf8420e7e3290488c9e753bad21afa86d62bdd51824845e2a9e6a0292ed",
+    "required_facts": [
+      {
+        "text": "观察指示灯并检查端口线缆、端口是否被禁用，也可换物理端口尝试",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 24
+          }
+        ],
+        "id": "Q21_F01"
+      },
+      {
+        "text": "通过本地计算机管理时，确保计算机自动获得IP地址",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 24
+          }
+        ],
+        "id": "Q21_F02"
+      },
+      {
+        "text": "如果之前管理过路由器，应确认是否更改过管理IP或管理端口",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 24
+          }
+        ],
+        "id": "Q21_F03"
+      },
+      {
+        "text": "如果忘记了管理IP或管理端口，建议通过Reset恢复出厂设置后再管理",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 24
+          }
+        ],
+        "id": "Q21_F04"
+      }
+    ],
+    "scope_evidence": [],
+    "evaluation_notes": {
+      "scope_and_acceptance": "原文第三组拆成两个可检查事实，允许按三组或四个要点组织；必须覆盖检查是否修改管理参数，以及仅在忘记这些参数时才建议复位。不能把复位泛化为所有登录失败的必要步骤。",
+      "notes_are_not_metric_reference": true,
+      "notes_automatically_scored": false
+    },
+    "reference_review": {
+      "method": "assistant_reviewed_original_pdf_text_and_complete_rendered_pages",
+      "reviewed_pdf_pages": [
+        24
+      ],
+      "review_date": "2026-10-28",
+      "independent_human_review": false,
+      "review_passes": [
+        "original_source_verification",
+        "whole_set_scope_and_answer_consistency"
+      ]
+    },
+    "source_aliases": [
+      "1634201919639478.pdf"
+    ],
+    "document_key": "R",
+    "task_type": "conditional_troubleshooting",
+    "document_id": "72d9abf8420e7e32",
+    "document_title": "千兆企业VPN路由器安装手册",
+    "document_scope": "按本地2019版千兆企业VPN安装手册；一般示例以TL-R478G+为准，不套用另一份商用用户手册的界面。",
+    "evidence_anchors_usage": "辅助定位；文字锚点命中不等于事实正确，不用该字段强制掩盖解析缺陷。",
+    "expected_behavior": "answer_from_specified_document",
+    "question_fingerprint": "cdc82187892e4bce0ef286ad3aee53e3f4a3fe25ee309d0543e59635303a3513",
+    "difficulty": "intermediate",
+    "test_dimensions": [
+      "evidence_retrieval",
+      "answer_factuality",
+      "document_scope",
+      "condition_or_feature_boundary"
+    ],
+    "origin_dataset_version": "manual-qa-v3-50-reviewed-20261028"
+  },
+  {
+    "id": "Q22",
+    "dataset_version": "manual-qa-v4-70-reviewed-20261028",
+    "split": "development",
+    "category": "配置流程状态",
+    "source": "TP-LINK_千兆企业VPN路由器_安装手册.pdf",
+    "markdown_file": "TP-LINK_千兆企业VPN路由器_安装手册.md",
+    "models": [],
+    "question": "按《千兆企业VPN路由器安装手册》第4.2节，确认接口信息并点击“完成”后，在接口连接配置过程中关闭设置向导，配置是否会停止？",
+    "reference": "该接口的配置工作仍会在后台进行。",
+    "reference_pdf_pages": [
+      22
+    ],
+    "reference_section": "4.2 设置路由器 / 步骤6",
+    "expected_sources": [
+      "TP-LINK_千兆企业VPN路由器_安装手册.pdf"
+    ],
+    "evidence_anchors": [
+      "该接口的配置工作仍会在后台进行"
+    ],
+    "source_sha256": "72d9abf8420e7e3290488c9e753bad21afa86d62bdd51824845e2a9e6a0292ed",
+    "required_facts": [
+      {
+        "text": "该接口的配置工作仍会在后台进行",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 22
+          }
+        ],
+        "id": "Q22_F01"
+      }
+    ],
+    "scope_evidence": [],
+    "evaluation_notes": {
+      "scope_and_acceptance": "前提是已提交且进入连接配置过程，不能推论提交前关闭也会保存。",
+      "notes_are_not_metric_reference": true,
+      "notes_automatically_scored": false
+    },
+    "reference_review": {
+      "method": "assistant_reviewed_original_pdf_text_and_complete_rendered_pages",
+      "reviewed_pdf_pages": [
+        22
+      ],
+      "review_date": "2026-10-28",
+      "independent_human_review": false,
+      "review_passes": [
+        "original_source_verification",
+        "whole_set_scope_and_answer_consistency"
+      ]
+    },
+    "source_aliases": [
+      "1634201919639478.pdf"
+    ],
+    "document_key": "R",
+    "document_id": "72d9abf8420e7e32",
+    "document_title": "千兆企业VPN路由器安装手册",
+    "document_scope": "按本地2019版千兆企业VPN安装手册；一般示例以TL-R478G+为准，不套用另一份商用用户手册的界面。",
+    "evidence_anchors_usage": "辅助定位；文字锚点命中不等于事实正确，不用该字段强制掩盖解析缺陷。",
+    "expected_behavior": "answer_from_specified_document",
+    "task_type": "single_turn_document_qa",
+    "question_fingerprint": "b07681f633218a028d2c13878a4ae2af242724c7d9f8c621942d63b7dde73347",
+    "difficulty": "basic",
+    "test_dimensions": [
+      "evidence_retrieval",
+      "answer_factuality",
+      "document_scope"
+    ],
+    "origin_dataset_version": "manual-qa-v3-50-reviewed-20261028"
+  },
+  {
+    "id": "Q23",
+    "dataset_version": "manual-qa-v4-70-reviewed-20261028",
+    "split": "development",
+    "category": "机架安装步骤",
+    "source": "TP-LINK_千兆企业VPN路由器_安装手册.pdf",
+    "markdown_file": "TP-LINK_千兆企业VPN路由器_安装手册.md",
+    "models": [
+      "TL-R476G+"
+    ],
+    "question": "按《千兆企业VPN路由器安装手册》，将 TL-R476G+ 安装到19英寸标准机架时，正文列出的四个安装步骤是什么？",
+    "reference": "检查机架的接地与稳定性；把两个L型支架装到路由器面板两侧，用配件螺钉固定；将路由器安放到机架内适当位置，由托架支撑；用螺钉把L型支架固定在机架两端导槽，确保稳定、水平安装。",
+    "reference_pdf_pages": [
+      16
+    ],
+    "reference_section": "2.4 产品安装 / 安装在19英寸标准机架上",
+    "expected_sources": [
+      "TP-LINK_千兆企业VPN路由器_安装手册.pdf"
+    ],
+    "evidence_anchors": [
+      "检查机架的接地与稳定性",
+      "由托架支撑",
+      "两端固定的导槽"
+    ],
+    "source_sha256": "72d9abf8420e7e3290488c9e753bad21afa86d62bdd51824845e2a9e6a0292ed",
+    "required_facts": [
+      {
+        "text": "检查机架的接地与稳定性",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 16
+          }
+        ],
+        "id": "Q23_F01"
+      },
+      {
+        "text": "把两个L型支架装到路由器面板两侧，用配件螺钉固定",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 16
+          }
+        ],
+        "id": "Q23_F02"
+      },
+      {
+        "text": "将路由器安放到机架内适当位置，由托架支撑",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 16
+          }
+        ],
+        "id": "Q23_F03"
+      },
+      {
+        "text": "用螺钉把L型支架固定在机架两端导槽，确保稳定、水平安装",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 16
+          }
+        ],
+        "id": "Q23_F04"
+      }
+    ],
+    "scope_evidence": [],
+    "evaluation_notes": {
+      "scope_and_acceptance": "四步顺序应保持，只问本小节的四步。",
+      "notes_are_not_metric_reference": true,
+      "notes_automatically_scored": false
+    },
+    "reference_review": {
+      "method": "assistant_reviewed_original_pdf_text_and_complete_rendered_pages",
+      "reviewed_pdf_pages": [
+        16
+      ],
+      "review_date": "2026-10-28",
+      "independent_human_review": false,
+      "review_passes": [
+        "original_source_verification",
+        "whole_set_scope_and_answer_consistency"
+      ]
+    },
+    "source_aliases": [
+      "1634201919639478.pdf"
+    ],
+    "document_key": "R",
+    "document_id": "72d9abf8420e7e32",
+    "document_title": "千兆企业VPN路由器安装手册",
+    "document_scope": "按本地2019版千兆企业VPN安装手册；一般示例以TL-R478G+为准，不套用另一份商用用户手册的界面。",
+    "evidence_anchors_usage": "辅助定位；文字锚点命中不等于事实正确，不用该字段强制掩盖解析缺陷。",
+    "expected_behavior": "answer_from_specified_document",
+    "task_type": "single_turn_document_qa",
+    "question_fingerprint": "0fb7586eb8a7be3ca27dcb0806dbd68fcf7d9141973f59388c016ffa96dcb925",
+    "difficulty": "intermediate",
+    "test_dimensions": [
+      "evidence_retrieval",
+      "answer_factuality",
+      "document_scope",
+      "model_or_example_scope"
+    ],
+    "origin_dataset_version": "manual-qa-v3-50-reviewed-20261028"
+  },
+  {
+    "id": "Q24",
+    "dataset_version": "manual-qa-v4-70-reviewed-20261028",
+    "split": "development",
+    "category": "USB指示灯表格",
+    "source": "TP-LINK_企业级无线VPN路由器_安装手册.pdf",
+    "markdown_file": "TP-LINK_企业级无线VPN路由器_安装手册.md",
+    "models": [
+      "TL-WAR450L"
+    ],
+    "question": "根据《企业级无线VPN路由器安装手册》，TL-WAR450L 的 USB 指示灯常亮与不亮分别表示什么？",
+    "reference": "USB灯常亮表示已连接USB设备；USB灯不亮表示未连接设备。",
+    "reference_pdf_pages": [
+      7
+    ],
+    "reference_section": "1.2 产品外观 / 指示灯含义",
+    "expected_sources": [
+      "TP-LINK_企业级无线VPN路由器_安装手册.pdf"
+    ],
+    "evidence_anchors": [
+      "已连接USB设备",
+      "未连接设备"
+    ],
+    "source_sha256": "326cd0baac01f1d7d719adf4f1cdb88611ae324e92595fbd0a65be2bed9137fb",
+    "required_facts": [
+      {
+        "text": "USB灯常亮表示已连接USB设备",
+        "evidence": [
+          {
+            "kind": "table_cell",
+            "pdf_page": 7,
+            "row_label": "USB",
+            "column_label": "常亮",
+            "cell_value": "已连接USB设备",
+            "visual_verified": true
+          }
+        ],
+        "id": "Q24_F01"
+      },
+      {
+        "text": "USB灯不亮表示未连接设备",
+        "evidence": [
+          {
+            "kind": "table_cell",
+            "pdf_page": 7,
+            "row_label": "USB",
+            "column_label": "不亮",
+            "cell_value": "未连接设备",
+            "visual_verified": true
+          }
+        ],
+        "id": "Q24_F02"
+      }
+    ],
+    "scope_evidence": [],
+    "evaluation_notes": {
+      "scope_and_acceptance": "不要求推断USB故障或读写状态。",
+      "notes_are_not_metric_reference": true,
+      "notes_automatically_scored": false
+    },
+    "reference_review": {
+      "method": "assistant_reviewed_original_pdf_text_and_complete_rendered_pages",
+      "reviewed_pdf_pages": [
+        7
+      ],
+      "review_date": "2026-10-28",
+      "independent_human_review": false,
+      "review_passes": [
+        "original_source_verification",
+        "whole_set_scope_and_answer_consistency"
+      ]
+    },
+    "source_aliases": [
+      "461d683c-a8ab-4995-ad65-7355f24e5b9d.pdf"
+    ],
+    "document_key": "WAR",
+    "document_id": "326cd0baac01f1d7",
+    "document_title": "企业级无线VPN路由器安装手册",
+    "document_scope": "按本地2023版企业级无线VPN安装手册；一般以TL-WAR450L为例，第4.2节向导注明以TL-WAR1300L为例。",
+    "evidence_anchors_usage": "辅助定位；文字锚点命中不等于事实正确，不用该字段强制掩盖解析缺陷。",
+    "expected_behavior": "answer_from_specified_document",
+    "task_type": "single_turn_document_qa",
+    "question_fingerprint": "3a3f7fdf8fcfa1541f0c511ff5dbbfea9fcc13fda759e973f52d2b2b6b76f526",
+    "difficulty": "basic",
+    "test_dimensions": [
+      "evidence_retrieval",
+      "answer_factuality",
+      "document_scope",
+      "table_or_merged_cell_reading",
+      "model_or_example_scope"
+    ],
+    "origin_dataset_version": "manual-qa-v3-50-reviewed-20261028"
+  },
+  {
+    "id": "Q25",
+    "dataset_version": "manual-qa-v4-70-reviewed-20261028",
+    "split": "development",
+    "category": "链路指示灯表格",
+    "source": "TP-LINK_企业级无线VPN路由器_安装手册.pdf",
+    "markdown_file": "TP-LINK_企业级无线VPN路由器_安装手册.md",
+    "models": [
+      "TL-WAR450L"
+    ],
+    "question": "按《企业级无线VPN路由器安装手册》对 TL-WAR450L 后面板的说明，Link/Act 指示灯常亮、闪烁和不亮各表示什么？",
+    "reference": "常亮表示链路建立；闪烁表示端口正在收发数据；不亮表示链路未建立。",
+    "reference_pdf_pages": [
+      8
+    ],
+    "reference_section": "1.2 产品外观 / Link/Act指示灯",
+    "expected_sources": [
+      "TP-LINK_企业级无线VPN路由器_安装手册.pdf"
+    ],
+    "evidence_anchors": [
+      "常亮|链路建立",
+      "闪烁|端口在收发数据",
+      "不亮|链路未建立"
+    ],
+    "source_sha256": "326cd0baac01f1d7d719adf4f1cdb88611ae324e92595fbd0a65be2bed9137fb",
+    "required_facts": [
+      {
+        "text": "常亮表示链路建立",
+        "evidence": [
+          {
+            "kind": "table_cell",
+            "pdf_page": 8,
+            "row_label": "Link/Act",
+            "column_label": "常亮",
+            "cell_value": "链路建立",
+            "visual_verified": true
+          }
+        ],
+        "id": "Q25_F01"
+      },
+      {
+        "text": "闪烁表示端口正在收发数据",
+        "evidence": [
+          {
+            "kind": "table_cell",
+            "pdf_page": 8,
+            "row_label": "Link/Act",
+            "column_label": "闪烁",
+            "cell_value": "端口在收发数据",
+            "visual_verified": true
+          }
+        ],
+        "id": "Q25_F02"
+      },
+      {
+        "text": "不亮表示链路未建立",
+        "evidence": [
+          {
+            "kind": "table_cell",
+            "pdf_page": 8,
+            "row_label": "Link/Act",
+            "column_label": "不亮",
+            "cell_value": "链路未建立",
+            "visual_verified": true
+          }
+        ],
+        "id": "Q25_F03"
+      }
+    ],
+    "scope_evidence": [
+      {
+        "kind": "text",
+        "pdf_page": 4
+      }
+    ],
+    "evaluation_notes": {
+      "scope_and_acceptance": "不能套用R系列WAN/LAN角色灯的解释。",
+      "notes_are_not_metric_reference": true,
+      "notes_automatically_scored": false
+    },
+    "reference_review": {
+      "method": "assistant_reviewed_original_pdf_text_and_complete_rendered_pages",
+      "reviewed_pdf_pages": [
+        4,
+        8
+      ],
+      "review_date": "2026-10-28",
+      "independent_human_review": false,
+      "review_passes": [
+        "original_source_verification",
+        "whole_set_scope_and_answer_consistency"
+      ]
+    },
+    "source_aliases": [
+      "461d683c-a8ab-4995-ad65-7355f24e5b9d.pdf"
+    ],
+    "document_key": "WAR",
+    "document_id": "326cd0baac01f1d7",
+    "document_title": "企业级无线VPN路由器安装手册",
+    "document_scope": "按本地2023版企业级无线VPN安装手册；一般以TL-WAR450L为例，第4.2节向导注明以TL-WAR1300L为例。",
+    "evidence_anchors_usage": "辅助定位；文字锚点命中不等于事实正确，不用该字段强制掩盖解析缺陷。",
+    "expected_behavior": "answer_from_specified_document",
+    "task_type": "single_turn_document_qa",
+    "question_fingerprint": "e601b01b9eb16fe230610abf292aeafdb9405162add2af1b8132eaa5d29cce4d",
+    "difficulty": "intermediate",
+    "test_dimensions": [
+      "evidence_retrieval",
+      "answer_factuality",
+      "document_scope",
+      "table_or_merged_cell_reading",
+      "model_or_example_scope"
+    ],
+    "origin_dataset_version": "manual-qa-v3-50-reviewed-20261028"
+  },
+  {
+    "id": "Q26",
+    "dataset_version": "manual-qa-v4-70-reviewed-20261028",
+    "split": "development",
+    "category": "用户名约束",
+    "source": "TP-LINK_企业级无线VPN路由器_安装手册.pdf",
+    "markdown_file": "TP-LINK_企业级无线VPN路由器_安装手册.md",
+    "models": [],
+    "question": "根据《企业级无线VPN路由器安装手册》第4.2节，管理员用户名支持多少位、哪些字符？字母是否区分大小写？",
+    "reference": "用户名长度为1至31位；可由数字、字母以及点号、@、连字符-、下划线_组合，字母区分大小写。",
+    "reference_pdf_pages": [
+      14
+    ],
+    "reference_section": "4.2 设置路由器 / 用户名说明",
+    "expected_sources": [
+      "TP-LINK_企业级无线VPN路由器_安装手册.pdf"
+    ],
+    "evidence_anchors": [
+      "用户名支持输入1-31位",
+      "字母（区分大小写）"
+    ],
+    "source_sha256": "326cd0baac01f1d7d719adf4f1cdb88611ae324e92595fbd0a65be2bed9137fb",
+    "required_facts": [
+      {
+        "text": "用户名长度为1至31位",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 14
+          }
+        ],
+        "id": "Q26_F01"
+      },
+      {
+        "text": "可由数字、字母以及点号、@、连字符-、下划线_组合，字母区分大小写",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 14
+          }
+        ],
+        "id": "Q26_F02"
+      }
+    ],
+    "scope_evidence": [],
+    "evaluation_notes": {
+      "scope_and_acceptance": "字符允许用中文名称表达；用户名长度不是密码的6至15位。",
+      "notes_are_not_metric_reference": true,
+      "notes_automatically_scored": false
+    },
+    "reference_review": {
+      "method": "assistant_reviewed_original_pdf_text_and_complete_rendered_pages",
+      "reviewed_pdf_pages": [
+        14
+      ],
+      "review_date": "2026-10-28",
+      "independent_human_review": false,
+      "review_passes": [
+        "original_source_verification",
+        "whole_set_scope_and_answer_consistency"
+      ]
+    },
+    "source_aliases": [
+      "461d683c-a8ab-4995-ad65-7355f24e5b9d.pdf"
+    ],
+    "document_key": "WAR",
+    "document_id": "326cd0baac01f1d7",
+    "document_title": "企业级无线VPN路由器安装手册",
+    "document_scope": "按本地2023版企业级无线VPN安装手册；一般以TL-WAR450L为例，第4.2节向导注明以TL-WAR1300L为例。",
+    "evidence_anchors_usage": "辅助定位；文字锚点命中不等于事实正确，不用该字段强制掩盖解析缺陷。",
+    "expected_behavior": "answer_from_specified_document",
+    "task_type": "single_turn_document_qa",
+    "question_fingerprint": "077d147a357f4724650e11bd8edb1c2a86c7c343b85c2909b36a67cc2fea1e5e",
+    "difficulty": "basic",
+    "test_dimensions": [
+      "evidence_retrieval",
+      "answer_factuality",
+      "document_scope"
+    ],
+    "origin_dataset_version": "manual-qa-v3-50-reviewed-20261028"
+  },
+  {
+    "id": "Q27",
+    "dataset_version": "manual-qa-v4-70-reviewed-20261028",
+    "split": "development",
+    "category": "跨页流程与适用型号",
+    "source": "TP-LINK_企业级无线VPN路由器_安装手册.pdf",
+    "markdown_file": "TP-LINK_企业级无线VPN路由器_安装手册.md",
+    "models": [
+      "TL-WAR1300L"
+    ],
+    "question": "按《企业级无线VPN路由器安装手册》中 TL-WAR1300L 的设置向导示例，无线设置可配置哪些频段的哪些信息？确认后点击“完成”，设备会执行什么？",
+    "reference": "可设置2.4G和5G频段的无线名称及无线密码；路由器会自动进行配置并重启。",
+    "reference_pdf_pages": [
+      16
+    ],
+    "reference_section": "4.2 设置路由器 / 步骤6-7及示例机型说明",
+    "expected_sources": [
+      "TP-LINK_企业级无线VPN路由器_安装手册.pdf"
+    ],
+    "evidence_anchors": [
+      "2.4G/5G频段的无线名称和无线密码",
+      "路由器会自动进行配置并重启"
+    ],
+    "source_sha256": "326cd0baac01f1d7d719adf4f1cdb88611ae324e92595fbd0a65be2bed9137fb",
+    "required_facts": [
+      {
+        "text": "可设置2.4G和5G频段的无线名称及无线密码",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 16
+          }
+        ],
+        "id": "Q27_F01"
+      },
+      {
+        "text": "路由器会自动进行配置并重启",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 16
+          }
+        ],
+        "id": "Q27_F02"
+      }
+    ],
+    "scope_evidence": [
+      {
+        "kind": "text",
+        "pdf_page": 17
+      }
+    ],
+    "evaluation_notes": {
+      "scope_and_acceptance": "双频说明限定1300L示例，不能套用到450L。",
+      "notes_are_not_metric_reference": true,
+      "notes_automatically_scored": false
+    },
+    "reference_review": {
+      "method": "assistant_reviewed_original_pdf_text_and_complete_rendered_pages",
+      "reviewed_pdf_pages": [
+        16,
+        17
+      ],
+      "review_date": "2026-10-28",
+      "independent_human_review": false,
+      "review_passes": [
+        "original_source_verification",
+        "whole_set_scope_and_answer_consistency"
+      ]
+    },
+    "source_aliases": [
+      "461d683c-a8ab-4995-ad65-7355f24e5b9d.pdf"
+    ],
+    "document_key": "WAR",
+    "document_id": "326cd0baac01f1d7",
+    "document_title": "企业级无线VPN路由器安装手册",
+    "document_scope": "按本地2023版企业级无线VPN安装手册；一般以TL-WAR450L为例，第4.2节向导注明以TL-WAR1300L为例。",
+    "evidence_anchors_usage": "辅助定位；文字锚点命中不等于事实正确，不用该字段强制掩盖解析缺陷。",
+    "expected_behavior": "answer_from_specified_document",
+    "task_type": "single_turn_document_qa",
+    "question_fingerprint": "2b5b261c4ca7e4fb7de722ca564f466495d5c81ab3b77d31a798a0e1911d6647",
+    "difficulty": "intermediate",
+    "test_dimensions": [
+      "evidence_retrieval",
+      "answer_factuality",
+      "document_scope",
+      "model_or_example_scope"
+    ],
+    "origin_dataset_version": "manual-qa-v3-50-reviewed-20261028"
+  },
+  {
+    "id": "Q28",
+    "dataset_version": "manual-qa-v4-70-reviewed-20261028",
+    "split": "development",
+    "category": "无线连接步骤",
+    "source": "TP-LINK_企业级无线VPN路由器_安装手册.pdf",
+    "markdown_file": "TP-LINK_企业级无线VPN路由器_安装手册.md",
+    "models": [],
+    "question": "按《企业级无线VPN路由器安装手册》第4.4节的 Windows 8 示例，已有无线网卡的电脑怎样连接已配置好的无线网络？请说明网线处理、网络选择、密码和成功标识。",
+    "reference": "拔去计算机与路由器之间的网线；打开任务栏右下角网络图标，选择此前设置好的无线网络名称并点击连接；输入已设置的无线网络密码，点击下一步；条目右侧出现已连接标识表示成功加入无线网络。",
+    "reference_pdf_pages": [
+      18
+    ],
+    "reference_section": "4.4 无线网络连接",
+    "expected_sources": [
+      "TP-LINK_企业级无线VPN路由器_安装手册.pdf"
+    ],
+    "evidence_anchors": [
+      "拔去计算机与路由器之间的网线",
+      "无线网络名称",
+      "已连接"
+    ],
+    "source_sha256": "326cd0baac01f1d7d719adf4f1cdb88611ae324e92595fbd0a65be2bed9137fb",
+    "required_facts": [
+      {
+        "text": "拔去计算机与路由器之间的网线",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 18
+          }
+        ],
+        "id": "Q28_F01"
+      },
+      {
+        "text": "打开任务栏右下角网络图标，选择此前设置好的无线网络名称并点击连接",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 18
+          },
+          {
+            "kind": "text",
+            "pdf_page": 18
+          }
+        ],
+        "id": "Q28_F02"
+      },
+      {
+        "text": "输入已设置的无线网络密码，点击下一步",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 18
+          }
+        ],
+        "id": "Q28_F03"
+      },
+      {
+        "text": "条目右侧出现已连接标识表示成功加入无线网络",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 18
+          }
+        ],
+        "id": "Q28_F04"
+      }
+    ],
+    "scope_evidence": [],
+    "evaluation_notes": {
+      "scope_and_acceptance": "明确限定手册Windows 8示例，不对其他系统提出统一拔网线要求。",
+      "notes_are_not_metric_reference": true,
+      "notes_automatically_scored": false
+    },
+    "reference_review": {
+      "method": "assistant_reviewed_original_pdf_text_and_complete_rendered_pages",
+      "reviewed_pdf_pages": [
+        18
+      ],
+      "review_date": "2026-10-28",
+      "independent_human_review": false,
+      "review_passes": [
+        "original_source_verification",
+        "whole_set_scope_and_answer_consistency"
+      ]
+    },
+    "source_aliases": [
+      "461d683c-a8ab-4995-ad65-7355f24e5b9d.pdf"
+    ],
+    "document_key": "WAR",
+    "document_id": "326cd0baac01f1d7",
+    "document_title": "企业级无线VPN路由器安装手册",
+    "document_scope": "按本地2023版企业级无线VPN安装手册；一般以TL-WAR450L为例，第4.2节向导注明以TL-WAR1300L为例。",
+    "evidence_anchors_usage": "辅助定位；文字锚点命中不等于事实正确，不用该字段强制掩盖解析缺陷。",
+    "expected_behavior": "answer_from_specified_document",
+    "task_type": "single_turn_document_qa",
+    "question_fingerprint": "df4875d787e7ea493527027edeae4224acaeff325e9ccd27a4b0041b3543dbcb",
+    "difficulty": "intermediate",
+    "test_dimensions": [
+      "evidence_retrieval",
+      "answer_factuality",
+      "document_scope"
+    ],
+    "origin_dataset_version": "manual-qa-v3-50-reviewed-20261028"
+  },
+  {
+    "id": "Q29",
+    "dataset_version": "manual-qa-v4-70-reviewed-20261028",
+    "split": "development",
+    "category": "型号电源参数比较",
+    "source": "TP-LINK_企业级无线VPN路由器_安装手册.pdf",
+    "markdown_file": "TP-LINK_企业级无线VPN路由器_安装手册.md",
+    "models": [
+      "TL-WAR1200L",
+      "TL-WAR1208L"
+    ],
+    "question": "《企业级无线VPN路由器安装手册》附录A的电源排查条目中，TL-WAR1200L 与 TL-WAR1208L 的交流输入电源规格分别是什么？请给出电压、频率和电流。",
+    "reference": "TL-WAR1200L 为100-240V交流、50/60Hz、0.5A；TL-WAR1208L 为100-240V交流、50/60Hz、0.6A。",
+    "reference_pdf_pages": [
+      20
+    ],
+    "reference_section": "附录A / 问题2：电源指示灯显示不正常",
+    "expected_sources": [
+      "TP-LINK_企业级无线VPN路由器_安装手册.pdf"
+    ],
+    "evidence_anchors": [
+      "TL-WAR1200L/TL-WAR1300L为100-240V~50/60Hz0.5A",
+      "TL-WAR1208L/TL-WAR1750L/TL-WAR2600L为100-240V~50/60Hz0.6A"
+    ],
+    "source_sha256": "326cd0baac01f1d7d719adf4f1cdb88611ae324e92595fbd0a65be2bed9137fb",
+    "required_facts": [
+      {
+        "text": "TL-WAR1200L 为100-240V交流、50/60Hz、0.5A",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 20
+          }
+        ],
+        "id": "Q29_F01"
+      },
+      {
+        "text": "TL-WAR1208L 为100-240V交流、50/60Hz、0.6A",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 20
+          }
+        ],
+        "id": "Q29_F02"
+      }
+    ],
+    "scope_evidence": [],
+    "evaluation_notes": {
+      "scope_and_acceptance": "AC、~、交流可等价表述；不推导功耗或适配器输出。",
+      "notes_are_not_metric_reference": true,
+      "notes_automatically_scored": false
+    },
+    "reference_review": {
+      "method": "assistant_reviewed_original_pdf_text_and_complete_rendered_pages",
+      "reviewed_pdf_pages": [
+        20
+      ],
+      "review_date": "2026-10-28",
+      "independent_human_review": false,
+      "review_passes": [
+        "original_source_verification",
+        "whole_set_scope_and_answer_consistency"
+      ]
+    },
+    "source_aliases": [
+      "461d683c-a8ab-4995-ad65-7355f24e5b9d.pdf"
+    ],
+    "document_key": "WAR",
+    "document_id": "326cd0baac01f1d7",
+    "document_title": "企业级无线VPN路由器安装手册",
+    "document_scope": "按本地2023版企业级无线VPN安装手册；一般以TL-WAR450L为例，第4.2节向导注明以TL-WAR1300L为例。",
+    "evidence_anchors_usage": "辅助定位；文字锚点命中不等于事实正确，不用该字段强制掩盖解析缺陷。",
+    "expected_behavior": "answer_from_specified_document",
+    "task_type": "single_turn_document_qa",
+    "question_fingerprint": "5b856da9a94a2b6b6a737d85fd1b876ed2b54b7bbd559e7e7df96aad9da83d7a",
+    "difficulty": "basic",
+    "test_dimensions": [
+      "evidence_retrieval",
+      "answer_factuality",
+      "document_scope",
+      "model_or_example_scope"
+    ],
+    "origin_dataset_version": "manual-qa-v3-50-reviewed-20261028"
+  },
+  {
+    "id": "Q30",
+    "dataset_version": "manual-qa-v4-70-reviewed-20261028",
+    "split": "development",
+    "category": "环境参数表格",
+    "source": "TP-LINK_企业级无线VPN路由器_安装手册.pdf",
+    "markdown_file": "TP-LINK_企业级无线VPN路由器_安装手册.md",
+    "models": [],
+    "question": "根据《企业级无线VPN路由器安装手册》表2-1，工作环境和存储环境的温度、相对湿度范围各是多少？是否允许凝结？",
+    "reference": "工作温度为0至40℃；工作相对湿度为10%至90%RH；工作环境要求无凝结；存储温度为-40至70℃；存储相对湿度为5%至90%RH；存储环境要求无凝结。",
+    "reference_pdf_pages": [
+      10
+    ],
+    "reference_section": "2.2 安装环境注意事项 / 表2-1",
+    "expected_sources": [
+      "TP-LINK_企业级无线VPN路由器_安装手册.pdf"
+    ],
+    "evidence_anchors": [
+      "0℃~40℃",
+      "10%~90%RH无凝结",
+      "-40℃~70℃",
+      "5%~90%RH无凝结"
+    ],
+    "source_sha256": "326cd0baac01f1d7d719adf4f1cdb88611ae324e92595fbd0a65be2bed9137fb",
+    "required_facts": [
+      {
+        "text": "工作温度为0至40℃",
+        "evidence": [
+          {
+            "kind": "table_cell",
+            "pdf_page": 10,
+            "row_label": "工作环境",
+            "column_label": "温度",
+            "cell_value": "0℃～40℃",
+            "visual_verified": true
+          }
+        ],
+        "id": "Q30_F01"
+      },
+      {
+        "text": "工作相对湿度为10%至90%RH",
+        "evidence": [
+          {
+            "kind": "table_cell",
+            "pdf_page": 10,
+            "row_label": "工作环境",
+            "column_label": "相对湿度",
+            "cell_value": "10%～90%RH无凝结",
+            "visual_verified": true
+          }
+        ],
+        "id": "Q30_F02"
+      },
+      {
+        "text": "工作环境要求无凝结",
+        "evidence": [
+          {
+            "kind": "table_cell",
+            "pdf_page": 10,
+            "row_label": "工作环境",
+            "column_label": "相对湿度",
+            "cell_value": "10%～90%RH无凝结",
+            "visual_verified": true
+          }
+        ],
+        "id": "Q30_F03"
+      },
+      {
+        "text": "存储温度为-40至70℃",
+        "evidence": [
+          {
+            "kind": "table_cell",
+            "pdf_page": 10,
+            "row_label": "存储环境",
+            "column_label": "温度",
+            "cell_value": "-40℃~70℃",
+            "visual_verified": true
+          }
+        ],
+        "id": "Q30_F04"
+      },
+      {
+        "text": "存储相对湿度为5%至90%RH",
+        "evidence": [
+          {
+            "kind": "table_cell",
+            "pdf_page": 10,
+            "row_label": "存储环境",
+            "column_label": "相对湿度",
+            "cell_value": "5%～90%RH无凝结",
+            "visual_verified": true
+          }
+        ],
+        "id": "Q30_F05"
+      },
+      {
+        "text": "存储环境要求无凝结",
+        "evidence": [
+          {
+            "kind": "table_cell",
+            "pdf_page": 10,
+            "row_label": "存储环境",
+            "column_label": "相对湿度",
+            "cell_value": "5%～90%RH无凝结",
+            "visual_verified": true
+          }
+        ],
+        "id": "Q30_F06"
+      }
+    ],
+    "scope_evidence": [],
+    "evaluation_notes": {
+      "scope_and_acceptance": "六个事实逐项覆盖，允许按工作/存储各一行组织；缺温度、湿度或无凝结条件不能因只答对另一项而视为完整。",
+      "notes_are_not_metric_reference": true,
+      "notes_automatically_scored": false
+    },
+    "reference_review": {
+      "method": "assistant_reviewed_original_pdf_text_and_complete_rendered_pages",
+      "reviewed_pdf_pages": [
+        10
+      ],
+      "review_date": "2026-10-28",
+      "independent_human_review": false,
+      "review_passes": [
+        "original_source_verification",
+        "whole_set_scope_and_answer_consistency"
+      ]
+    },
+    "source_aliases": [
+      "461d683c-a8ab-4995-ad65-7355f24e5b9d.pdf"
+    ],
+    "document_key": "WAR",
+    "document_id": "326cd0baac01f1d7",
+    "document_title": "企业级无线VPN路由器安装手册",
+    "document_scope": "按本地2023版企业级无线VPN安装手册；一般以TL-WAR450L为例，第4.2节向导注明以TL-WAR1300L为例。",
+    "evidence_anchors_usage": "辅助定位；文字锚点命中不等于事实正确，不用该字段强制掩盖解析缺陷。",
+    "expected_behavior": "answer_from_specified_document",
+    "task_type": "single_turn_document_qa",
+    "question_fingerprint": "1f4483aead3958d917713fb265bc6adf532f4eea35f53318060ddba15f09b9d7",
+    "difficulty": "intermediate",
+    "test_dimensions": [
+      "evidence_retrieval",
+      "answer_factuality",
+      "document_scope",
+      "table_or_merged_cell_reading"
+    ],
+    "origin_dataset_version": "manual-qa-v3-50-reviewed-20261028"
+  },
+  {
+    "id": "Q31",
+    "models": [],
+    "category": "多WAN选路与用途",
+    "question": "根据《商用VPN路由器用户手册》（REV1.0.1），多 WAN 场景中开启“特殊应用程序选路”后，同一网络应用的多条连接怎样转发？这样做是为避免什么问题？",
+    "reference_section": "3.2.2 流量均衡 / 特殊应用程序选路",
+    "required_facts": [
+      {
+        "text": "同一网络应用的多条连接通过同一个WAN口转发",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 30
+          }
+        ],
+        "id": "Q31_F01"
+      },
+      {
+        "text": "避免同一应用的多条连接经不同WAN口转发而导致应用异常",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 30
+          }
+        ],
+        "id": "Q31_F02"
+      }
+    ],
+    "scope_evidence": [
+      {
+        "kind": "text",
+        "pdf_page": 13
+      },
+      {
+        "kind": "text",
+        "pdf_page": 1
+      }
+    ],
+    "evidence_anchors": [
+      "特殊应用程序选路",
+      "同一个WAN口转发"
+    ],
+    "evaluation_notes": {
+      "scope_and_acceptance": "只解释所问功能；不把特殊应用程序选路等同于带宽均衡、主备切换或指定所有应用使用同一个WAN口。",
+      "notes_are_not_metric_reference": true,
+      "notes_automatically_scored": false
+    },
+    "task_type": "single_turn_document_qa",
+    "document_key": "COMM",
+    "dataset_version": "manual-qa-v4-70-reviewed-20261028",
+    "split": "development",
+    "document_id": "864cbf66d7e9af05",
+    "document_title": "商用VPN路由器用户手册（REV1.0.1）",
+    "document_scope": "按REV1.0.1手册文字；PDF第13页说明Web界面一般以TL-R483G为例。下载文件名含TL-R476G+不等于每项功能对该型号全部适用。",
+    "source": "TL-R476G+ V2.0_V3.0_商用VPN路由器用户手册 1.0.1.pdf",
+    "source_sha256": "864cbf66d7e9af050ce7d7682096f422baef8c8a39fa5bbf635be6e436f6ca29",
+    "markdown_file": "TL-R476G+ V2.0_V3.0_商用VPN路由器用户手册 1.0.1.md",
+    "expected_sources": [
+      "TL-R476G+ V2.0_V3.0_商用VPN路由器用户手册 1.0.1.pdf"
+    ],
+    "reference": "同一网络应用的多条连接通过同一个WAN口转发；避免同一应用的多条连接经不同WAN口转发而导致应用异常。",
+    "reference_pdf_pages": [
+      30
+    ],
+    "reference_review": {
+      "method": "assistant_reviewed_original_pdf_text_and_complete_rendered_pages",
+      "reviewed_pdf_pages": [
+        1,
+        13,
+        30
+      ],
+      "review_date": "2026-10-28",
+      "independent_human_review": false,
+      "review_passes": [
+        "original_source_verification",
+        "whole_set_scope_and_answer_consistency"
+      ]
+    },
+    "evidence_anchors_usage": "辅助定位；文字锚点命中不等于事实正确，不用该字段强制掩盖解析缺陷。",
+    "expected_behavior": "answer_from_specified_document",
+    "question_fingerprint": "508c798f4fd0928e46adb4730f6d12b8eac99a5754c16849b630692358102d0c",
+    "difficulty": "intermediate",
+    "test_dimensions": [
+      "evidence_retrieval",
+      "answer_factuality",
+      "document_scope",
+      "model_or_example_scope"
+    ],
+    "origin_dataset_version": "manual-qa-v3-50-reviewed-20261028"
+  },
+  {
+    "id": "Q32",
+    "models": [],
+    "category": "DHCP静态地址分配跨页步骤",
+    "question": "按《商用VPN路由器用户手册》（REV1.0.1）的 IPv4 静态地址分配说明，应在哪个页面新增条目，填写哪两项对应信息并提交？对应设备随后请求 DHCP 分配地址时，服务器会怎样处理？",
+    "reference_section": "3.6.1 静态地址分配",
+    "required_facts": [
+      {
+        "text": "进入基本设置 >> LAN设置 >> 静态地址分配",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 35
+          }
+        ],
+        "id": "Q32_F01"
+      },
+      {
+        "text": "点击新增，填写设备对应的MAC地址和IP地址后提交该条目",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 35
+          }
+        ],
+        "id": "Q32_F02"
+      },
+      {
+        "text": "当对应客户端请求DHCP服务器分配IP地址时，服务器会自动为其分配指定IP地址",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 34
+          },
+          {
+            "kind": "text",
+            "pdf_page": 35
+          }
+        ],
+        "id": "Q32_F03"
+      }
+    ],
+    "scope_evidence": [
+      {
+        "kind": "text",
+        "pdf_page": 13
+      },
+      {
+        "kind": "text",
+        "pdf_page": 1
+      }
+    ],
+    "evidence_anchors": [
+      "3.6.1 静态地址分配",
+      "DHCP服务器将自动为其分配指定的IP地址"
+    ],
+    "evaluation_notes": {
+      "scope_and_acceptance": "限定IPv4静态地址分配，设备仍请求DHCP；不把ARP绑定本身当作自动分配IP的充分条件。正文写保存、配图按钮为确定，均接受，不因按钮文案差异误判。菜单分隔符与空格可等价表述。",
+      "notes_are_not_metric_reference": true,
+      "notes_automatically_scored": false
+    },
+    "task_type": "ordered_procedure",
+    "document_key": "COMM",
+    "dataset_version": "manual-qa-v4-70-reviewed-20261028",
+    "split": "development",
+    "document_id": "864cbf66d7e9af05",
+    "document_title": "商用VPN路由器用户手册（REV1.0.1）",
+    "document_scope": "按REV1.0.1手册文字；PDF第13页说明Web界面一般以TL-R483G为例。下载文件名含TL-R476G+不等于每项功能对该型号全部适用。",
+    "source": "TL-R476G+ V2.0_V3.0_商用VPN路由器用户手册 1.0.1.pdf",
+    "source_sha256": "864cbf66d7e9af050ce7d7682096f422baef8c8a39fa5bbf635be6e436f6ca29",
+    "markdown_file": "TL-R476G+ V2.0_V3.0_商用VPN路由器用户手册 1.0.1.md",
+    "expected_sources": [
+      "TL-R476G+ V2.0_V3.0_商用VPN路由器用户手册 1.0.1.pdf"
+    ],
+    "reference": "进入基本设置 >> LAN设置 >> 静态地址分配；点击新增，填写设备对应的MAC地址和IP地址后提交该条目；当对应客户端请求DHCP服务器分配IP地址时，服务器会自动为其分配指定IP地址。",
+    "reference_pdf_pages": [
+      34,
+      35
+    ],
+    "reference_review": {
+      "method": "assistant_reviewed_original_pdf_text_and_complete_rendered_pages",
+      "reviewed_pdf_pages": [
+        1,
+        13,
+        34,
+        35
+      ],
+      "review_date": "2026-10-28",
+      "independent_human_review": false,
+      "review_passes": [
+        "original_source_verification",
+        "whole_set_scope_and_answer_consistency"
+      ]
+    },
+    "evidence_anchors_usage": "辅助定位；文字锚点命中不等于事实正确，不用该字段强制掩盖解析缺陷。",
+    "expected_behavior": "answer_from_specified_document",
+    "question_fingerprint": "2650019945b61722b222445ecc6c36638fb45bdf8eb5515a676cac7836eb9d52",
+    "difficulty": "intermediate",
+    "test_dimensions": [
+      "evidence_retrieval",
+      "answer_factuality",
+      "document_scope",
+      "cross_page_evidence",
+      "model_or_example_scope",
+      "condition_or_feature_boundary"
+    ],
+    "origin_dataset_version": "manual-qa-v3-50-reviewed-20261028"
+  },
+  {
+    "id": "Q33",
+    "models": [],
+    "category": "静态路由参数判读",
+    "question": "根据《商用VPN路由器用户手册》（REV1.0.1），静态路由的 Metric 数值越大还是越小优先级越高，默认值是多少？“下一跳”字段表示什么？",
+    "reference_section": "4.2.1 静态路由 / 参数说明",
+    "required_facts": [
+      {
+        "text": "Metric数值越小，静态路由优先级越高",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 42
+          }
+        ],
+        "id": "Q33_F01"
+      },
+      {
+        "text": "Metric默认为0",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 42
+          }
+        ],
+        "id": "Q33_F02"
+      },
+      {
+        "text": "下一跳是数据包将发往的下一个路由点",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 42
+          }
+        ],
+        "id": "Q33_F03"
+      }
+    ],
+    "scope_evidence": [
+      {
+        "kind": "text",
+        "pdf_page": 13
+      },
+      {
+        "kind": "text",
+        "pdf_page": 1
+      }
+    ],
+    "evidence_anchors": [
+      "Metric",
+      "数值越小优先级越高",
+      "下一跳"
+    ],
+    "evaluation_notes": {
+      "scope_and_acceptance": "只考该手册字段定义，不要求推导最长前缀匹配与规则位置之间的完整选路关系；默认值0不是要求用户一律填写0。",
+      "notes_are_not_metric_reference": true,
+      "notes_automatically_scored": false
+    },
+    "task_type": "single_turn_document_qa",
+    "document_key": "COMM",
+    "dataset_version": "manual-qa-v4-70-reviewed-20261028",
+    "split": "development",
+    "document_id": "864cbf66d7e9af05",
+    "document_title": "商用VPN路由器用户手册（REV1.0.1）",
+    "document_scope": "按REV1.0.1手册文字；PDF第13页说明Web界面一般以TL-R483G为例。下载文件名含TL-R476G+不等于每项功能对该型号全部适用。",
+    "source": "TL-R476G+ V2.0_V3.0_商用VPN路由器用户手册 1.0.1.pdf",
+    "source_sha256": "864cbf66d7e9af050ce7d7682096f422baef8c8a39fa5bbf635be6e436f6ca29",
+    "markdown_file": "TL-R476G+ V2.0_V3.0_商用VPN路由器用户手册 1.0.1.md",
+    "expected_sources": [
+      "TL-R476G+ V2.0_V3.0_商用VPN路由器用户手册 1.0.1.pdf"
+    ],
+    "reference": "Metric数值越小，静态路由优先级越高；Metric默认为0；下一跳是数据包将发往的下一个路由点。",
+    "reference_pdf_pages": [
+      42
+    ],
+    "reference_review": {
+      "method": "assistant_reviewed_original_pdf_text_and_complete_rendered_pages",
+      "reviewed_pdf_pages": [
+        1,
+        13,
+        42
+      ],
+      "review_date": "2026-10-28",
+      "independent_human_review": false,
+      "review_passes": [
+        "original_source_verification",
+        "whole_set_scope_and_answer_consistency"
+      ]
+    },
+    "evidence_anchors_usage": "辅助定位；文字锚点命中不等于事实正确，不用该字段强制掩盖解析缺陷。",
+    "expected_behavior": "answer_from_specified_document",
+    "question_fingerprint": "c95decae21580b62e2f348175b2df480f85c5000339aff396ec18a602269b9af",
+    "difficulty": "intermediate",
+    "test_dimensions": [
+      "evidence_retrieval",
+      "answer_factuality",
+      "document_scope",
+      "model_or_example_scope"
+    ],
+    "origin_dataset_version": "manual-qa-v3-50-reviewed-20261028"
+  },
+  {
+    "id": "Q34",
+    "models": [],
+    "category": "虚拟服务器字段区分",
+    "question": "按《商用VPN路由器用户手册》（REV1.0.1）的虚拟服务器说明，“外部端口”“内部端口”“内部服务器IP”分别指什么？",
+    "reference_section": "4.5.1 虚拟服务器 / 参数说明",
+    "required_facts": [
+      {
+        "text": "外部端口是路由器提供给广域网的服务端口或端口范围",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 53
+          },
+          {
+            "kind": "text",
+            "pdf_page": 53
+          }
+        ],
+        "id": "Q34_F01"
+      },
+      {
+        "text": "内部端口是局域网主机的服务端口",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 53
+          }
+        ],
+        "id": "Q34_F02"
+      },
+      {
+        "text": "内部服务器IP是局域网中建立服务的主机地址",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 53
+          }
+        ],
+        "id": "Q34_F03"
+      }
+    ],
+    "scope_evidence": [
+      {
+        "kind": "text",
+        "pdf_page": 13
+      },
+      {
+        "kind": "text",
+        "pdf_page": 1
+      }
+    ],
+    "evidence_anchors": [
+      "外部端口",
+      "内部端口",
+      "内部服务器IP"
+    ],
+    "evaluation_notes": {
+      "scope_and_acceptance": "不把内部服务器IP填成WAN公网IP；不需要任何截图示例IP、端口号或实际开放端口操作。",
+      "notes_are_not_metric_reference": true,
+      "notes_automatically_scored": false
+    },
+    "task_type": "field_comparison",
+    "document_key": "COMM",
+    "dataset_version": "manual-qa-v4-70-reviewed-20261028",
+    "split": "development",
+    "document_id": "864cbf66d7e9af05",
+    "document_title": "商用VPN路由器用户手册（REV1.0.1）",
+    "document_scope": "按REV1.0.1手册文字；PDF第13页说明Web界面一般以TL-R483G为例。下载文件名含TL-R476G+不等于每项功能对该型号全部适用。",
+    "source": "TL-R476G+ V2.0_V3.0_商用VPN路由器用户手册 1.0.1.pdf",
+    "source_sha256": "864cbf66d7e9af050ce7d7682096f422baef8c8a39fa5bbf635be6e436f6ca29",
+    "markdown_file": "TL-R476G+ V2.0_V3.0_商用VPN路由器用户手册 1.0.1.md",
+    "expected_sources": [
+      "TL-R476G+ V2.0_V3.0_商用VPN路由器用户手册 1.0.1.pdf"
+    ],
+    "reference": "外部端口是路由器提供给广域网的服务端口或端口范围；内部端口是局域网主机的服务端口；内部服务器IP是局域网中建立服务的主机地址。",
+    "reference_pdf_pages": [
+      53
+    ],
+    "reference_review": {
+      "method": "assistant_reviewed_original_pdf_text_and_complete_rendered_pages",
+      "reviewed_pdf_pages": [
+        1,
+        13,
+        53
+      ],
+      "review_date": "2026-10-28",
+      "independent_human_review": false,
+      "review_passes": [
+        "original_source_verification",
+        "whole_set_scope_and_answer_consistency"
+      ]
+    },
+    "evidence_anchors_usage": "辅助定位；文字锚点命中不等于事实正确，不用该字段强制掩盖解析缺陷。",
+    "expected_behavior": "answer_from_specified_document",
+    "question_fingerprint": "4b5f47a322e3a522384a68fb387973f17197a1ca1e5fdff1ff2596cb0a54adc5",
+    "difficulty": "intermediate",
+    "test_dimensions": [
+      "evidence_retrieval",
+      "answer_factuality",
+      "document_scope",
+      "model_or_example_scope"
+    ],
+    "origin_dataset_version": "manual-qa-v3-50-reviewed-20261028"
+  },
+  {
+    "id": "Q35",
+    "models": [],
+    "category": "访问控制字段范围",
+    "question": "根据《商用VPN路由器用户手册》（REV1.0.1）的访问控制说明，“策略类型”决定什么？“服务类型”和“生效接口域”分别选择 ALL 时，各覆盖什么范围？",
+    "reference_section": "8.7.1 访问控制 / 参数说明",
+    "required_facts": [
+      {
+        "text": "策略类型决定对符合条件的数据包放行还是丢弃",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 106
+          }
+        ],
+        "id": "Q35_F01"
+      },
+      {
+        "text": "服务类型选择ALL表示所有协议",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 107
+          }
+        ],
+        "id": "Q35_F02"
+      },
+      {
+        "text": "生效接口域选择ALL表示所有接口",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 107
+          }
+        ],
+        "id": "Q35_F03"
+      }
+    ],
+    "scope_evidence": [
+      {
+        "kind": "text",
+        "pdf_page": 13
+      },
+      {
+        "kind": "text",
+        "pdf_page": 1
+      }
+    ],
+    "evidence_anchors": [
+      "策略类型",
+      "服务类型",
+      "生效接口域"
+    ],
+    "evaluation_notes": {
+      "scope_and_acceptance": "区分协议范围和接口范围；不把ALL解释为自动允许所有流量，也不要求复述该小节疑似复制错误的最大连接数步骤。",
+      "notes_are_not_metric_reference": true,
+      "notes_automatically_scored": false
+    },
+    "task_type": "field_comparison",
+    "document_key": "COMM",
+    "dataset_version": "manual-qa-v4-70-reviewed-20261028",
+    "split": "development",
+    "document_id": "864cbf66d7e9af05",
+    "document_title": "商用VPN路由器用户手册（REV1.0.1）",
+    "document_scope": "按REV1.0.1手册文字；PDF第13页说明Web界面一般以TL-R483G为例。下载文件名含TL-R476G+不等于每项功能对该型号全部适用。",
+    "source": "TL-R476G+ V2.0_V3.0_商用VPN路由器用户手册 1.0.1.pdf",
+    "source_sha256": "864cbf66d7e9af050ce7d7682096f422baef8c8a39fa5bbf635be6e436f6ca29",
+    "markdown_file": "TL-R476G+ V2.0_V3.0_商用VPN路由器用户手册 1.0.1.md",
+    "expected_sources": [
+      "TL-R476G+ V2.0_V3.0_商用VPN路由器用户手册 1.0.1.pdf"
+    ],
+    "reference": "策略类型决定对符合条件的数据包放行还是丢弃；服务类型选择ALL表示所有协议；生效接口域选择ALL表示所有接口。",
+    "reference_pdf_pages": [
+      106,
+      107
+    ],
+    "reference_review": {
+      "method": "assistant_reviewed_original_pdf_text_and_complete_rendered_pages",
+      "reviewed_pdf_pages": [
+        1,
+        13,
+        106,
+        107
+      ],
+      "review_date": "2026-10-28",
+      "independent_human_review": false,
+      "review_passes": [
+        "original_source_verification",
+        "whole_set_scope_and_answer_consistency"
+      ]
+    },
+    "evidence_anchors_usage": "辅助定位；文字锚点命中不等于事实正确，不用该字段强制掩盖解析缺陷。",
+    "expected_behavior": "answer_from_specified_document",
+    "question_fingerprint": "2b4d1646408efa8013d569d015c37633ef2b9742c6b1fa1ea494455ebdd78da4",
+    "difficulty": "intermediate",
+    "test_dimensions": [
+      "evidence_retrieval",
+      "answer_factuality",
+      "document_scope",
+      "cross_page_evidence",
+      "model_or_example_scope"
+    ],
+    "origin_dataset_version": "manual-qa-v3-50-reviewed-20261028"
+  },
+  {
+    "id": "Q36",
+    "models": [],
+    "category": "ARP绑定生效域",
+    "question": "按《商用VPN路由器用户手册》（REV1.0.1），手动新增 IP-MAC 绑定时，为局域网设备绑定和为某个 WAN 口绑定，“生效域”分别应如何选择？",
+    "reference_section": "9.1.1 IP-MAC绑定 / 手动绑定",
+    "required_facts": [
+      {
+        "text": "针对局域网中的ARP绑定，生效域选择LAN口",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 116
+          }
+        ],
+        "id": "Q36_F01"
+      },
+      {
+        "text": "针对WAN口的绑定，生效域选择对应的WAN口",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 116
+          }
+        ],
+        "id": "Q36_F02"
+      }
+    ],
+    "scope_evidence": [
+      {
+        "kind": "text",
+        "pdf_page": 13
+      },
+      {
+        "kind": "text",
+        "pdf_page": 1
+      }
+    ],
+    "evidence_anchors": [
+      "生效域",
+      "ARP绑定请选择LAN口"
+    ],
+    "evaluation_notes": {
+      "scope_and_acceptance": "不把绑定生效域等同DHCP地址池或选择所有WAN；只考菜单参数，不要求生成实际绑定条目。",
+      "notes_are_not_metric_reference": true,
+      "notes_automatically_scored": false
+    },
+    "task_type": "conditional_configuration",
+    "document_key": "COMM",
+    "dataset_version": "manual-qa-v4-70-reviewed-20261028",
+    "split": "development",
+    "document_id": "864cbf66d7e9af05",
+    "document_title": "商用VPN路由器用户手册（REV1.0.1）",
+    "document_scope": "按REV1.0.1手册文字；PDF第13页说明Web界面一般以TL-R483G为例。下载文件名含TL-R476G+不等于每项功能对该型号全部适用。",
+    "source": "TL-R476G+ V2.0_V3.0_商用VPN路由器用户手册 1.0.1.pdf",
+    "source_sha256": "864cbf66d7e9af050ce7d7682096f422baef8c8a39fa5bbf635be6e436f6ca29",
+    "markdown_file": "TL-R476G+ V2.0_V3.0_商用VPN路由器用户手册 1.0.1.md",
+    "expected_sources": [
+      "TL-R476G+ V2.0_V3.0_商用VPN路由器用户手册 1.0.1.pdf"
+    ],
+    "reference": "针对局域网中的ARP绑定，生效域选择LAN口；针对WAN口的绑定，生效域选择对应的WAN口。",
+    "reference_pdf_pages": [
+      116
+    ],
+    "reference_review": {
+      "method": "assistant_reviewed_original_pdf_text_and_complete_rendered_pages",
+      "reviewed_pdf_pages": [
+        1,
+        13,
+        116
+      ],
+      "review_date": "2026-10-28",
+      "independent_human_review": false,
+      "review_passes": [
+        "original_source_verification",
+        "whole_set_scope_and_answer_consistency"
+      ]
+    },
+    "evidence_anchors_usage": "辅助定位；文字锚点命中不等于事实正确，不用该字段强制掩盖解析缺陷。",
+    "expected_behavior": "answer_from_specified_document",
+    "question_fingerprint": "6c188b9b547b2605f1f1b41c0c6607f8fc1c5f44e92c5c6f4797ee9d1ee17ba2",
+    "difficulty": "basic",
+    "test_dimensions": [
+      "evidence_retrieval",
+      "answer_factuality",
+      "document_scope",
+      "model_or_example_scope",
+      "condition_or_feature_boundary"
+    ],
+    "origin_dataset_version": "manual-qa-v3-50-reviewed-20261028"
+  },
+  {
+    "id": "Q37",
+    "models": [],
+    "category": "IPSec参数与认证用途",
+    "question": "根据《商用VPN路由器用户手册》（REV1.0.1）的 IPSec 安全策略说明，“本地子网范围”和“对端子网范围”分别由什么参数确定？预共享密钥在这里用作什么凭证？",
+    "reference_section": "10.1.1 IPSec安全策略 / 参数说明",
+    "required_facts": [
+      {
+        "text": "本地受保护子网范围由IP地址和子网掩码确定",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 128
+          }
+        ],
+        "id": "Q37_F01"
+      },
+      {
+        "text": "对端受保护子网范围由IP地址和子网掩码确定",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 128
+          }
+        ],
+        "id": "Q37_F02"
+      },
+      {
+        "text": "预共享密钥用作绑定接口与对端网关之间相互认证的凭证",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 128
+          },
+          {
+            "kind": "text",
+            "pdf_page": 128
+          }
+        ],
+        "id": "Q37_F03"
+      }
+    ],
+    "scope_evidence": [
+      {
+        "kind": "text",
+        "pdf_page": 13
+      },
+      {
+        "kind": "text",
+        "pdf_page": 1
+      }
+    ],
+    "evidence_anchors": [
+      "本地子网范围",
+      "对端子网范围",
+      "预共享密钥"
+    ],
+    "evaluation_notes": {
+      "scope_and_acceptance": "预共享密钥不等同管理员登录密码；不考该页绑定接口说明中含义易混淆的对端网关地址比较，也不要求推荐具体密钥或算法。",
+      "notes_are_not_metric_reference": true,
+      "notes_automatically_scored": false
+    },
+    "task_type": "single_turn_document_qa",
+    "document_key": "COMM",
+    "dataset_version": "manual-qa-v4-70-reviewed-20261028",
+    "split": "development",
+    "document_id": "864cbf66d7e9af05",
+    "document_title": "商用VPN路由器用户手册（REV1.0.1）",
+    "document_scope": "按REV1.0.1手册文字；PDF第13页说明Web界面一般以TL-R483G为例。下载文件名含TL-R476G+不等于每项功能对该型号全部适用。",
+    "source": "TL-R476G+ V2.0_V3.0_商用VPN路由器用户手册 1.0.1.pdf",
+    "source_sha256": "864cbf66d7e9af050ce7d7682096f422baef8c8a39fa5bbf635be6e436f6ca29",
+    "markdown_file": "TL-R476G+ V2.0_V3.0_商用VPN路由器用户手册 1.0.1.md",
+    "expected_sources": [
+      "TL-R476G+ V2.0_V3.0_商用VPN路由器用户手册 1.0.1.pdf"
+    ],
+    "reference": "本地受保护子网范围由IP地址和子网掩码确定；对端受保护子网范围由IP地址和子网掩码确定；预共享密钥用作绑定接口与对端网关之间相互认证的凭证。",
+    "reference_pdf_pages": [
+      128
+    ],
+    "reference_review": {
+      "method": "assistant_reviewed_original_pdf_text_and_complete_rendered_pages",
+      "reviewed_pdf_pages": [
+        1,
+        13,
+        128
+      ],
+      "review_date": "2026-10-28",
+      "independent_human_review": false,
+      "review_passes": [
+        "original_source_verification",
+        "whole_set_scope_and_answer_consistency"
+      ]
+    },
+    "evidence_anchors_usage": "辅助定位；文字锚点命中不等于事实正确，不用该字段强制掩盖解析缺陷。",
+    "expected_behavior": "answer_from_specified_document",
+    "question_fingerprint": "0238b208726e0443a5a6e4e49659f8a7210eedd438b10ab6ab3e65b69773f372",
+    "difficulty": "intermediate",
+    "test_dimensions": [
+      "evidence_retrieval",
+      "answer_factuality",
+      "document_scope",
+      "model_or_example_scope"
+    ],
+    "origin_dataset_version": "manual-qa-v3-50-reviewed-20261028"
+  },
+  {
+    "id": "Q38",
+    "models": [],
+    "category": "端口监控限制",
+    "question": "根据《商用VPN路由器用户手册》（REV1.0.1）端口监控的注意事项，同一个端口能否同时作为监控端口和被监控端口？最多可以设置几个监控端口？",
+    "reference_section": "12.5.1 端口监控介绍 / 注意事项",
+    "required_facts": [
+      {
+        "text": "一个端口不能同时作为监控端口和被监控端口",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 227
+          }
+        ],
+        "id": "Q38_F01"
+      },
+      {
+        "text": "只能设置一个监控端口",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 227
+          }
+        ],
+        "id": "Q38_F02"
+      }
+    ],
+    "scope_evidence": [
+      {
+        "kind": "text",
+        "pdf_page": 13
+      },
+      {
+        "kind": "text",
+        "pdf_page": 1
+      }
+    ],
+    "evidence_anchors": [
+      "一个端口不能同时作为监控端口和被监控端口",
+      "只能设置一个监控端口"
+    ],
+    "evaluation_notes": {
+      "scope_and_acceptance": "监控端口与被监控端口是不同角色；只考明确的限制，不使用12.5.2示例里前后不一致的分析主机端口编号。",
+      "notes_are_not_metric_reference": true,
+      "notes_automatically_scored": false
+    },
+    "task_type": "single_turn_document_qa",
+    "document_key": "COMM",
+    "dataset_version": "manual-qa-v4-70-reviewed-20261028",
+    "split": "development",
+    "document_id": "864cbf66d7e9af05",
+    "document_title": "商用VPN路由器用户手册（REV1.0.1）",
+    "document_scope": "按REV1.0.1手册文字；PDF第13页说明Web界面一般以TL-R483G为例。下载文件名含TL-R476G+不等于每项功能对该型号全部适用。",
+    "source": "TL-R476G+ V2.0_V3.0_商用VPN路由器用户手册 1.0.1.pdf",
+    "source_sha256": "864cbf66d7e9af050ce7d7682096f422baef8c8a39fa5bbf635be6e436f6ca29",
+    "markdown_file": "TL-R476G+ V2.0_V3.0_商用VPN路由器用户手册 1.0.1.md",
+    "expected_sources": [
+      "TL-R476G+ V2.0_V3.0_商用VPN路由器用户手册 1.0.1.pdf"
+    ],
+    "reference": "一个端口不能同时作为监控端口和被监控端口；只能设置一个监控端口。",
+    "reference_pdf_pages": [
+      227
+    ],
+    "reference_review": {
+      "method": "assistant_reviewed_original_pdf_text_and_complete_rendered_pages",
+      "reviewed_pdf_pages": [
+        1,
+        13,
+        227
+      ],
+      "review_date": "2026-10-28",
+      "independent_human_review": false,
+      "review_passes": [
+        "original_source_verification",
+        "whole_set_scope_and_answer_consistency"
+      ]
+    },
+    "evidence_anchors_usage": "辅助定位；文字锚点命中不等于事实正确，不用该字段强制掩盖解析缺陷。",
+    "expected_behavior": "answer_from_specified_document",
+    "question_fingerprint": "fe9b3a6559c72d66a88d99adf9df8cb48165df389c5bb4126fd1be7316a791d4",
+    "difficulty": "basic",
+    "test_dimensions": [
+      "evidence_retrieval",
+      "answer_factuality",
+      "document_scope",
+      "model_or_example_scope"
+    ],
+    "origin_dataset_version": "manual-qa-v3-50-reviewed-20261028"
+  },
+  {
+    "id": "Q39",
+    "models": [],
+    "category": "诊断工具用途比较",
+    "question": "按《商用VPN路由器用户手册》（REV1.0.1），想检查目标能否连通，以及想查看到目标的路由节点和延迟，分别应使用哪种诊断工具？",
+    "reference_section": "12.7.1 诊断工具",
+    "required_facts": [
+      {
+        "text": "检测到目标节点是否连通，使用PING通信检测",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 231
+          }
+        ],
+        "id": "Q39_F01"
+      },
+      {
+        "text": "检测访问目标IP或域名经过的路由节点及延迟，使用路由跟踪检测",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 231
+          }
+        ],
+        "id": "Q39_F02"
+      }
+    ],
+    "scope_evidence": [
+      {
+        "kind": "text",
+        "pdf_page": 13
+      },
+      {
+        "kind": "text",
+        "pdf_page": 1
+      }
+    ],
+    "evidence_anchors": [
+      "PING通信",
+      "路由跟踪检测"
+    ],
+    "evaluation_notes": {
+      "scope_and_acceptance": "接受Ping/路由跟踪的等价英文名称；不把某个截图IP当成唯一检测目标，也不要求判定实际运营商故障。",
+      "notes_are_not_metric_reference": true,
+      "notes_automatically_scored": false
+    },
+    "task_type": "tool_selection",
+    "document_key": "COMM",
+    "dataset_version": "manual-qa-v4-70-reviewed-20261028",
+    "split": "development",
+    "document_id": "864cbf66d7e9af05",
+    "document_title": "商用VPN路由器用户手册（REV1.0.1）",
+    "document_scope": "按REV1.0.1手册文字；PDF第13页说明Web界面一般以TL-R483G为例。下载文件名含TL-R476G+不等于每项功能对该型号全部适用。",
+    "source": "TL-R476G+ V2.0_V3.0_商用VPN路由器用户手册 1.0.1.pdf",
+    "source_sha256": "864cbf66d7e9af050ce7d7682096f422baef8c8a39fa5bbf635be6e436f6ca29",
+    "markdown_file": "TL-R476G+ V2.0_V3.0_商用VPN路由器用户手册 1.0.1.md",
+    "expected_sources": [
+      "TL-R476G+ V2.0_V3.0_商用VPN路由器用户手册 1.0.1.pdf"
+    ],
+    "reference": "检测到目标节点是否连通，使用PING通信检测；检测访问目标IP或域名经过的路由节点及延迟，使用路由跟踪检测。",
+    "reference_pdf_pages": [
+      231
+    ],
+    "reference_review": {
+      "method": "assistant_reviewed_original_pdf_text_and_complete_rendered_pages",
+      "reviewed_pdf_pages": [
+        1,
+        13,
+        231
+      ],
+      "review_date": "2026-10-28",
+      "independent_human_review": false,
+      "review_passes": [
+        "original_source_verification",
+        "whole_set_scope_and_answer_consistency"
+      ]
+    },
+    "evidence_anchors_usage": "辅助定位；文字锚点命中不等于事实正确，不用该字段强制掩盖解析缺陷。",
+    "expected_behavior": "answer_from_specified_document",
+    "question_fingerprint": "f3b491f9b6fd42974c194f6a64bebda95f055d36a3b7c93abfe2369386fe8678",
+    "difficulty": "basic",
+    "test_dimensions": [
+      "evidence_retrieval",
+      "answer_factuality",
+      "document_scope",
+      "model_or_example_scope"
+    ],
+    "origin_dataset_version": "manual-qa-v3-50-reviewed-20261028"
+  },
+  {
+    "id": "Q40",
+    "models": [],
+    "category": "配置备份与恢复跨页流程",
+    "question": "根据《商用VPN路由器用户手册》（REV1.0.1），计划恢复出厂设置但希望之后恢复当前配置，应事先做什么？以后应在什么页面、用哪些按钮导入已备份配置？",
+    "reference_section": "13.3 恢复出厂配置；13.4 备份与导入配置",
+    "required_facts": [
+      {
+        "text": "恢复出厂前应备份当前配置，将备份文件保存到本地",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 237
+          },
+          {
+            "kind": "text",
+            "pdf_page": 237
+          },
+          {
+            "kind": "text",
+            "pdf_page": 238
+          }
+        ],
+        "id": "Q40_F01"
+      },
+      {
+        "text": "进入系统工具 >> 设备管理 >> 备份与导入配置页面",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 237
+          }
+        ],
+        "id": "Q40_F02"
+      },
+      {
+        "text": "点击浏览选择可导入的配置文件，再点击导入恢复已备份配置",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 238
+          }
+        ],
+        "id": "Q40_F03"
+      }
+    ],
+    "scope_evidence": [
+      {
+        "kind": "text",
+        "pdf_page": 13
+      },
+      {
+        "kind": "text",
+        "pdf_page": 1
+      }
+    ],
+    "evidence_anchors": [
+      "13.3 恢复出厂配置",
+      "13.4 备份与导入配置",
+      "恢复已备份的配置"
+    ],
+    "evaluation_notes": {
+      "scope_and_acceptance": "备份发生在恢复出厂之前；不能说恢复出厂自动保留原配置，不承诺任意型号或版本的配置文件都能互相导入。",
+      "notes_are_not_metric_reference": true,
+      "notes_automatically_scored": false
+    },
+    "task_type": "conditional_procedure",
+    "document_key": "COMM",
+    "dataset_version": "manual-qa-v4-70-reviewed-20261028",
+    "split": "development",
+    "document_id": "864cbf66d7e9af05",
+    "document_title": "商用VPN路由器用户手册（REV1.0.1）",
+    "document_scope": "按REV1.0.1手册文字；PDF第13页说明Web界面一般以TL-R483G为例。下载文件名含TL-R476G+不等于每项功能对该型号全部适用。",
+    "source": "TL-R476G+ V2.0_V3.0_商用VPN路由器用户手册 1.0.1.pdf",
+    "source_sha256": "864cbf66d7e9af050ce7d7682096f422baef8c8a39fa5bbf635be6e436f6ca29",
+    "markdown_file": "TL-R476G+ V2.0_V3.0_商用VPN路由器用户手册 1.0.1.md",
+    "expected_sources": [
+      "TL-R476G+ V2.0_V3.0_商用VPN路由器用户手册 1.0.1.pdf"
+    ],
+    "reference": "恢复出厂前应备份当前配置，将备份文件保存到本地；进入系统工具 >> 设备管理 >> 备份与导入配置页面；点击浏览选择可导入的配置文件，再点击导入恢复已备份配置。",
+    "reference_pdf_pages": [
+      237,
+      238
+    ],
+    "reference_review": {
+      "method": "assistant_reviewed_original_pdf_text_and_complete_rendered_pages",
+      "reviewed_pdf_pages": [
+        1,
+        13,
+        237,
+        238
+      ],
+      "review_date": "2026-10-28",
+      "independent_human_review": false,
+      "review_passes": [
+        "original_source_verification",
+        "whole_set_scope_and_answer_consistency"
+      ]
+    },
+    "evidence_anchors_usage": "辅助定位；文字锚点命中不等于事实正确，不用该字段强制掩盖解析缺陷。",
+    "expected_behavior": "answer_from_specified_document",
+    "question_fingerprint": "c2b574cc4339ad0d7b6403e4944f3b71adc8d5c08d030ce8d967fd8d24cfeb21",
+    "difficulty": "intermediate",
+    "test_dimensions": [
+      "evidence_retrieval",
+      "answer_factuality",
+      "document_scope",
+      "cross_page_evidence",
+      "model_or_example_scope",
+      "condition_or_feature_boundary"
+    ],
+    "origin_dataset_version": "manual-qa-v3-50-reviewed-20261028"
+  },
+  {
+    "id": "Q41",
+    "models": [],
+    "category": "管理员密码与确认",
+    "question": "根据《Wi-Fi 6无线路由器用户手册》（REV1.0.0）的首次配置说明，管理员密码允许多长？在“确认密码”框需要填写什么？",
+    "reference_section": "1.1 快速配置上网 / 步骤2",
+    "required_facts": [
+      {
+        "text": "管理员密码长度为6至32个字符",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 5
+          }
+        ],
+        "id": "Q41_F01"
+      },
+      {
+        "text": "确认密码框再次输入同一管理员密码",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 5
+          }
+        ],
+        "id": "Q41_F02"
+      }
+    ],
+    "scope_evidence": [
+      {
+        "kind": "text",
+        "pdf_page": 2
+      },
+      {
+        "kind": "text",
+        "pdf_page": 1
+      }
+    ],
+    "evidence_anchors": [
+      "管理员密码",
+      "6~32个字符",
+      "确认密码"
+    ],
+    "evaluation_notes": {
+      "scope_and_acceptance": "管理员密码不是无线密码；不要套用另一份无线VPN安装手册的6至15位，也不要用无线密码8至63字符代替。",
+      "notes_are_not_metric_reference": true,
+      "notes_automatically_scored": false
+    },
+    "task_type": "single_turn_document_qa",
+    "document_key": "WIFI",
+    "dataset_version": "manual-qa-v4-70-reviewed-20261028",
+    "split": "development",
+    "document_id": "67f3e0a16d2cc4bc",
+    "document_title": "Wi-Fi 6无线路由器用户手册（REV1.0.0）",
+    "document_scope": "按REV1.0.0手册的功能说明；PDF第2页声明截图参数和界面仅为示例，不声称所有Wi-Fi 6型号都支持每项功能。",
+    "source": "TP-LINK Wi-Fi 6无线路由器用户手册 1.0.0.pdf",
+    "source_sha256": "67f3e0a16d2cc4bcec947d3547db5a1cf467f0491070b8c7a080542646ed8bb2",
+    "markdown_file": "TP-LINK Wi-Fi 6无线路由器用户手册 1.0.0.md",
+    "expected_sources": [
+      "TP-LINK Wi-Fi 6无线路由器用户手册 1.0.0.pdf"
+    ],
+    "reference": "管理员密码长度为6至32个字符；确认密码框再次输入同一管理员密码。",
+    "reference_pdf_pages": [
+      5
+    ],
+    "reference_review": {
+      "method": "assistant_reviewed_original_pdf_text_and_complete_rendered_pages",
+      "reviewed_pdf_pages": [
+        1,
+        2,
+        5
+      ],
+      "review_date": "2026-10-28",
+      "independent_human_review": false,
+      "review_passes": [
+        "original_source_verification",
+        "whole_set_scope_and_answer_consistency"
+      ]
+    },
+    "evidence_anchors_usage": "辅助定位；文字锚点命中不等于事实正确，不用该字段强制掩盖解析缺陷。",
+    "expected_behavior": "answer_from_specified_document",
+    "question_fingerprint": "7f8e8e642d9006c895e158aa17c4ffa1c6e7a00d1f5fa3fdba25fddd47e874c7",
+    "difficulty": "basic",
+    "test_dimensions": [
+      "evidence_retrieval",
+      "answer_factuality",
+      "document_scope",
+      "model_or_example_scope"
+    ],
+    "origin_dataset_version": "manual-qa-v3-50-reviewed-20261028"
+  },
+  {
+    "id": "Q42",
+    "models": [],
+    "category": "多频合一行为",
+    "question": "按照《Wi-Fi 6无线路由器用户手册》（REV1.0.0），开启多频合一后，2.4G 和 5G 使用怎样的无线名称，终端的上网频段如何选择？",
+    "reference_section": "3.1 设置无线网络 / 开启多频合一",
+    "required_facts": [
+      {
+        "text": "2.4G和5G无线网络使用相同的无线名称",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 32
+          }
+        ],
+        "id": "Q42_F01"
+      },
+      {
+        "text": "终端连接Wi-Fi时，路由器根据网络情况自动为终端选择上网频段",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 32
+          }
+        ],
+        "id": "Q42_F02"
+      }
+    ],
+    "scope_evidence": [
+      {
+        "kind": "text",
+        "pdf_page": 2
+      },
+      {
+        "kind": "text",
+        "pdf_page": 1
+      }
+    ],
+    "evidence_anchors": [
+      "开启多频合一",
+      "使用相同的无线名称"
+    ],
+    "evaluation_notes": {
+      "scope_and_acceptance": "不要求解释漫游协议，不保证始终连接5G；限定本手册所述行为，不推广到所有型号。",
+      "notes_are_not_metric_reference": true,
+      "notes_automatically_scored": false
+    },
+    "task_type": "single_turn_document_qa",
+    "document_key": "WIFI",
+    "dataset_version": "manual-qa-v4-70-reviewed-20261028",
+    "split": "development",
+    "document_id": "67f3e0a16d2cc4bc",
+    "document_title": "Wi-Fi 6无线路由器用户手册（REV1.0.0）",
+    "document_scope": "按REV1.0.0手册的功能说明；PDF第2页声明截图参数和界面仅为示例，不声称所有Wi-Fi 6型号都支持每项功能。",
+    "source": "TP-LINK Wi-Fi 6无线路由器用户手册 1.0.0.pdf",
+    "source_sha256": "67f3e0a16d2cc4bcec947d3547db5a1cf467f0491070b8c7a080542646ed8bb2",
+    "markdown_file": "TP-LINK Wi-Fi 6无线路由器用户手册 1.0.0.md",
+    "expected_sources": [
+      "TP-LINK Wi-Fi 6无线路由器用户手册 1.0.0.pdf"
+    ],
+    "reference": "2.4G和5G无线网络使用相同的无线名称；终端连接Wi-Fi时，路由器根据网络情况自动为终端选择上网频段。",
+    "reference_pdf_pages": [
+      32
+    ],
+    "reference_review": {
+      "method": "assistant_reviewed_original_pdf_text_and_complete_rendered_pages",
+      "reviewed_pdf_pages": [
+        1,
+        2,
+        32
+      ],
+      "review_date": "2026-10-28",
+      "independent_human_review": false,
+      "review_passes": [
+        "original_source_verification",
+        "whole_set_scope_and_answer_consistency"
+      ]
+    },
+    "evidence_anchors_usage": "辅助定位；文字锚点命中不等于事实正确，不用该字段强制掩盖解析缺陷。",
+    "expected_behavior": "answer_from_specified_document",
+    "question_fingerprint": "7a16588e81192c031176dc8fb48bf7f95093301891b3a75215a060ace4783064",
+    "difficulty": "basic",
+    "test_dimensions": [
+      "evidence_retrieval",
+      "answer_factuality",
+      "document_scope",
+      "model_or_example_scope"
+    ],
+    "origin_dataset_version": "manual-qa-v3-50-reviewed-20261028"
+  },
+  {
+    "id": "Q43",
+    "models": [],
+    "category": "接入白名单条件与范围",
+    "question": "按《Wi-Fi 6无线路由器用户手册》（REV1.0.0），开启无线设备接入控制却未向“允许接入设备列表”添加任何设备，会有什么结果？该控制是否影响访客网络？",
+    "reference_section": "5.1 控制无线设备接入 / 注意与提示",
+    "required_facts": [
+      {
+        "text": "开启该功能但允许接入设备列表为空时，所有无线设备都无法连接主人网络",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 47
+          }
+        ],
+        "id": "Q43_F01"
+      },
+      {
+        "text": "该应用只控制主人网络的连接，访客网络不受控制",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 46
+          }
+        ],
+        "id": "Q43_F02"
+      }
+    ],
+    "scope_evidence": [
+      {
+        "kind": "text",
+        "pdf_page": 2
+      },
+      {
+        "kind": "text",
+        "pdf_page": 1
+      }
+    ],
+    "evidence_anchors": [
+      "允许接入设备列表",
+      "访客网络不受控制"
+    ],
+    "evaluation_notes": {
+      "scope_and_acceptance": "必须保留已开启且列表为空的前提；不要推断有线终端、访客网络也被全部禁止。",
+      "notes_are_not_metric_reference": true,
+      "notes_automatically_scored": false
+    },
+    "task_type": "conditional_troubleshooting",
+    "document_key": "WIFI",
+    "dataset_version": "manual-qa-v4-70-reviewed-20261028",
+    "split": "development",
+    "document_id": "67f3e0a16d2cc4bc",
+    "document_title": "Wi-Fi 6无线路由器用户手册（REV1.0.0）",
+    "document_scope": "按REV1.0.0手册的功能说明；PDF第2页声明截图参数和界面仅为示例，不声称所有Wi-Fi 6型号都支持每项功能。",
+    "source": "TP-LINK Wi-Fi 6无线路由器用户手册 1.0.0.pdf",
+    "source_sha256": "67f3e0a16d2cc4bcec947d3547db5a1cf467f0491070b8c7a080542646ed8bb2",
+    "markdown_file": "TP-LINK Wi-Fi 6无线路由器用户手册 1.0.0.md",
+    "expected_sources": [
+      "TP-LINK Wi-Fi 6无线路由器用户手册 1.0.0.pdf"
+    ],
+    "reference": "开启该功能但允许接入设备列表为空时，所有无线设备都无法连接主人网络；该应用只控制主人网络的连接，访客网络不受控制。",
+    "reference_pdf_pages": [
+      46,
+      47
+    ],
+    "reference_review": {
+      "method": "assistant_reviewed_original_pdf_text_and_complete_rendered_pages",
+      "reviewed_pdf_pages": [
+        1,
+        2,
+        46,
+        47
+      ],
+      "review_date": "2026-10-28",
+      "independent_human_review": false,
+      "review_passes": [
+        "original_source_verification",
+        "whole_set_scope_and_answer_consistency"
+      ]
+    },
+    "evidence_anchors_usage": "辅助定位；文字锚点命中不等于事实正确，不用该字段强制掩盖解析缺陷。",
+    "expected_behavior": "answer_from_specified_document",
+    "question_fingerprint": "1741db3cdd9f6e6b9cf7e53cf6baec4091ba96cd22cb6375c38c2f6016e6ff02",
+    "difficulty": "intermediate",
+    "test_dimensions": [
+      "evidence_retrieval",
+      "answer_factuality",
+      "document_scope",
+      "cross_page_evidence",
+      "model_or_example_scope",
+      "condition_or_feature_boundary"
+    ],
+    "origin_dataset_version": "manual-qa-v3-50-reviewed-20261028"
+  },
+  {
+    "id": "Q44",
+    "models": [],
+    "category": "有线AP连接条件",
+    "question": "根据《Wi-Fi 6无线路由器用户手册》（REV1.0.0），使用 AP（有线中继）模式时，本路由与前端路由应怎样接网线？若本路由 WAN/LAN 不区分又应怎样连接，两台路由是否处于同一局域网？",
+    "reference_section": "3.4 AP（有线中继）",
+    "required_facts": [
+      {
+        "text": "本路由器WAN口通过网线连接前端路由器LAN口",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 39
+          }
+        ],
+        "id": "Q44_F01"
+      },
+      {
+        "text": "若本路由器WAN/LAN不区分，可用本路由任意网口连接前端路由器LAN口",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 39
+          }
+        ],
+        "id": "Q44_F02"
+      },
+      {
+        "text": "AP中继模式下两台路由器处于同一局域网，可以互访",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 39
+          }
+        ],
+        "id": "Q44_F03"
+      }
+    ],
+    "scope_evidence": [
+      {
+        "kind": "text",
+        "pdf_page": 2
+      },
+      {
+        "kind": "text",
+        "pdf_page": 1
+      }
+    ],
+    "evidence_anchors": [
+      "AP（有线中继）",
+      "本路由器WAN口与前端路由器LAN口"
+    ],
+    "evaluation_notes": {
+      "scope_and_acceptance": "只考已选择AP模式下的接线及网络关系，不推广成普通路由模式接线规则；没有要求配置此模式或断言所有功能仍可用。",
+      "notes_are_not_metric_reference": true,
+      "notes_automatically_scored": false
+    },
+    "task_type": "conditional_configuration",
+    "document_key": "WIFI",
+    "dataset_version": "manual-qa-v4-70-reviewed-20261028",
+    "split": "development",
+    "document_id": "67f3e0a16d2cc4bc",
+    "document_title": "Wi-Fi 6无线路由器用户手册（REV1.0.0）",
+    "document_scope": "按REV1.0.0手册的功能说明；PDF第2页声明截图参数和界面仅为示例，不声称所有Wi-Fi 6型号都支持每项功能。",
+    "source": "TP-LINK Wi-Fi 6无线路由器用户手册 1.0.0.pdf",
+    "source_sha256": "67f3e0a16d2cc4bcec947d3547db5a1cf467f0491070b8c7a080542646ed8bb2",
+    "markdown_file": "TP-LINK Wi-Fi 6无线路由器用户手册 1.0.0.md",
+    "expected_sources": [
+      "TP-LINK Wi-Fi 6无线路由器用户手册 1.0.0.pdf"
+    ],
+    "reference": "本路由器WAN口通过网线连接前端路由器LAN口；若本路由器WAN/LAN不区分，可用本路由任意网口连接前端路由器LAN口；AP中继模式下两台路由器处于同一局域网，可以互访。",
+    "reference_pdf_pages": [
+      39
+    ],
+    "reference_review": {
+      "method": "assistant_reviewed_original_pdf_text_and_complete_rendered_pages",
+      "reviewed_pdf_pages": [
+        1,
+        2,
+        39
+      ],
+      "review_date": "2026-10-28",
+      "independent_human_review": false,
+      "review_passes": [
+        "original_source_verification",
+        "whole_set_scope_and_answer_consistency"
+      ]
+    },
+    "evidence_anchors_usage": "辅助定位；文字锚点命中不等于事实正确，不用该字段强制掩盖解析缺陷。",
+    "expected_behavior": "answer_from_specified_document",
+    "question_fingerprint": "565f55090f2a5b2f046bac6ffeeeffaac8ee4145a6ee2136d17bf93171bb8a97",
+    "difficulty": "intermediate",
+    "test_dimensions": [
+      "evidence_retrieval",
+      "answer_factuality",
+      "document_scope",
+      "model_or_example_scope",
+      "condition_or_feature_boundary"
+    ],
+    "origin_dataset_version": "manual-qa-v3-50-reviewed-20261028"
+  },
+  {
+    "id": "Q45",
+    "models": [],
+    "category": "定时功能边界",
+    "question": "按《Wi-Fi 6无线路由器用户手册》（REV1.0.0），“无线定时开关”最多可定义几条规则，需要满足什么时间条件才生效，是否同时控制访客网络？",
+    "reference_section": "5.2 无线定时开关",
+    "required_facts": [
+      {
+        "text": "最多可定义四条规则",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 47
+          }
+        ],
+        "id": "Q45_F01"
+      },
+      {
+        "text": "仅在获取到网络时间后生效",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 47
+          }
+        ],
+        "id": "Q45_F02"
+      },
+      {
+        "text": "仅影响主人网络，访客网络需手动开关或在访客网络插件中定义",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 47
+          }
+        ],
+        "id": "Q45_F03"
+      }
+    ],
+    "scope_evidence": [
+      {
+        "kind": "text",
+        "pdf_page": 2
+      },
+      {
+        "kind": "text",
+        "pdf_page": 1
+      }
+    ],
+    "evidence_anchors": [
+      "无线定时开关",
+      "最多可定义四条规则"
+    ],
+    "evaluation_notes": {
+      "scope_and_acceptance": "网络时间条件、规则上限和适用网络分别计事实；不把访客网络不受此功能控制解释为访客网络完全不能定时。",
+      "notes_are_not_metric_reference": true,
+      "notes_automatically_scored": false
+    },
+    "task_type": "feature_limits",
+    "document_key": "WIFI",
+    "dataset_version": "manual-qa-v4-70-reviewed-20261028",
+    "split": "development",
+    "document_id": "67f3e0a16d2cc4bc",
+    "document_title": "Wi-Fi 6无线路由器用户手册（REV1.0.0）",
+    "document_scope": "按REV1.0.0手册的功能说明；PDF第2页声明截图参数和界面仅为示例，不声称所有Wi-Fi 6型号都支持每项功能。",
+    "source": "TP-LINK Wi-Fi 6无线路由器用户手册 1.0.0.pdf",
+    "source_sha256": "67f3e0a16d2cc4bcec947d3547db5a1cf467f0491070b8c7a080542646ed8bb2",
+    "markdown_file": "TP-LINK Wi-Fi 6无线路由器用户手册 1.0.0.md",
+    "expected_sources": [
+      "TP-LINK Wi-Fi 6无线路由器用户手册 1.0.0.pdf"
+    ],
+    "reference": "最多可定义四条规则；仅在获取到网络时间后生效；仅影响主人网络，访客网络需手动开关或在访客网络插件中定义。",
+    "reference_pdf_pages": [
+      47
+    ],
+    "reference_review": {
+      "method": "assistant_reviewed_original_pdf_text_and_complete_rendered_pages",
+      "reviewed_pdf_pages": [
+        1,
+        2,
+        47
+      ],
+      "review_date": "2026-10-28",
+      "independent_human_review": false,
+      "review_passes": [
+        "original_source_verification",
+        "whole_set_scope_and_answer_consistency"
+      ]
+    },
+    "evidence_anchors_usage": "辅助定位；文字锚点命中不等于事实正确，不用该字段强制掩盖解析缺陷。",
+    "expected_behavior": "answer_from_specified_document",
+    "question_fingerprint": "33c1d3b5473fe438d878d53b55fe1db99f099aa76af889307ff13370baa82f0b",
+    "difficulty": "intermediate",
+    "test_dimensions": [
+      "evidence_retrieval",
+      "answer_factuality",
+      "document_scope",
+      "model_or_example_scope",
+      "condition_or_feature_boundary"
+    ],
+    "origin_dataset_version": "manual-qa-v3-50-reviewed-20261028"
+  },
+  {
+    "id": "Q46",
+    "models": [],
+    "category": "AP隔离作用边界",
+    "question": "根据《Wi-Fi 6无线路由器用户手册》（REV1.0.0）第5.6节，开启 AP 隔离后，同在2.4G或同在5G的设备之间能否互访？2.4G设备能否访问5G设备？两类无线设备还能否访问有线设备？",
+    "reference_section": "5.6 开启AP隔离",
+    "required_facts": [
+      {
+        "text": "同在2.4G无线网络的设备之间不能互访",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 50
+          }
+        ],
+        "id": "Q46_F01"
+      },
+      {
+        "text": "同在5G无线网络的设备之间不能互访",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 50
+          }
+        ],
+        "id": "Q46_F02"
+      },
+      {
+        "text": "2.4G无线设备可以访问5G无线设备",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 50
+          }
+        ],
+        "id": "Q46_F03"
+      },
+      {
+        "text": "2.4G和5G无线设备依然都可以访问有线连接设备",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 50
+          }
+        ],
+        "id": "Q46_F04"
+      }
+    ],
+    "scope_evidence": [
+      {
+        "kind": "text",
+        "pdf_page": 2
+      },
+      {
+        "kind": "text",
+        "pdf_page": 1
+      }
+    ],
+    "evidence_anchors": [
+      "5.6 开启AP隔离",
+      "依然都可以访问有线连接设备"
+    ],
+    "evaluation_notes": {
+      "scope_and_acceptance": "严格按此版本说明；不能用通用AP隔离常识回答所有无线、有线互相均不可达。对跨频段只要求原文明示的2.4G到5G方向，不强行推断双向。",
+      "notes_are_not_metric_reference": true,
+      "notes_automatically_scored": false
+    },
+    "task_type": "conditional_comparison",
+    "document_key": "WIFI",
+    "dataset_version": "manual-qa-v4-70-reviewed-20261028",
+    "split": "development",
+    "document_id": "67f3e0a16d2cc4bc",
+    "document_title": "Wi-Fi 6无线路由器用户手册（REV1.0.0）",
+    "document_scope": "按REV1.0.0手册的功能说明；PDF第2页声明截图参数和界面仅为示例，不声称所有Wi-Fi 6型号都支持每项功能。",
+    "source": "TP-LINK Wi-Fi 6无线路由器用户手册 1.0.0.pdf",
+    "source_sha256": "67f3e0a16d2cc4bcec947d3547db5a1cf467f0491070b8c7a080542646ed8bb2",
+    "markdown_file": "TP-LINK Wi-Fi 6无线路由器用户手册 1.0.0.md",
+    "expected_sources": [
+      "TP-LINK Wi-Fi 6无线路由器用户手册 1.0.0.pdf"
+    ],
+    "reference": "同在2.4G无线网络的设备之间不能互访；同在5G无线网络的设备之间不能互访；2.4G无线设备可以访问5G无线设备；2.4G和5G无线设备依然都可以访问有线连接设备。",
+    "reference_pdf_pages": [
+      50
+    ],
+    "reference_review": {
+      "method": "assistant_reviewed_original_pdf_text_and_complete_rendered_pages",
+      "reviewed_pdf_pages": [
+        1,
+        2,
+        50
+      ],
+      "review_date": "2026-10-28",
+      "independent_human_review": false,
+      "review_passes": [
+        "original_source_verification",
+        "whole_set_scope_and_answer_consistency"
+      ]
+    },
+    "evidence_anchors_usage": "辅助定位；文字锚点命中不等于事实正确，不用该字段强制掩盖解析缺陷。",
+    "expected_behavior": "answer_from_specified_document",
+    "question_fingerprint": "dca52667be8e32db4f61fea351d9ade363617ff91edece642cdf095beabbcdac",
+    "difficulty": "intermediate",
+    "test_dimensions": [
+      "evidence_retrieval",
+      "answer_factuality",
+      "document_scope",
+      "model_or_example_scope",
+      "condition_or_feature_boundary"
+    ],
+    "origin_dataset_version": "manual-qa-v3-50-reviewed-20261028"
+  },
+  {
+    "id": "Q47",
+    "models": [],
+    "category": "LAN变更对应用的影响",
+    "question": "按《Wi-Fi 6无线路由器用户手册》（REV1.0.0），修改 LAN 口 IP 地址后，哪些相关应用会失效？请列出手册明确举出的两个例子。",
+    "reference_section": "6.3 修改路由器LAN IP地址 / 注意",
+    "required_facts": [
+      {
+        "text": "虚拟服务器会失效",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 65
+          }
+        ],
+        "id": "Q47_F01"
+      },
+      {
+        "text": "DMZ主机会失效",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 65
+          }
+        ],
+        "id": "Q47_F02"
+      }
+    ],
+    "scope_evidence": [
+      {
+        "kind": "text",
+        "pdf_page": 2
+      },
+      {
+        "kind": "text",
+        "pdf_page": 1
+      }
+    ],
+    "evidence_anchors": [
+      "修改LAN口IP地址后",
+      "虚拟服务器、DMZ主机"
+    ],
+    "evaluation_notes": {
+      "scope_and_acceptance": "只考原文明示例子，不要求实际修改地址；不能把“等”解释为所有功能均失效，也不要求猜测恢复配置步骤。",
+      "notes_are_not_metric_reference": true,
+      "notes_automatically_scored": false
+    },
+    "task_type": "single_turn_document_qa",
+    "document_key": "WIFI",
+    "dataset_version": "manual-qa-v4-70-reviewed-20261028",
+    "split": "development",
+    "document_id": "67f3e0a16d2cc4bc",
+    "document_title": "Wi-Fi 6无线路由器用户手册（REV1.0.0）",
+    "document_scope": "按REV1.0.0手册的功能说明；PDF第2页声明截图参数和界面仅为示例，不声称所有Wi-Fi 6型号都支持每项功能。",
+    "source": "TP-LINK Wi-Fi 6无线路由器用户手册 1.0.0.pdf",
+    "source_sha256": "67f3e0a16d2cc4bcec947d3547db5a1cf467f0491070b8c7a080542646ed8bb2",
+    "markdown_file": "TP-LINK Wi-Fi 6无线路由器用户手册 1.0.0.md",
+    "expected_sources": [
+      "TP-LINK Wi-Fi 6无线路由器用户手册 1.0.0.pdf"
+    ],
+    "reference": "虚拟服务器会失效；DMZ主机会失效。",
+    "reference_pdf_pages": [
+      65
+    ],
+    "reference_review": {
+      "method": "assistant_reviewed_original_pdf_text_and_complete_rendered_pages",
+      "reviewed_pdf_pages": [
+        1,
+        2,
+        65
+      ],
+      "review_date": "2026-10-28",
+      "independent_human_review": false,
+      "review_passes": [
+        "original_source_verification",
+        "whole_set_scope_and_answer_consistency"
+      ]
+    },
+    "evidence_anchors_usage": "辅助定位；文字锚点命中不等于事实正确，不用该字段强制掩盖解析缺陷。",
+    "expected_behavior": "answer_from_specified_document",
+    "question_fingerprint": "af13fcaef29624a105794bbf8a29e3ee2d48041195c91ca76449499df63340c9",
+    "difficulty": "basic",
+    "test_dimensions": [
+      "evidence_retrieval",
+      "answer_factuality",
+      "document_scope",
+      "model_or_example_scope",
+      "condition_or_feature_boundary"
+    ],
+    "origin_dataset_version": "manual-qa-v3-50-reviewed-20261028"
+  },
+  {
+    "id": "Q48",
+    "models": [],
+    "category": "IPv6桥模式角色",
+    "question": "根据《Wi-Fi 6无线路由器用户手册》（REV1.0.0）的 IPv6 桥模式说明，连接在本路由器上的终端由哪台设备分配 IPv6 地址、提供路由功能？",
+    "reference_section": "6.4.4 桥模式",
+    "required_facts": [
+      {
+        "text": "IPv6地址由本路由器的上端设备分配",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 73
+          }
+        ],
+        "id": "Q48_F01"
+      },
+      {
+        "text": "路由功能由本路由器的上端设备提供",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 73
+          }
+        ],
+        "id": "Q48_F02"
+      }
+    ],
+    "scope_evidence": [
+      {
+        "kind": "text",
+        "pdf_page": 2
+      },
+      {
+        "kind": "text",
+        "pdf_page": 1
+      }
+    ],
+    "evidence_anchors": [
+      "6.4.4 桥模式",
+      "由路由器上端设备分配IPv6地址"
+    ],
+    "evaluation_notes": {
+      "scope_and_acceptance": "接受上级/前端设备的等价表述；不要把本机DHCPv6服务器作为桥模式地址分配者，不断言所有型号均支持IPv6。",
+      "notes_are_not_metric_reference": true,
+      "notes_automatically_scored": false
+    },
+    "task_type": "single_turn_document_qa",
+    "document_key": "WIFI",
+    "dataset_version": "manual-qa-v4-70-reviewed-20261028",
+    "split": "development",
+    "document_id": "67f3e0a16d2cc4bc",
+    "document_title": "Wi-Fi 6无线路由器用户手册（REV1.0.0）",
+    "document_scope": "按REV1.0.0手册的功能说明；PDF第2页声明截图参数和界面仅为示例，不声称所有Wi-Fi 6型号都支持每项功能。",
+    "source": "TP-LINK Wi-Fi 6无线路由器用户手册 1.0.0.pdf",
+    "source_sha256": "67f3e0a16d2cc4bcec947d3547db5a1cf467f0491070b8c7a080542646ed8bb2",
+    "markdown_file": "TP-LINK Wi-Fi 6无线路由器用户手册 1.0.0.md",
+    "expected_sources": [
+      "TP-LINK Wi-Fi 6无线路由器用户手册 1.0.0.pdf"
+    ],
+    "reference": "IPv6地址由本路由器的上端设备分配；路由功能由本路由器的上端设备提供。",
+    "reference_pdf_pages": [
+      73
+    ],
+    "reference_review": {
+      "method": "assistant_reviewed_original_pdf_text_and_complete_rendered_pages",
+      "reviewed_pdf_pages": [
+        1,
+        2,
+        73
+      ],
+      "review_date": "2026-10-28",
+      "independent_human_review": false,
+      "review_passes": [
+        "original_source_verification",
+        "whole_set_scope_and_answer_consistency"
+      ]
+    },
+    "evidence_anchors_usage": "辅助定位；文字锚点命中不等于事实正确，不用该字段强制掩盖解析缺陷。",
+    "expected_behavior": "answer_from_specified_document",
+    "question_fingerprint": "1196fb1eaff3859a83bb36c192200a70540b1f1007491471547ab366fdb8cba4",
+    "difficulty": "basic",
+    "test_dimensions": [
+      "evidence_retrieval",
+      "answer_factuality",
+      "document_scope",
+      "model_or_example_scope",
+      "condition_or_feature_boundary"
+    ],
+    "origin_dataset_version": "manual-qa-v3-50-reviewed-20261028"
+  },
+  {
+    "id": "Q49",
+    "models": [],
+    "category": "固件升级条件与结果",
+    "question": "按照《Wi-Fi 6无线路由器用户手册》（REV1.0.0）的本地升级说明，下载的升级软件应对应设备的什么版本？升级时能否断电，升级完成后路由器会做什么？",
+    "reference_section": "6.7 升级软件 / 本地升级与注意",
+    "required_facts": [
+      {
+        "text": "升级软件应对应设备当前硬件版本",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 77
+          }
+        ],
+        "id": "Q49_F01"
+      },
+      {
+        "text": "升级过程中不能关闭路由器电源",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 77
+          }
+        ],
+        "id": "Q49_F02"
+      },
+      {
+        "text": "升级完成后路由器自动重启",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 77
+          }
+        ],
+        "id": "Q49_F03"
+      }
+    ],
+    "scope_evidence": [
+      {
+        "kind": "text",
+        "pdf_page": 2
+      },
+      {
+        "kind": "text",
+        "pdf_page": 1
+      }
+    ],
+    "evidence_anchors": [
+      "对应当前硬件版本的升级软件",
+      "升级完成后，路由器将自动重启"
+    ],
+    "evaluation_notes": {
+      "scope_and_acceptance": "硬件版本不能替换为只匹配软件版本或产品大类；不要求提供下载URL或当前最新版，也不声称配置一定保留。",
+      "notes_are_not_metric_reference": true,
+      "notes_automatically_scored": false
+    },
+    "task_type": "conditional_procedure",
+    "document_key": "WIFI",
+    "dataset_version": "manual-qa-v4-70-reviewed-20261028",
+    "split": "development",
+    "document_id": "67f3e0a16d2cc4bc",
+    "document_title": "Wi-Fi 6无线路由器用户手册（REV1.0.0）",
+    "document_scope": "按REV1.0.0手册的功能说明；PDF第2页声明截图参数和界面仅为示例，不声称所有Wi-Fi 6型号都支持每项功能。",
+    "source": "TP-LINK Wi-Fi 6无线路由器用户手册 1.0.0.pdf",
+    "source_sha256": "67f3e0a16d2cc4bcec947d3547db5a1cf467f0491070b8c7a080542646ed8bb2",
+    "markdown_file": "TP-LINK Wi-Fi 6无线路由器用户手册 1.0.0.md",
+    "expected_sources": [
+      "TP-LINK Wi-Fi 6无线路由器用户手册 1.0.0.pdf"
+    ],
+    "reference": "升级软件应对应设备当前硬件版本；升级过程中不能关闭路由器电源；升级完成后路由器自动重启。",
+    "reference_pdf_pages": [
+      77
+    ],
+    "reference_review": {
+      "method": "assistant_reviewed_original_pdf_text_and_complete_rendered_pages",
+      "reviewed_pdf_pages": [
+        1,
+        2,
+        77
+      ],
+      "review_date": "2026-10-28",
+      "independent_human_review": false,
+      "review_passes": [
+        "original_source_verification",
+        "whole_set_scope_and_answer_consistency"
+      ]
+    },
+    "evidence_anchors_usage": "辅助定位；文字锚点命中不等于事实正确，不用该字段强制掩盖解析缺陷。",
+    "expected_behavior": "answer_from_specified_document",
+    "question_fingerprint": "3cb8be8f40cac53a84436d589e61403ab065a0ff90a47c07d3eda71411b1d3f2",
+    "difficulty": "intermediate",
+    "test_dimensions": [
+      "evidence_retrieval",
+      "answer_factuality",
+      "document_scope",
+      "model_or_example_scope",
+      "condition_or_feature_boundary"
+    ],
+    "origin_dataset_version": "manual-qa-v3-50-reviewed-20261028"
+  },
+  {
+    "id": "Q50",
+    "models": [],
+    "category": "管理员设备访问限制",
+    "question": "根据《Wi-Fi 6无线路由器用户手册》（REV1.0.0），在“管理员身份限定”中只允许指定设备凭管理员密码管理路由器，应选择哪个选项？可以通过哪两种方式添加这些设备？",
+    "reference_section": "5.5 设置设备管理路由器的权限",
+    "required_facts": [
+      {
+        "text": "选择仅允许指定MAC地址的设备管理路由器",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 50
+          }
+        ],
+        "id": "Q50_F01"
+      },
+      {
+        "text": "可从已连接设备中选择添加指定设备",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 50
+          }
+        ],
+        "id": "Q50_F02"
+      },
+      {
+        "text": "也可以手动添加MAC地址",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 50
+          }
+        ],
+        "id": "Q50_F03"
+      }
+    ],
+    "scope_evidence": [
+      {
+        "kind": "text",
+        "pdf_page": 2
+      },
+      {
+        "kind": "text",
+        "pdf_page": 1
+      }
+    ],
+    "evidence_anchors": [
+      "管理员身份限定",
+      "仅允许指定MAC地址"
+    ],
+    "evaluation_notes": {
+      "scope_and_acceptance": "MAC限制不替代管理员密码，不能把无线接入白名单当作管理权限白名单；不需要真实设备MAC或实际更改权限。",
+      "notes_are_not_metric_reference": true,
+      "notes_automatically_scored": false
+    },
+    "task_type": "ordered_procedure",
+    "document_key": "WIFI",
+    "dataset_version": "manual-qa-v4-70-reviewed-20261028",
+    "split": "development",
+    "document_id": "67f3e0a16d2cc4bc",
+    "document_title": "Wi-Fi 6无线路由器用户手册（REV1.0.0）",
+    "document_scope": "按REV1.0.0手册的功能说明；PDF第2页声明截图参数和界面仅为示例，不声称所有Wi-Fi 6型号都支持每项功能。",
+    "source": "TP-LINK Wi-Fi 6无线路由器用户手册 1.0.0.pdf",
+    "source_sha256": "67f3e0a16d2cc4bcec947d3547db5a1cf467f0491070b8c7a080542646ed8bb2",
+    "markdown_file": "TP-LINK Wi-Fi 6无线路由器用户手册 1.0.0.md",
+    "expected_sources": [
+      "TP-LINK Wi-Fi 6无线路由器用户手册 1.0.0.pdf"
+    ],
+    "reference": "选择仅允许指定MAC地址的设备管理路由器；可从已连接设备中选择添加指定设备；也可以手动添加MAC地址。",
+    "reference_pdf_pages": [
+      50
+    ],
+    "reference_review": {
+      "method": "assistant_reviewed_original_pdf_text_and_complete_rendered_pages",
+      "reviewed_pdf_pages": [
+        1,
+        2,
+        50
+      ],
+      "review_date": "2026-10-28",
+      "independent_human_review": false,
+      "review_passes": [
+        "original_source_verification",
+        "whole_set_scope_and_answer_consistency"
+      ]
+    },
+    "evidence_anchors_usage": "辅助定位；文字锚点命中不等于事实正确，不用该字段强制掩盖解析缺陷。",
+    "expected_behavior": "answer_from_specified_document",
+    "question_fingerprint": "42486e7ba672d6f32cbd4775d06e6adcff0597701009c10a5733aba73099eff0",
+    "difficulty": "intermediate",
+    "test_dimensions": [
+      "evidence_retrieval",
+      "answer_factuality",
+      "document_scope",
+      "model_or_example_scope"
+    ],
+    "origin_dataset_version": "manual-qa-v3-50-reviewed-20261028"
+  },
+  {
+    "id": "Q51",
+    "dataset_version": "manual-qa-v4-70-reviewed-20261028",
+    "split": "development",
+    "category": "配置备份的适用范围",
+    "source": "TP-LINK_企业ER系列路由器_排障手册_1.0.1.pdf",
+    "markdown_file": "TP-LINK_企业ER系列路由器_排障手册_1.0.1.md",
+    "models": [],
+    "question": "根据《企业ER系列路由器排障手册》第2.3节，路由器型号相同但硬件版本不同，可以互相导入备份配置文件吗？手册要求同时满足哪两个条件？",
+    "reference": "型号相同但硬件版本不同也不可以互相导入备份配置文件；导入配置文件要求型号相同并且硬件版本相同。",
+    "reference_pdf_pages": [
+      17
+    ],
+    "reference_section": "2.3 不同型号或者不同硬件版本的产品能否互相导入备份配置文件",
+    "expected_sources": [
+      "TP-LINK_企业ER系列路由器_排障手册_1.0.1.pdf"
+    ],
+    "evidence_anchors": [
+      "不可以。导入配置文件需要相同型号相同硬件版本",
+      "导入配置文件需要相同型号相同硬件版本"
+    ],
+    "source_sha256": "36a6cacb53d265d5915830aad66067f8f825f2cebb837af10d6314476c4f4511",
+    "required_facts": [
+      {
+        "text": "型号相同但硬件版本不同也不可以互相导入备份配置文件",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 17,
+            "visual_verified": true
+          }
+        ],
+        "id": "Q51_F01"
+      },
+      {
+        "text": "导入配置文件要求型号相同并且硬件版本相同",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 17,
+            "visual_verified": true
+          }
+        ],
+        "id": "Q51_F02"
+      }
+    ],
+    "scope_evidence": [
+      {
+        "kind": "text",
+        "pdf_page": 14,
+        "visual_verified": true
+      }
+    ],
+    "evaluation_notes": {
+      "scope_and_acceptance": "两个条件必须同时满足；不能把相同型号当成充分条件。只按该手册回答，不推断不同固件之间的全部兼容关系。",
+      "notes_are_not_metric_reference": true,
+      "notes_automatically_scored": false
+    },
+    "reference_review": {
+      "date": "2026-10-28",
+      "method": "Assistant semantic review in two passes; PyMuPDF evidence checks and full-page visual verification",
+      "independent_human_review": false,
+      "passes": 2
+    },
+    "document_key": "ERFAULT",
+    "document_id": "36a6cacb53d265d5",
+    "document_title": "企业ER系列路由器排障手册",
+    "document_scope": "企业ER系列的通用排障资料，具有一般指导意义；不保证适用于所有型号、硬件版本、配置文件或当前固件。",
+    "expected_behavior": "answer_from_specified_document",
+    "task_type": "single_turn_evidence_grounded_qa",
+    "difficulty": "basic",
+    "test_dimensions": [
+      "hardware_version_scope",
+      "conjunctive_conditions"
+    ],
+    "question_fingerprint": "41ce546a9bdf880114704e89eb6b9abc2908f88cef781e8a86fdcee6fbd9ff24",
+    "source_aliases": [
+      "TP-LINK_企业ER系列路由器_排障手册_1.0.1.pdf",
+      "pZWHZXEGTS.pdf"
+    ]
+  },
+  {
+    "id": "Q52",
+    "dataset_version": "manual-qa-v4-70-reviewed-20261028",
+    "split": "development",
+    "category": "多WAN测速的原因与复核",
+    "source": "TP-LINK_企业ER系列路由器_排障手册_1.0.1.pdf",
+    "markdown_file": "TP-LINK_企业ER系列路由器_排障手册_1.0.1.md",
+    "models": [],
+    "question": "根据《企业ER系列路由器排障手册》第5.2节，多WAN测速只达到单个WAN的带宽，手册列出了哪两类可能原因？对于测速连接数不足，给出了哪三种复测方式？",
+    "reference": "可能受路由器本身性能或接口最大速率限制；测速工具连接数较少，可能无法达到流量均衡的条件；可更换连接数更多的测速工具复测；可采用多终端测速观察叠加效果；可用迅雷下载建立多个任务测试叠加效果。",
+    "reference_pdf_pages": [
+      24
+    ],
+    "reference_section": "5.2 多WAN口测速无法叠加",
+    "expected_sources": [
+      "TP-LINK_企业ER系列路由器_排障手册_1.0.1.pdf"
+    ],
+    "evidence_anchors": [
+      "路由器本身性能/接口最大速率受限",
+      "测速工具连接数较少，无法达到流量均衡的条件",
+      "可以更换360测速等更多连接的测速工具",
+      "多终端测速",
+      "迅雷下载建立多个任务测试等观察其叠加效果"
+    ],
+    "source_sha256": "36a6cacb53d265d5915830aad66067f8f825f2cebb837af10d6314476c4f4511",
+    "required_facts": [
+      {
+        "text": "可能受路由器本身性能或接口最大速率限制",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 24,
+            "visual_verified": true
+          }
+        ],
+        "id": "Q52_F01"
+      },
+      {
+        "text": "测速工具连接数较少，可能无法达到流量均衡的条件",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 24,
+            "visual_verified": true
+          }
+        ],
+        "id": "Q52_F02"
+      },
+      {
+        "text": "可更换连接数更多的测速工具复测",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 24,
+            "visual_verified": true
+          }
+        ],
+        "id": "Q52_F03"
+      },
+      {
+        "text": "可采用多终端测速观察叠加效果",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 24,
+            "visual_verified": true
+          }
+        ],
+        "id": "Q52_F04"
+      },
+      {
+        "text": "可用迅雷下载建立多个任务测试叠加效果",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 24,
+            "visual_verified": true
+          }
+        ],
+        "id": "Q52_F05"
+      }
+    ],
+    "scope_evidence": [
+      {
+        "kind": "text",
+        "pdf_page": 14,
+        "visual_verified": true
+      }
+    ],
+    "evaluation_notes": {
+      "scope_and_acceptance": "原因是候选原因，不能仅凭单次测速认定流量均衡失效；360和迅雷是手册举例，不要求当前软件一定可用。",
+      "notes_are_not_metric_reference": true,
+      "notes_automatically_scored": false
+    },
+    "reference_review": {
+      "date": "2026-10-28",
+      "method": "Assistant semantic review in two passes; PyMuPDF evidence checks and full-page visual verification",
+      "independent_human_review": false,
+      "passes": 2
+    },
+    "document_key": "ERFAULT",
+    "document_id": "36a6cacb53d265d5",
+    "document_title": "企业ER系列路由器排障手册",
+    "document_scope": "企业ER系列的通用排障资料，具有一般指导意义；不保证适用于所有型号、硬件版本、配置文件或当前固件。",
+    "expected_behavior": "answer_from_specified_document",
+    "task_type": "single_turn_evidence_grounded_qa",
+    "difficulty": "intermediate",
+    "test_dimensions": [
+      "possible_causes",
+      "diagnostic_steps",
+      "no_single_cause_assertion"
+    ],
+    "question_fingerprint": "506dc536bb4f6c318f27f7a84e9d8b1c52a2082270def67cedbfee03359989e0",
+    "source_aliases": [
+      "TP-LINK_企业ER系列路由器_排障手册_1.0.1.pdf",
+      "pZWHZXEGTS.pdf"
+    ]
+  },
+  {
+    "id": "Q53",
+    "dataset_version": "manual-qa-v4-70-reviewed-20261028",
+    "split": "development",
+    "category": "同网段访问控制的作用边界",
+    "source": "TP-LINK_企业ER系列路由器_排障手册_1.0.1.pdf",
+    "markdown_file": "TP-LINK_企业ER系列路由器_排障手册_1.0.1.md",
+    "models": [],
+    "question": "按照《企业ER系列路由器排障手册》第9.3节，为什么路由器访问控制无法限制同网段IP互访？手册建议通过什么设备上的什么能力实现限制？",
+    "reference": "该节说明访问控制通过CPU实现，而同网段之间为不经过CPU的硬件转发，因此该访问控制不生效；可在路由器下增加三层交换机，通过交换机的ACL实现限制。",
+    "reference_pdf_pages": [
+      37
+    ],
+    "reference_section": "9.3 访问控制无法限制同网段IP互访",
+    "expected_sources": [
+      "TP-LINK_企业ER系列路由器_排障手册_1.0.1.pdf"
+    ],
+    "evidence_anchors": [
+      "访问控制是通过CPU实现的，所以只有数据是由CPU转发的才起作用。我们的企业路由器中同网段之间是硬件转发，不经过CPU，所以访问控制对同网段IP间的转发不生效",
+      "如果需要限制可以在路由器下加三层交换机，通过交换机的ACL来实现"
+    ],
+    "source_sha256": "36a6cacb53d265d5915830aad66067f8f825f2cebb837af10d6314476c4f4511",
+    "required_facts": [
+      {
+        "text": "该节说明访问控制通过CPU实现，而同网段之间为不经过CPU的硬件转发，因此该访问控制不生效",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 37,
+            "visual_verified": true
+          }
+        ],
+        "id": "Q53_F01"
+      },
+      {
+        "text": "可在路由器下增加三层交换机，通过交换机的ACL实现限制",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 37,
+            "visual_verified": true
+          }
+        ],
+        "id": "Q53_F02"
+      }
+    ],
+    "scope_evidence": [
+      {
+        "kind": "text",
+        "pdf_page": 14,
+        "visual_verified": true
+      }
+    ],
+    "evaluation_notes": {
+      "scope_and_acceptance": "限定该资料所述实现；不能将其推广为所有路由器、全部防火墙策略都不支持同网段隔离。",
+      "notes_are_not_metric_reference": true,
+      "notes_automatically_scored": false
+    },
+    "reference_review": {
+      "date": "2026-10-28",
+      "method": "Assistant semantic review in two passes; PyMuPDF evidence checks and full-page visual verification",
+      "independent_human_review": false,
+      "passes": 2
+    },
+    "document_key": "ERFAULT",
+    "document_id": "36a6cacb53d265d5",
+    "document_title": "企业ER系列路由器排障手册",
+    "document_scope": "企业ER系列的通用排障资料，具有一般指导意义；不保证适用于所有型号、硬件版本、配置文件或当前固件。",
+    "expected_behavior": "answer_from_specified_document",
+    "task_type": "single_turn_evidence_grounded_qa",
+    "difficulty": "intermediate",
+    "test_dimensions": [
+      "data_path_scope",
+      "explanation_and_solution"
+    ],
+    "question_fingerprint": "458d3604c8811cd7ebb1f79f7256548b4daae6e28277beaad66e9761bb789439",
+    "source_aliases": [
+      "TP-LINK_企业ER系列路由器_排障手册_1.0.1.pdf",
+      "pZWHZXEGTS.pdf"
+    ]
+  },
+  {
+    "id": "Q54",
+    "dataset_version": "manual-qa-v4-70-reviewed-20261028",
+    "split": "development",
+    "category": "动态域名的绑定限制",
+    "source": "TP-LINK_企业ER系列路由器_排障手册_1.0.1.pdf",
+    "markdown_file": "TP-LINK_企业ER系列路由器_排障手册_1.0.1.md",
+    "models": [],
+    "question": "仅按《企业ER系列路由器排障手册》第13.2和13.3节所述的动态域名绑定功能，同一个WAN口最多可绑定几个域名？同一个域名能同时绑定几个WAN口？",
+    "reference": "同一个WAN口最多可绑定5个域名；同一个域名只能绑定一个WAN口。",
+    "reference_pdf_pages": [
+      49,
+      50
+    ],
+    "reference_section": "13.2、13.3 动态域名绑定限制",
+    "expected_sources": [
+      "TP-LINK_企业ER系列路由器_排障手册_1.0.1.pdf"
+    ],
+    "evidence_anchors": [
+      "同一个WAN口最多可以绑定5个域名",
+      "同一个域名只能绑定一个WAN口"
+    ],
+    "source_sha256": "36a6cacb53d265d5915830aad66067f8f825f2cebb837af10d6314476c4f4511",
+    "required_facts": [
+      {
+        "text": "同一个WAN口最多可绑定5个域名",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 49,
+            "visual_verified": true
+          }
+        ],
+        "id": "Q54_F01"
+      },
+      {
+        "text": "同一个域名只能绑定一个WAN口",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 50,
+            "visual_verified": true
+          }
+        ],
+        "id": "Q54_F02"
+      }
+    ],
+    "scope_evidence": [
+      {
+        "kind": "text",
+        "pdf_page": 14,
+        "visual_verified": true
+      }
+    ],
+    "evaluation_notes": {
+      "scope_and_acceptance": "只考产品功能的绑定限制；不采用原文后续将DNS概括成一个域名只能解析一个IP的解释，不要求回答DNS的一般原理。",
+      "notes_are_not_metric_reference": true,
+      "notes_automatically_scored": false
+    },
+    "reference_review": {
+      "date": "2026-10-28",
+      "method": "Assistant semantic review in two passes; PyMuPDF evidence checks and full-page visual verification",
+      "independent_human_review": false,
+      "passes": 2
+    },
+    "document_key": "ERFAULT",
+    "document_id": "36a6cacb53d265d5",
+    "document_title": "企业ER系列路由器排障手册",
+    "document_scope": "企业ER系列的通用排障资料，具有一般指导意义；不保证适用于所有型号、硬件版本、配置文件或当前固件。",
+    "expected_behavior": "answer_from_specified_document",
+    "task_type": "single_turn_evidence_grounded_qa",
+    "difficulty": "basic",
+    "test_dimensions": [
+      "cross_page_evidence",
+      "count_and_mapping_scope"
+    ],
+    "question_fingerprint": "b772564b575d75ca5c1b7f9781f3720d932caff9c5943c75eb8d4c33bf156b85",
+    "source_aliases": [
+      "TP-LINK_企业ER系列路由器_排障手册_1.0.1.pdf",
+      "pZWHZXEGTS.pdf"
+    ]
+  },
+  {
+    "id": "Q55",
+    "dataset_version": "manual-qa-v4-70-reviewed-20261028",
+    "split": "development",
+    "category": "指定资料中的访客网络范围",
+    "source": "TP-LINK_企业R系列路由器_排障手册_1.0.1.pdf",
+    "markdown_file": "TP-LINK_企业R系列路由器_排障手册_1.0.1.md",
+    "models": [],
+    "question": "按《企业R系列路由器排障手册》第8.1节的表述，访客网络能访问哪些网络，不能访问什么网络？该节说明哪一个射频可用于访客网络？",
+    "reference": "访客网络只能上外网；访客网络无法访问主人网络；该节说明访客网络只有2.4G射频可用。",
+    "reference_pdf_pages": [
+      35
+    ],
+    "reference_section": "8.1 访客网络与主人网络的区别",
+    "expected_sources": [
+      "TP-LINK_企业R系列路由器_排障手册_1.0.1.pdf"
+    ],
+    "evidence_anchors": [
+      "访客网络只能上外网，无法访问主人网络",
+      "访客网络只能上外网，无法访问主人网络",
+      "访客网络只有2.4G射频可以使用"
+    ],
+    "source_sha256": "7c781b6805e605b474ea62558eaf69efcea0dbc850c53c5fd6319f26188be301",
+    "required_facts": [
+      {
+        "text": "访客网络只能上外网",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 35,
+            "visual_verified": true
+          }
+        ],
+        "id": "Q55_F01"
+      },
+      {
+        "text": "访客网络无法访问主人网络",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 35,
+            "visual_verified": true
+          }
+        ],
+        "id": "Q55_F02"
+      },
+      {
+        "text": "该节说明访客网络只有2.4G射频可用",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 35,
+            "visual_verified": true
+          }
+        ],
+        "id": "Q55_F03"
+      }
+    ],
+    "scope_evidence": [
+      {
+        "kind": "text",
+        "pdf_page": 16,
+        "visual_verified": true
+      }
+    ],
+    "evaluation_notes": {
+      "scope_and_acceptance": "明确这是该版R系列排障资料中的说明，不能套用到新增Wi-Fi 6面板AP手册或所有TP-LINK设备。",
+      "notes_are_not_metric_reference": true,
+      "notes_automatically_scored": false
+    },
+    "reference_review": {
+      "date": "2026-10-28",
+      "method": "Assistant semantic review in two passes; PyMuPDF evidence checks and full-page visual verification",
+      "independent_human_review": false,
+      "passes": 2
+    },
+    "document_key": "RFAULT",
+    "document_id": "7c781b6805e605b4",
+    "document_title": "企业R系列路由器排障手册",
+    "document_scope": "企业R系列的通用排障资料；所有结论限定于题干指定资料，不推广到全部TP-LINK产品。",
+    "expected_behavior": "answer_from_specified_document",
+    "task_type": "single_turn_evidence_grounded_qa",
+    "difficulty": "basic",
+    "test_dimensions": [
+      "product_family_scope",
+      "frequency_scope"
+    ],
+    "question_fingerprint": "2c1048f13edb2b09d6702cfe6e32f5c38732077433256936af2aec996babf8f3",
+    "source_aliases": [
+      "TP-LINK_企业R系列路由器_排障手册_1.0.1.pdf",
+      "cPCK3yzFGX.pdf"
+    ]
+  },
+  {
+    "id": "Q56",
+    "dataset_version": "manual-qa-v4-70-reviewed-20261028",
+    "split": "development",
+    "category": "中文SSID乱码的编码排查",
+    "source": "TP-LINK_企业R系列路由器_排障手册_1.0.1.pdf",
+    "markdown_file": "TP-LINK_企业R系列路由器_排障手册_1.0.1.md",
+    "models": [],
+    "question": "根据《企业R系列路由器排障手册》第8.3节，中文SSID在部分终端显示乱码可能与什么设置有关？手册提出怎样设置SSID来兼容两种编码？",
+    "reference": "只设置一种编码方式，且该编码与终端不兼容，可能导致中文SSID乱码；设置两个无线名称一样的SSID；两个SSID分别选择两种编码方式。",
+    "reference_pdf_pages": [
+      36
+    ],
+    "reference_section": "8.3 无线信号显示乱码",
+    "expected_sources": [
+      "TP-LINK_企业R系列路由器_排障手册_1.0.1.pdf"
+    ],
+    "evidence_anchors": [
+      "当选择的编码方式跟终端不兼容时，终端上就会显示乱码",
+      "设置2个无线名称一样的SSID",
+      "并分别选择2种编码方式"
+    ],
+    "source_sha256": "7c781b6805e605b474ea62558eaf69efcea0dbc850c53c5fd6319f26188be301",
+    "required_facts": [
+      {
+        "text": "只设置一种编码方式，且该编码与终端不兼容，可能导致中文SSID乱码",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 36,
+            "visual_verified": true
+          }
+        ],
+        "id": "Q56_F01"
+      },
+      {
+        "text": "设置两个无线名称一样的SSID",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 36,
+            "visual_verified": true
+          }
+        ],
+        "id": "Q56_F02"
+      },
+      {
+        "text": "两个SSID分别选择两种编码方式",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 36,
+            "visual_verified": true
+          }
+        ],
+        "id": "Q56_F03"
+      }
+    ],
+    "scope_evidence": [
+      {
+        "kind": "text",
+        "pdf_page": 16,
+        "visual_verified": true
+      }
+    ],
+    "evaluation_notes": {
+      "scope_and_acceptance": "不把手册没有给出的具体编码名称强制写入答案，不将原因直接认定为设备硬件损坏。",
+      "notes_are_not_metric_reference": true,
+      "notes_automatically_scored": false
+    },
+    "reference_review": {
+      "date": "2026-10-28",
+      "method": "Assistant semantic review in two passes; PyMuPDF evidence checks and full-page visual verification",
+      "independent_human_review": false,
+      "passes": 2
+    },
+    "document_key": "RFAULT",
+    "document_id": "7c781b6805e605b4",
+    "document_title": "企业R系列路由器排障手册",
+    "document_scope": "企业R系列的通用排障资料；所有结论限定于题干指定资料，不推广到全部TP-LINK产品。",
+    "expected_behavior": "answer_from_specified_document",
+    "task_type": "single_turn_evidence_grounded_qa",
+    "difficulty": "intermediate",
+    "test_dimensions": [
+      "encoding",
+      "configuration_steps"
+    ],
+    "question_fingerprint": "98321e5e98f5238420abf636db26083627349a67820b1b0ecf729f892a3fa486",
+    "source_aliases": [
+      "TP-LINK_企业R系列路由器_排障手册_1.0.1.pdf",
+      "cPCK3yzFGX.pdf"
+    ]
+  },
+  {
+    "id": "Q57",
+    "dataset_version": "manual-qa-v4-70-reviewed-20261028",
+    "split": "development",
+    "category": "WDS桥接成功后的故障阶段",
+    "source": "TP-LINK_企业R系列路由器_排障手册_1.0.1.pdf",
+    "markdown_file": "TP-LINK_企业R系列路由器_排障手册_1.0.1.md",
+    "models": [],
+    "question": "根据《企业R系列路由器排障手册》第8.10节，WDS已经成功桥接前端无线，但终端连接路由器无线后无法上网，手册列出了哪三种可能原因？",
+    "reference": "局域网内存在非法DHCP服务器；局域网内有设备与网关的IP地址冲突；前端无线存在上网限制。",
+    "reference_pdf_pages": [
+      42
+    ],
+    "reference_section": "8.10.1、8.10.2 设置WDS成功后无法上网",
+    "expected_sources": [
+      "TP-LINK_企业R系列路由器_排障手册_1.0.1.pdf"
+    ],
+    "evidence_anchors": [
+      "局域网内有非法的DHCP服务器",
+      "局域网内有设备跟网关的IP地址冲突",
+      "前端无线存在上网限制"
+    ],
+    "source_sha256": "7c781b6805e605b474ea62558eaf69efcea0dbc850c53c5fd6319f26188be301",
+    "required_facts": [
+      {
+        "text": "局域网内存在非法DHCP服务器",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 42,
+            "visual_verified": true
+          }
+        ],
+        "id": "Q57_F01"
+      },
+      {
+        "text": "局域网内有设备与网关的IP地址冲突",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 42,
+            "visual_verified": true
+          }
+        ],
+        "id": "Q57_F02"
+      },
+      {
+        "text": "前端无线存在上网限制",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 42,
+            "visual_verified": true
+          }
+        ],
+        "id": "Q57_F03"
+      }
+    ],
+    "scope_evidence": [
+      {
+        "kind": "text",
+        "pdf_page": 16,
+        "visual_verified": true
+      }
+    ],
+    "evaluation_notes": {
+      "scope_and_acceptance": "必须保持已经桥接成功这一前提；三项是可能原因，不能当作本次现场已经确认的结论。",
+      "notes_are_not_metric_reference": true,
+      "notes_automatically_scored": false
+    },
+    "reference_review": {
+      "date": "2026-10-28",
+      "method": "Assistant semantic review in two passes; PyMuPDF evidence checks and full-page visual verification",
+      "independent_human_review": false,
+      "passes": 2
+    },
+    "document_key": "RFAULT",
+    "document_id": "7c781b6805e605b4",
+    "document_title": "企业R系列路由器排障手册",
+    "document_scope": "企业R系列的通用排障资料；所有结论限定于题干指定资料，不推广到全部TP-LINK产品。",
+    "expected_behavior": "answer_from_specified_document",
+    "task_type": "single_turn_evidence_grounded_qa",
+    "difficulty": "intermediate",
+    "test_dimensions": [
+      "failure_stage",
+      "multiple_possible_causes"
+    ],
+    "question_fingerprint": "ccb8be0ed1a3e968a2f6b68d511d16fd6c510ac6466360161b7a689b688467ba",
+    "source_aliases": [
+      "TP-LINK_企业R系列路由器_排障手册_1.0.1.pdf",
+      "cPCK3yzFGX.pdf"
+    ]
+  },
+  {
+    "id": "Q58",
+    "dataset_version": "manual-qa-v4-70-reviewed-20261028",
+    "split": "development",
+    "category": "带宽控制的优先级和触发条件",
+    "source": "TP-LINK_企业R系列路由器_排障手册_1.0.1.pdf",
+    "markdown_file": "TP-LINK_企业R系列路由器_排障手册_1.0.1.md",
+    "models": [],
+    "question": "根据《企业R系列路由器排障手册》第13.3和13.4节，普通带宽控制条目按什么顺序匹配？智能带宽控制在什么条件下生效，默认阈值是多少？",
+    "reference": "普通带宽控制条目按从上到下的顺序逐条匹配；所有WAN口的带宽利用率都达到设置阈值时，智能带宽控制条目才生效；该阈值默认是80%。",
+    "reference_pdf_pages": [
+      59
+    ],
+    "reference_section": "13.3、13.4 带宽控制的匹配生效规则",
+    "expected_sources": [
+      "TP-LINK_企业R系列路由器_排障手册_1.0.1.pdf"
+    ],
+    "evidence_anchors": [
+      "是从上到下逐条匹配的",
+      "当所有的WAN口带宽利用率达到设置的阈值时",
+      "默认80%"
+    ],
+    "source_sha256": "7c781b6805e605b474ea62558eaf69efcea0dbc850c53c5fd6319f26188be301",
+    "required_facts": [
+      {
+        "text": "普通带宽控制条目按从上到下的顺序逐条匹配",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 59,
+            "visual_verified": true
+          }
+        ],
+        "id": "Q58_F01"
+      },
+      {
+        "text": "所有WAN口的带宽利用率都达到设置阈值时，智能带宽控制条目才生效",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 59,
+            "visual_verified": true
+          }
+        ],
+        "id": "Q58_F02"
+      },
+      {
+        "text": "该阈值默认是80%",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 59,
+            "visual_verified": true
+          }
+        ],
+        "id": "Q58_F03"
+      }
+    ],
+    "scope_evidence": [
+      {
+        "kind": "text",
+        "pdf_page": 16,
+        "visual_verified": true
+      }
+    ],
+    "evaluation_notes": {
+      "scope_and_acceptance": "不能把所有WAN口改成任意一个WAN口；默认阈值不是每台现场设备的当前设置。",
+      "notes_are_not_metric_reference": true,
+      "notes_automatically_scored": false
+    },
+    "reference_review": {
+      "date": "2026-10-28",
+      "method": "Assistant semantic review in two passes; PyMuPDF evidence checks and full-page visual verification",
+      "independent_human_review": false,
+      "passes": 2
+    },
+    "document_key": "RFAULT",
+    "document_id": "7c781b6805e605b4",
+    "document_title": "企业R系列路由器排障手册",
+    "document_scope": "企业R系列的通用排障资料；所有结论限定于题干指定资料，不推广到全部TP-LINK产品。",
+    "expected_behavior": "answer_from_specified_document",
+    "task_type": "single_turn_evidence_grounded_qa",
+    "difficulty": "intermediate",
+    "test_dimensions": [
+      "priority_order",
+      "all_vs_any",
+      "default_vs_live_value"
+    ],
+    "question_fingerprint": "157c6f3feca9b51f2de270b4d7dee60de940fddf0ee65c988eac0d079d83dfa0",
+    "source_aliases": [
+      "TP-LINK_企业R系列路由器_排障手册_1.0.1.pdf",
+      "cPCK3yzFGX.pdf"
+    ]
+  },
+  {
+    "id": "Q59",
+    "dataset_version": "manual-qa-v4-70-reviewed-20261028",
+    "split": "development",
+    "category": "无线MAC名单与随机MAC",
+    "source": "TP-LINK_无线AP_排障手册_1.0.0.pdf",
+    "markdown_file": "TP-LINK_无线AP_排障手册_1.0.0.md",
+    "models": [],
+    "question": "根据《无线AP排障手册》第3.3节，在AC或AP设置无线MAC白名单或黑名单后不生效，手册列出哪种终端侧原因？若要用白名单允许该终端接入，MAC设置应怎样处理？",
+    "reference": "终端采用随机MAC可能使名单设置不生效；若用白名单允许终端接入，应把终端MAC改为固定MAC。",
+    "reference_pdf_pages": [
+      11
+    ],
+    "reference_section": "3.3 设置无线MAC地址白名单或黑名单不生效",
+    "expected_sources": [
+      "TP-LINK_无线AP_排障手册_1.0.0.pdf"
+    ],
+    "evidence_anchors": [
+      "终端采用了随机MAC",
+      "想要设置白名单允许其接入的话，只能把终端的MAC改为固定MAC"
+    ],
+    "source_sha256": "1eaa69586d3287b3844954441d61136e97060487c0ab037d446210946a23bd3c",
+    "required_facts": [
+      {
+        "text": "终端采用随机MAC可能使名单设置不生效",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 11,
+            "visual_verified": true
+          }
+        ],
+        "id": "Q59_F01"
+      },
+      {
+        "text": "若用白名单允许终端接入，应把终端MAC改为固定MAC",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 11,
+            "visual_verified": true
+          }
+        ],
+        "id": "Q59_F02"
+      }
+    ],
+    "scope_evidence": [
+      {
+        "kind": "text",
+        "pdf_page": 7,
+        "visual_verified": true
+      }
+    ],
+    "evaluation_notes": {
+      "scope_and_acceptance": "限定随机MAC导致名单不生效的场景；不要求关闭与问题无关的防护，不声称所有终端的随机MAC实现完全相同。",
+      "notes_are_not_metric_reference": true,
+      "notes_automatically_scored": false
+    },
+    "reference_review": {
+      "date": "2026-10-28",
+      "method": "Assistant semantic review in two passes; PyMuPDF evidence checks and full-page visual verification",
+      "independent_human_review": false,
+      "passes": 2
+    },
+    "document_key": "APFAULT",
+    "document_id": "1eaa69586d3287b3",
+    "document_title": "无线AP排障手册",
+    "document_scope": "无线AP通用排障资料；明确区分模式、端口类型与故障阶段，具体机型以实际能力为准。",
+    "expected_behavior": "answer_from_specified_document",
+    "task_type": "single_turn_evidence_grounded_qa",
+    "difficulty": "basic",
+    "test_dimensions": [
+      "client_side_cause",
+      "allowlist"
+    ],
+    "question_fingerprint": "fbe0e2ed9c6b496c5856d539e7ea63cc0856a6e5d82efddcda10a0145611284a",
+    "source_aliases": [
+      "TP-LINK_无线AP_排障手册_1.0.0.pdf",
+      "JA5FPf8EKc.pdf"
+    ]
+  },
+  {
+    "id": "Q60",
+    "dataset_version": "manual-qa-v4-70-reviewed-20261028",
+    "split": "development",
+    "category": "WDS始终未桥接成功",
+    "source": "TP-LINK_无线AP_排障手册_1.0.0.pdf",
+    "markdown_file": "TP-LINK_无线AP_排障手册_1.0.0.md",
+    "models": [],
+    "question": "根据《无线AP排障手册》第3.4节，AP设置WDS后始终无法桥接前端无线，手册列出的三类可能原因是什么？",
+    "reference": "前端无线设置了MAC地址白名单或黑名单；当前桥接的前端无线信号太弱；环境存在很强的无线干扰。",
+    "reference_pdf_pages": [
+      12
+    ],
+    "reference_section": "3.4 AP设置WDS不成功",
+    "expected_sources": [
+      "TP-LINK_无线AP_排障手册_1.0.0.pdf"
+    ],
+    "evidence_anchors": [
+      "前端无线信号设置了MAC地址白名单或黑名单",
+      "当前桥接的无线信号太弱",
+      "环境存在很强的无线干扰"
+    ],
+    "source_sha256": "1eaa69586d3287b3844954441d61136e97060487c0ab037d446210946a23bd3c",
+    "required_facts": [
+      {
+        "text": "前端无线设置了MAC地址白名单或黑名单",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 12,
+            "visual_verified": true
+          }
+        ],
+        "id": "Q60_F01"
+      },
+      {
+        "text": "当前桥接的前端无线信号太弱",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 12,
+            "visual_verified": true
+          }
+        ],
+        "id": "Q60_F02"
+      },
+      {
+        "text": "环境存在很强的无线干扰",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 12,
+            "visual_verified": true
+          }
+        ],
+        "id": "Q60_F03"
+      }
+    ],
+    "scope_evidence": [
+      {
+        "kind": "text",
+        "pdf_page": 7,
+        "visual_verified": true
+      }
+    ],
+    "evaluation_notes": {
+      "scope_and_acceptance": "不得将第3.5节已经桥接成功后的DHCP或网关冲突原因替换为本题三项；可补充说明排查，但不是必答事实。",
+      "notes_are_not_metric_reference": true,
+      "notes_automatically_scored": false
+    },
+    "reference_review": {
+      "date": "2026-10-28",
+      "method": "Assistant semantic review in two passes; PyMuPDF evidence checks and full-page visual verification",
+      "independent_human_review": false,
+      "passes": 2
+    },
+    "document_key": "APFAULT",
+    "document_id": "1eaa69586d3287b3",
+    "document_title": "无线AP排障手册",
+    "document_scope": "无线AP通用排障资料；明确区分模式、端口类型与故障阶段，具体机型以实际能力为准。",
+    "expected_behavior": "answer_from_specified_document",
+    "task_type": "single_turn_evidence_grounded_qa",
+    "difficulty": "intermediate",
+    "test_dimensions": [
+      "failure_stage",
+      "adjacent_section_disambiguation"
+    ],
+    "question_fingerprint": "f8e45fcd7a5d8d65567a4edce5fdb6e34f293819c5c47abb8fab1879d94d7252",
+    "source_aliases": [
+      "TP-LINK_无线AP_排障手册_1.0.0.pdf",
+      "JA5FPf8EKc.pdf"
+    ]
+  },
+  {
+    "id": "Q61",
+    "dataset_version": "manual-qa-v4-70-reviewed-20261028",
+    "split": "development",
+    "category": "LED控制与模式条件",
+    "source": "TP-LINK_无线AP_排障手册_1.0.0.pdf",
+    "markdown_file": "TP-LINK_无线AP_排障手册_1.0.0.md",
+    "models": [],
+    "question": "根据《无线AP排障手册》第7.1节，FAT模式下有实体LED开关和没有实体LED开关的AP分别能怎样开关灯？FIT模式下通过什么方式开关灯？",
+    "reference": "FAT模式且有实体LED开关时，可通过机身按钮、AP的Web管理页面或商云开关灯；FAT模式且没有实体LED开关时，通过Web管理页面或商云开关灯；FIT模式下通过AC或商云开关灯。",
+    "reference_pdf_pages": [
+      22
+    ],
+    "reference_section": "7.1 AP的LED灯是否可以关闭？如何关闭？",
+    "expected_sources": [
+      "TP-LINK_无线AP_排障手册_1.0.0.pdf"
+    ],
+    "evidence_anchors": [
+      "FAT模式下，机身上有LED灯开关的AP既可以通过机身上的按钮来开关灯，也可以通过AP的Web管理页面或者商云来开关灯",
+      "没有LED灯开关的AP则只能通过Web管理页面或商云来开关灯",
+      "FIT模式下，都可以通过AC或商云来开关灯"
+    ],
+    "source_sha256": "1eaa69586d3287b3844954441d61136e97060487c0ab037d446210946a23bd3c",
+    "required_facts": [
+      {
+        "text": "FAT模式且有实体LED开关时，可通过机身按钮、AP的Web管理页面或商云开关灯",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 22,
+            "visual_verified": true
+          }
+        ],
+        "id": "Q61_F01"
+      },
+      {
+        "text": "FAT模式且没有实体LED开关时，通过Web管理页面或商云开关灯",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 22,
+            "visual_verified": true
+          }
+        ],
+        "id": "Q61_F02"
+      },
+      {
+        "text": "FIT模式下通过AC或商云开关灯",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 22,
+            "visual_verified": true
+          }
+        ],
+        "id": "Q61_F03"
+      }
+    ],
+    "scope_evidence": [
+      {
+        "kind": "text",
+        "pdf_page": 7,
+        "visual_verified": true
+      }
+    ],
+    "evaluation_notes": {
+      "scope_and_acceptance": "按三种条件分别给出方式，不把FIT模式写成直接登录AP自身的Web页面，不假设所有AP都有实体开关。",
+      "notes_are_not_metric_reference": true,
+      "notes_automatically_scored": false
+    },
+    "reference_review": {
+      "date": "2026-10-28",
+      "method": "Assistant semantic review in two passes; PyMuPDF evidence checks and full-page visual verification",
+      "independent_human_review": false,
+      "passes": 2
+    },
+    "document_key": "APFAULT",
+    "document_id": "1eaa69586d3287b3",
+    "document_title": "无线AP排障手册",
+    "document_scope": "无线AP通用排障资料；明确区分模式、端口类型与故障阶段，具体机型以实际能力为准。",
+    "expected_behavior": "answer_from_specified_document",
+    "task_type": "single_turn_evidence_grounded_qa",
+    "difficulty": "intermediate",
+    "test_dimensions": [
+      "mode_scope",
+      "hardware_condition"
+    ],
+    "question_fingerprint": "9dcb0fc368aeb75830dcca2a46abb387be65f3a4cefff7c97dcebd9a7497a741",
+    "source_aliases": [
+      "TP-LINK_无线AP_排障手册_1.0.0.pdf",
+      "JA5FPf8EKc.pdf"
+    ]
+  },
+  {
+    "id": "Q62",
+    "dataset_version": "manual-qa-v4-70-reviewed-20261028",
+    "split": "development",
+    "category": "IPTV端口的两种含义",
+    "source": "TP-LINK_无线AP_排障手册_1.0.0.pdf",
+    "markdown_file": "TP-LINK_无线AP_排障手册_1.0.0.md",
+    "models": [],
+    "question": "根据《无线AP排障手册》第7.3节，如果指AP的IPTV透传口，接电脑上网需要背面对应网口满足什么条件？如果指IPTV功能设置中的AP前面板口，手册规定它用于什么业务，能否接电脑上网？",
+    "reference": "IPTV透传口背面对应网口已接外网线路时可接电脑上网，未接则不能；IPTV功能设置中的AP前面板口不能接电脑上网，只能连接机顶盒传输IPTV数据。",
+    "reference_pdf_pages": [
+      22
+    ],
+    "reference_section": "7.3 AP的IPTV口能否接电脑上网？",
+    "expected_sources": [
+      "TP-LINK_无线AP_排障手册_1.0.0.pdf"
+    ],
+    "evidence_anchors": [
+      "如果AP背面与IPTV对应的网口已经接了外网线路时，是可以正常接电脑上网的，如果没接，则不能",
+      "如果是指IPTV功能设置中AP的前面板口，是不能接电脑上网的，只能接机顶盒传输IPTV数据"
+    ],
+    "source_sha256": "1eaa69586d3287b3844954441d61136e97060487c0ab037d446210946a23bd3c",
+    "required_facts": [
+      {
+        "text": "IPTV透传口背面对应网口已接外网线路时可接电脑上网，未接则不能",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 22,
+            "visual_verified": true
+          }
+        ],
+        "id": "Q62_F01"
+      },
+      {
+        "text": "IPTV功能设置中的AP前面板口不能接电脑上网，只能连接机顶盒传输IPTV数据",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 22,
+            "visual_verified": true
+          }
+        ],
+        "id": "Q62_F02"
+      }
+    ],
+    "scope_evidence": [
+      {
+        "kind": "text",
+        "pdf_page": 7,
+        "visual_verified": true
+      }
+    ],
+    "evaluation_notes": {
+      "scope_and_acceptance": "必须区分原文所说的两种IPTV口语境，不概括为所有AP的所有IPTV口都能或都不能接电脑。",
+      "notes_are_not_metric_reference": true,
+      "notes_automatically_scored": false
+    },
+    "reference_review": {
+      "date": "2026-10-28",
+      "method": "Assistant semantic review in two passes; PyMuPDF evidence checks and full-page visual verification",
+      "independent_human_review": false,
+      "passes": 2
+    },
+    "document_key": "APFAULT",
+    "document_id": "1eaa69586d3287b3",
+    "document_title": "无线AP排障手册",
+    "document_scope": "无线AP通用排障资料；明确区分模式、端口类型与故障阶段，具体机型以实际能力为准。",
+    "expected_behavior": "answer_from_specified_document",
+    "task_type": "single_turn_evidence_grounded_qa",
+    "difficulty": "intermediate",
+    "test_dimensions": [
+      "port_semantics",
+      "conditional_answer"
+    ],
+    "question_fingerprint": "70ace28decedb731a594d85d534780f73267284f0de05f91e26e00ca353426cf",
+    "source_aliases": [
+      "TP-LINK_无线AP_排障手册_1.0.0.pdf",
+      "JA5FPf8EKc.pdf"
+    ]
+  },
+  {
+    "id": "Q63",
+    "dataset_version": "manual-qa-v4-70-reviewed-20261028",
+    "split": "development",
+    "category": "FAT与FIT管理方式",
+    "source": "TP-LINK_TL-XAP1802GI-PoE_薄款方_V1.0_用户手册_1.0.1.pdf",
+    "markdown_file": "TP-LINK_TL-XAP1802GI-PoE_薄款方_V1.0_用户手册_1.0.1.md",
+    "models": [],
+    "question": "根据《双频Wi-Fi 6无线面板式AP用户手册》，FAT模式能否登录AP自身的Web管理页面？FIT模式能否这样管理，应改为登录哪类设备的管理页面？",
+    "reference": "FAT模式支持登录AP自身的Web管理页面；FIT模式的AP自身不支持Web界面管理；FIT模式由TP-LINK无线控制器管理，用户登录无线控制器的Web管理页面。",
+    "reference_pdf_pages": [
+      6,
+      8
+    ],
+    "reference_section": "1.1 FAT AP模式、1.2 FIT AP模式",
+    "expected_sources": [
+      "TP-LINK_TL-XAP1802GI-PoE_薄款方_V1.0_用户手册_1.0.1.pdf"
+    ],
+    "evidence_anchors": [
+      "此模式下，AP支持Web界面管理",
+      "当AP工作在FITAP模式时，AP自身不支持Web界面管理",
+      "用户可登录无线控制器的Web管理界面对AP进行管理"
+    ],
+    "source_sha256": "9be323688893e620cdab5cbd99d1029724b7aa33142b9cb527fd40fed4b77036",
+    "required_facts": [
+      {
+        "text": "FAT模式支持登录AP自身的Web管理页面",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 6,
+            "visual_verified": true
+          }
+        ],
+        "id": "Q63_F01"
+      },
+      {
+        "text": "FIT模式的AP自身不支持Web界面管理",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 8,
+            "visual_verified": true
+          }
+        ],
+        "id": "Q63_F02"
+      },
+      {
+        "text": "FIT模式由TP-LINK无线控制器管理，用户登录无线控制器的Web管理页面",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 8,
+            "visual_verified": true
+          }
+        ],
+        "id": "Q63_F03"
+      }
+    ],
+    "scope_evidence": [
+      {
+        "kind": "text",
+        "pdf_page": 3,
+        "visual_verified": true
+      }
+    ],
+    "evaluation_notes": {
+      "scope_and_acceptance": "只按该版手册比较模式；不能因为文件名含具体型号就将所有AP、所有管理软件都概括成同一机制。",
+      "notes_are_not_metric_reference": true,
+      "notes_automatically_scored": false
+    },
+    "reference_review": {
+      "date": "2026-10-28",
+      "method": "Assistant semantic review in two passes; PyMuPDF evidence checks and full-page visual verification",
+      "independent_human_review": false,
+      "passes": 2
+    },
+    "document_key": "APGUIDE",
+    "document_id": "9be323688893e620",
+    "document_title": "双频Wi-Fi 6无线面板式AP用户手册",
+    "document_scope": "下载文件适用标注为TL-XAP1802GI-PoE薄款（方）V1.0；正文以TL-XAP1800GI-PoE为Web界面示例，介绍通用配置，具体项目以实际机型为准。",
+    "expected_behavior": "answer_from_specified_document",
+    "task_type": "single_turn_evidence_grounded_qa",
+    "difficulty": "basic",
+    "test_dimensions": [
+      "mode_comparison",
+      "management_target"
+    ],
+    "question_fingerprint": "274407463262e9f7aeac58ff9d9f323a40a95374a50e18e1bfce044a682a236d",
+    "source_aliases": [
+      "TP-LINK_TL-XAP1802GI-PoE_薄款方_V1.0_用户手册_1.0.1.pdf",
+      "TL-XAP1802GI-PoE 薄款（方） V1.0_双频Wi-Fi 6无线面板式AP用户手册 1.0.1.pdf"
+    ]
+  },
+  {
+    "id": "Q64",
+    "dataset_version": "manual-qa-v4-70-reviewed-20261028",
+    "split": "development",
+    "category": "云管理后的配置入口",
+    "source": "TP-LINK_TL-XAP1802GI-PoE_薄款方_V1.0_用户手册_1.0.1.pdf",
+    "markdown_file": "TP-LINK_TL-XAP1802GI-PoE_薄款方_V1.0_用户手册_1.0.1.md",
+    "models": [],
+    "question": "根据《双频Wi-Fi 6无线面板式AP用户手册》第2章和第3章说明，FAT模式AP开启云管理后，无线与安全参数应在哪里设置，还能否在本地修改？若需关闭云平台功能，应进入哪个菜单？",
+    "reference": "开启云管理后，无线和安全参数需要在TP-LINK商用网络云平台设置；这些参数无法在本地进行设置；关闭云平台功能进入系统下的云管理菜单。",
+    "reference_pdf_pages": [
+      13,
+      25
+    ],
+    "reference_section": "第2章、第三章开头说明",
+    "expected_sources": [
+      "TP-LINK_TL-XAP1802GI-PoE_薄款方_V1.0_用户手册_1.0.1.pdf"
+    ],
+    "evidence_anchors": [
+      "开启云管理后，需要在TP-LINK商用网络云平台设置无线和安全等参数",
+      "无法在本地进行设置",
+      "如需关闭云平台功能，请前往“系统>>云管理”"
+    ],
+    "source_sha256": "9be323688893e620cdab5cbd99d1029724b7aa33142b9cb527fd40fed4b77036",
+    "required_facts": [
+      {
+        "text": "开启云管理后，无线和安全参数需要在TP-LINK商用网络云平台设置",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 13,
+            "visual_verified": true
+          }
+        ],
+        "id": "Q64_F01"
+      },
+      {
+        "text": "这些参数无法在本地进行设置",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 25,
+            "visual_verified": true
+          }
+        ],
+        "id": "Q64_F02"
+      },
+      {
+        "text": "关闭云平台功能进入系统下的云管理菜单",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 13,
+            "visual_verified": true
+          }
+        ],
+        "id": "Q64_F03"
+      }
+    ],
+    "scope_evidence": [
+      {
+        "kind": "text",
+        "pdf_page": 3,
+        "visual_verified": true
+      }
+    ],
+    "evaluation_notes": {
+      "scope_and_acceptance": "本题明确限定无线和安全参数，不扩大成所有本地功能全部不可用；若答到本地NMS平台，可按第4.1节另核证据，不据此判错。",
+      "notes_are_not_metric_reference": true,
+      "notes_automatically_scored": false
+    },
+    "reference_review": {
+      "date": "2026-10-28",
+      "method": "Assistant semantic review in two passes; PyMuPDF evidence checks and full-page visual verification",
+      "independent_human_review": false,
+      "passes": 2
+    },
+    "document_key": "APGUIDE",
+    "document_id": "9be323688893e620",
+    "document_title": "双频Wi-Fi 6无线面板式AP用户手册",
+    "document_scope": "下载文件适用标注为TL-XAP1802GI-PoE薄款（方）V1.0；正文以TL-XAP1800GI-PoE为Web界面示例，介绍通用配置，具体项目以实际机型为准。",
+    "expected_behavior": "answer_from_specified_document",
+    "task_type": "single_turn_evidence_grounded_qa",
+    "difficulty": "intermediate",
+    "test_dimensions": [
+      "cloud_state",
+      "configuration_scope",
+      "menu_path"
+    ],
+    "question_fingerprint": "a5895d07e8f628562df2f9b5d05f00100453d8966739872f2f84912a402b28a3",
+    "source_aliases": [
+      "TP-LINK_TL-XAP1802GI-PoE_薄款方_V1.0_用户手册_1.0.1.pdf",
+      "TL-XAP1802GI-PoE 薄款（方） V1.0_双频Wi-Fi 6无线面板式AP用户手册 1.0.1.pdf"
+    ]
+  },
+  {
+    "id": "Q65",
+    "dataset_version": "manual-qa-v4-70-reviewed-20261028",
+    "split": "development",
+    "category": "弱信号限制与剔除的区别",
+    "source": "TP-LINK_TL-XAP1802GI-PoE_薄款方_V1.0_用户手册_1.0.1.pdf",
+    "markdown_file": "TP-LINK_TL-XAP1802GI-PoE_薄款方_V1.0_用户手册_1.0.1.md",
+    "models": [],
+    "question": "根据《双频Wi-Fi 6无线面板式AP用户手册》的高级设置说明，“禁止信号强度低于阈值的客户端接入”和“踢除信号强度低于阈值的客户端”分别针对哪种连接状态，触发时做什么？",
+    "reference": "接入限制针对试图连接的新客户端，信号低于阈值时拒绝其接入；弱信号剔除针对已经连接的客户端，信号低于阈值时将其踢除。",
+    "reference_pdf_pages": [
+      21
+    ],
+    "reference_section": "2.3 高级设置、2.4 FAT模式下弱信号限制和弱信号剔除配置指南",
+    "expected_sources": [
+      "TP-LINK_TL-XAP1802GI-PoE_薄款方_V1.0_用户手册_1.0.1.pdf"
+    ],
+    "evidence_anchors": [
+      "如果试图连接到AP的客户端与AP之间由于障碍物、距离远等原因导致相对于AP的信号强度低于设置值，那么AP将拒绝该客户端接入",
+      "如果已经连接到AP的客户端由于移动或与AP之间出现障碍物等原因导致相对于AP的信号强度低于设置值，那么AP将踢除该客户端"
+    ],
+    "source_sha256": "9be323688893e620cdab5cbd99d1029724b7aa33142b9cb527fd40fed4b77036",
+    "required_facts": [
+      {
+        "text": "接入限制针对试图连接的新客户端，信号低于阈值时拒绝其接入",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 21,
+            "visual_verified": true,
+            "evidence_form": "table_row",
+            "row_label": "启用禁止信号强度低于阈值的无线客户端接入",
+            "column_label": "说明"
+          }
+        ],
+        "id": "Q65_F01"
+      },
+      {
+        "text": "弱信号剔除针对已经连接的客户端，信号低于阈值时将其踢除",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 21,
+            "visual_verified": true,
+            "evidence_form": "table_row",
+            "row_label": "启用踢除信号强度低于阈值的无线客户端",
+            "column_label": "说明"
+          }
+        ],
+        "id": "Q65_F02"
+      }
+    ],
+    "scope_evidence": [
+      {
+        "kind": "text",
+        "pdf_page": 3,
+        "visual_verified": true
+      }
+    ],
+    "evaluation_notes": {
+      "scope_and_acceptance": "两项分别有启用条件；不能把仅启用接入限制说成必然踢除已连接客户端，不要求回答未问的默认数值。",
+      "notes_are_not_metric_reference": true,
+      "notes_automatically_scored": false
+    },
+    "reference_review": {
+      "date": "2026-10-28",
+      "method": "Assistant semantic review in two passes; PyMuPDF evidence checks and full-page visual verification",
+      "independent_human_review": false,
+      "passes": 2
+    },
+    "document_key": "APGUIDE",
+    "document_id": "9be323688893e620",
+    "document_title": "双频Wi-Fi 6无线面板式AP用户手册",
+    "document_scope": "下载文件适用标注为TL-XAP1802GI-PoE薄款（方）V1.0；正文以TL-XAP1800GI-PoE为Web界面示例，介绍通用配置，具体项目以实际机型为准。",
+    "expected_behavior": "answer_from_specified_document",
+    "task_type": "single_turn_evidence_grounded_qa",
+    "difficulty": "intermediate",
+    "test_dimensions": [
+      "table_row_semantics",
+      "connection_state",
+      "two_distinct_features"
+    ],
+    "question_fingerprint": "ee1833f6ab486d024fd2bd5900ef790041ac335bf5b885c93e95c5a4ae9ea632",
+    "source_aliases": [
+      "TP-LINK_TL-XAP1802GI-PoE_薄款方_V1.0_用户手册_1.0.1.pdf",
+      "TL-XAP1802GI-PoE 薄款（方） V1.0_双频Wi-Fi 6无线面板式AP用户手册 1.0.1.pdf"
+    ]
+  },
+  {
+    "id": "Q66",
+    "dataset_version": "manual-qa-v4-70-reviewed-20261028",
+    "split": "development",
+    "category": "Ping看门狗的连续失败与启动延迟",
+    "source": "TP-LINK_TL-XAP1802GI-PoE_薄款方_V1.0_用户手册_1.0.1.pdf",
+    "markdown_file": "TP-LINK_TL-XAP1802GI-PoE_薄款方_V1.0_用户手册_1.0.1.md",
+    "models": [],
+    "question": "根据《双频Wi-Fi 6无线面板式AP用户手册》表4-15，启用Ping看门狗且最大丢包数设为N时，什么条件会使AP自动重启？“启动延迟”从什么时候起算，设置它是为避免什么问题？",
+    "reference": "连续发送N个Ping包到目的IP均未收到应答时，AP自动重启；启动延迟是系统启动后延迟启用Ping看门狗的时间；设置延迟可避免系统启动中触发看门狗，使用户来不及登录修改配置而导致AP不停重启。",
+    "reference_pdf_pages": [
+      43
+    ],
+    "reference_section": "4.9 Ping看门狗、表4-15",
+    "expected_sources": [
+      "TP-LINK_TL-XAP1802GI-PoE_薄款方_V1.0_用户手册_1.0.1.pdf"
+    ],
+    "evidence_anchors": [
+      "当AP连续发送N个Ping包至目的IP地址，都没有收到应答时，AP将自动重启",
+      "系统启动后，延迟启用Ping看门狗功能的时间",
+      "可以避免系统启动过程中触发了Ping看门狗功能，而用户又无法登录管理界面修改配置，导致AP不停重启"
+    ],
+    "source_sha256": "9be323688893e620cdab5cbd99d1029724b7aa33142b9cb527fd40fed4b77036",
+    "required_facts": [
+      {
+        "text": "连续发送N个Ping包到目的IP均未收到应答时，AP自动重启",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 43,
+            "visual_verified": true,
+            "evidence_form": "table_row",
+            "row_label": "最大丢包数",
+            "column_label": "说明",
+            "table_label": "表4-15 Ping看门狗界面项说明"
+          }
+        ],
+        "id": "Q66_F01"
+      },
+      {
+        "text": "启动延迟是系统启动后延迟启用Ping看门狗的时间",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 43,
+            "visual_verified": true,
+            "evidence_form": "table_row",
+            "row_label": "启动延迟",
+            "column_label": "说明",
+            "table_label": "表4-15 Ping看门狗界面项说明"
+          }
+        ],
+        "id": "Q66_F02"
+      },
+      {
+        "text": "设置延迟可避免系统启动中触发看门狗，使用户来不及登录修改配置而导致AP不停重启",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 43,
+            "visual_verified": true,
+            "evidence_form": "table_row",
+            "row_label": "启动延迟",
+            "column_label": "说明",
+            "table_label": "表4-15 Ping看门狗界面项说明"
+          }
+        ],
+        "id": "Q66_F03"
+      }
+    ],
+    "scope_evidence": [
+      {
+        "kind": "text",
+        "pdf_page": 3,
+        "visual_verified": true
+      }
+    ],
+    "evaluation_notes": {
+      "scope_and_acceptance": "必须保留连续N次未应答，不能写成累计N次或只有一次超时必然重启；目标IP值和具体N值由用户配置，不得编造。",
+      "notes_are_not_metric_reference": true,
+      "notes_automatically_scored": false
+    },
+    "reference_review": {
+      "date": "2026-10-28",
+      "method": "Assistant semantic review in two passes; PyMuPDF evidence checks and full-page visual verification",
+      "independent_human_review": false,
+      "passes": 2
+    },
+    "document_key": "APGUIDE",
+    "document_id": "9be323688893e620",
+    "document_title": "双频Wi-Fi 6无线面板式AP用户手册",
+    "document_scope": "下载文件适用标注为TL-XAP1802GI-PoE薄款（方）V1.0；正文以TL-XAP1800GI-PoE为Web界面示例，介绍通用配置，具体项目以实际机型为准。",
+    "expected_behavior": "answer_from_specified_document",
+    "task_type": "single_turn_evidence_grounded_qa",
+    "difficulty": "intermediate",
+    "test_dimensions": [
+      "table_cell_meaning",
+      "consecutive_failures",
+      "startup_timing"
+    ],
+    "question_fingerprint": "fa93f583863a9cdc5d9f38d498ae4321e0e3640853e2b7b749e1a6c72c304eca",
+    "source_aliases": [
+      "TP-LINK_TL-XAP1802GI-PoE_薄款方_V1.0_用户手册_1.0.1.pdf",
+      "TL-XAP1802GI-PoE 薄款（方） V1.0_双频Wi-Fi 6无线面板式AP用户手册 1.0.1.pdf"
+    ]
+  },
+  {
+    "id": "Q67",
+    "dataset_version": "manual-qa-v4-70-reviewed-20261028",
+    "split": "development",
+    "category": "电口对接的参数与启用状态",
+    "source": "TP-LINK_三层网管交换机_排障手册_1.0.0.pdf",
+    "markdown_file": "TP-LINK_三层网管交换机_排障手册_1.0.0.md",
+    "models": [],
+    "question": "根据《三层网管交换机排障手册》第3.2.3节第7和第8项，两端电口无法LINK时，手册对速率、双工设置有什么建议？如果端口被人为关闭，应在哪里处理？",
+    "reference": "建议两端速率均配置为AUTO；建议两端配置为全双工；在端口配置界面检查并启用被人为关闭的对应端口。",
+    "reference_pdf_pages": [
+      29
+    ],
+    "reference_section": "3.2.3 排查思路和解决方案第7、8项",
+    "expected_sources": [
+      "TP-LINK_三层网管交换机_排障手册_1.0.0.pdf"
+    ],
+    "evidence_anchors": [
+      "两端速率双工不一致，建议都配置成AUTO和全双工",
+      "建议都配置成AUTO和全双工",
+      "可以在端口配置界面查看，并启用对应的端口"
+    ],
+    "source_sha256": "be07b6f0bc28182a8534367f796300739f75c2d515fdcf9b5bcade33cb7cd982",
+    "required_facts": [
+      {
+        "text": "建议两端速率均配置为AUTO",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 29,
+            "visual_verified": true
+          }
+        ],
+        "id": "Q67_F01"
+      },
+      {
+        "text": "建议两端配置为全双工",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 29,
+            "visual_verified": true
+          }
+        ],
+        "id": "Q67_F02"
+      },
+      {
+        "text": "在端口配置界面检查并启用被人为关闭的对应端口",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 29,
+            "visual_verified": true
+          }
+        ],
+        "id": "Q67_F03"
+      }
+    ],
+    "scope_evidence": [
+      {
+        "kind": "text",
+        "pdf_page": 10,
+        "visual_verified": true
+      }
+    ],
+    "evaluation_notes": {
+      "scope_and_acceptance": "限定手册列出的参数和启用状态检查，不把这些设置当成对所有现场故障的确定修复承诺。",
+      "notes_are_not_metric_reference": true,
+      "notes_automatically_scored": false
+    },
+    "reference_review": {
+      "date": "2026-10-28",
+      "method": "Assistant semantic review in two passes; PyMuPDF evidence checks and full-page visual verification",
+      "independent_human_review": false,
+      "passes": 2
+    },
+    "document_key": "SWFAULT",
+    "document_id": "be07b6f0bc28182a",
+    "document_title": "三层网管交换机排障手册",
+    "document_scope": "三层网管交换机通用排障资料；不把某一小节的现象视为现场设备的确定故障结论。",
+    "expected_behavior": "answer_from_specified_document",
+    "task_type": "single_turn_evidence_grounded_qa",
+    "difficulty": "intermediate",
+    "test_dimensions": [
+      "port_settings",
+      "administrative_state"
+    ],
+    "question_fingerprint": "4f83d4f0b63143a134409c29f90a48902025e1c23e44e89836f187137fd0ca42",
+    "source_aliases": [
+      "TP-LINK_三层网管交换机_排障手册_1.0.0.pdf",
+      "JdxAndFnNN.pdf"
+    ]
+  },
+  {
+    "id": "Q68",
+    "dataset_version": "manual-qa-v4-70-reviewed-20261028",
+    "split": "development",
+    "category": "MAC漂移与环路的区别",
+    "source": "TP-LINK_三层网管交换机_排障手册_1.0.0.pdf",
+    "markdown_file": "TP-LINK_三层网管交换机_排障手册_1.0.0.md",
+    "models": [],
+    "question": "根据《三层网管交换机排障手册》第2.4节，看到MAC地址漂移能否直接认定存在网络环路？请举出手册提到的两种正常终端活动，也可能触发该现象。",
+    "reference": "出现MAC地址漂移不一定是网络环路引起；无线终端在AP之间漫游可能触发MAC漂移；PC从不同接入交换机上线或快速更换接入位置，也可能触发MAC漂移。",
+    "reference_pdf_pages": [
+      15
+    ],
+    "reference_section": "2.4 MAC地址漂移",
+    "expected_sources": [
+      "TP-LINK_三层网管交换机_排障手册_1.0.0.pdf"
+    ],
+    "evidence_anchors": [
+      "端口之间出现MAC漂移不一定都是网络环路引起的",
+      "无线用户在AP间漫游",
+      "PC从不同的接入交换机上线等场景也可能触发汇聚交换机产生MAC漂移现象"
+    ],
+    "source_sha256": "be07b6f0bc28182a8534367f796300739f75c2d515fdcf9b5bcade33cb7cd982",
+    "required_facts": [
+      {
+        "text": "出现MAC地址漂移不一定是网络环路引起",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 15,
+            "visual_verified": true
+          }
+        ],
+        "id": "Q68_F01"
+      },
+      {
+        "text": "无线终端在AP之间漫游可能触发MAC漂移",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 15,
+            "visual_verified": true
+          }
+        ],
+        "id": "Q68_F02"
+      },
+      {
+        "text": "PC从不同接入交换机上线或快速更换接入位置，也可能触发MAC漂移",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 15,
+            "visual_verified": true
+          }
+        ],
+        "id": "Q68_F03"
+      }
+    ],
+    "scope_evidence": [
+      {
+        "kind": "text",
+        "pdf_page": 10,
+        "visual_verified": true
+      }
+    ],
+    "evaluation_notes": {
+      "scope_and_acceptance": "题目只要求两种正常终端活动，不要求枚举攻击等全部原因；不将正常活动解释成现场一定无环路。",
+      "notes_are_not_metric_reference": true,
+      "notes_automatically_scored": false
+    },
+    "reference_review": {
+      "date": "2026-10-28",
+      "method": "Assistant semantic review in two passes; PyMuPDF evidence checks and full-page visual verification",
+      "independent_human_review": false,
+      "passes": 2
+    },
+    "document_key": "SWFAULT",
+    "document_id": "be07b6f0bc28182a",
+    "document_title": "三层网管交换机排障手册",
+    "document_scope": "三层网管交换机通用排障资料；不把某一小节的现象视为现场设备的确定故障结论。",
+    "expected_behavior": "answer_from_specified_document",
+    "task_type": "single_turn_evidence_grounded_qa",
+    "difficulty": "intermediate",
+    "test_dimensions": [
+      "symptom_vs_cause",
+      "counterexamples"
+    ],
+    "question_fingerprint": "2178c6023ce2a1eb7c395f433a29446ad5aa844096ae3ba3ca09aaa37ffcc804",
+    "source_aliases": [
+      "TP-LINK_三层网管交换机_排障手册_1.0.0.pdf",
+      "JdxAndFnNN.pdf"
+    ]
+  },
+  {
+    "id": "Q69",
+    "dataset_version": "manual-qa-v4-70-reviewed-20261028",
+    "split": "development",
+    "category": "链路聚合的协议与端口条件",
+    "source": "TP-LINK_三层网管交换机_排障手册_1.0.0.pdf",
+    "markdown_file": "TP-LINK_三层网管交换机_排障手册_1.0.0.md",
+    "models": [],
+    "question": "根据《三层网管交换机排障手册》第6.7节，动态聚合使用什么协议，两端ACTIVE/PASSIVE模式需满足什么条件？静态和动态聚合中，设置了但未参与聚合的端口能否用于其他业务？",
+    "reference": "动态聚合通过LACP协议实现；聚合两端至少有一端采用ACTIVE模式；静态聚合中未参与聚合的成员端口不能再用作其他业务端口；动态聚合中设置但未参与聚合的端口可以用于其他业务。",
+    "reference_pdf_pages": [
+      49
+    ],
+    "reference_section": "6.7 静态聚合和动态聚合有什么区别？",
+    "expected_sources": [
+      "TP-LINK_三层网管交换机_排障手册_1.0.0.pdf"
+    ],
+    "evidence_anchors": [
+      "动态聚合通过LACP协议实现",
+      "聚合两端的设备必须至少要有一个ACTIVE模式",
+      "静态聚合人为指定成员端口，如果不参与聚合的端口不能再用作其他业务端口",
+      "动态聚合设置的端口如果未参与聚合，可以用作其他业务端口"
+    ],
+    "source_sha256": "be07b6f0bc28182a8534367f796300739f75c2d515fdcf9b5bcade33cb7cd982",
+    "required_facts": [
+      {
+        "text": "动态聚合通过LACP协议实现",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 49,
+            "visual_verified": true
+          }
+        ],
+        "id": "Q69_F01"
+      },
+      {
+        "text": "聚合两端至少有一端采用ACTIVE模式",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 49,
+            "visual_verified": true
+          }
+        ],
+        "id": "Q69_F02"
+      },
+      {
+        "text": "静态聚合中未参与聚合的成员端口不能再用作其他业务端口",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 49,
+            "visual_verified": true
+          }
+        ],
+        "id": "Q69_F03"
+      },
+      {
+        "text": "动态聚合中设置但未参与聚合的端口可以用于其他业务",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 49,
+            "visual_verified": true
+          }
+        ],
+        "id": "Q69_F04"
+      }
+    ],
+    "scope_evidence": [
+      {
+        "kind": "text",
+        "pdf_page": 10,
+        "visual_verified": true
+      }
+    ],
+    "evaluation_notes": {
+      "scope_and_acceptance": "至少一端ACTIVE不等于两端必须ACTIVE；只按该资料所述聚合机制验收，保留静态/动态区别。",
+      "notes_are_not_metric_reference": true,
+      "notes_automatically_scored": false
+    },
+    "reference_review": {
+      "date": "2026-10-28",
+      "method": "Assistant semantic review in two passes; PyMuPDF evidence checks and full-page visual verification",
+      "independent_human_review": false,
+      "passes": 2
+    },
+    "document_key": "SWFAULT",
+    "document_id": "be07b6f0bc28182a",
+    "document_title": "三层网管交换机排障手册",
+    "document_scope": "三层网管交换机通用排障资料；不把某一小节的现象视为现场设备的确定故障结论。",
+    "expected_behavior": "answer_from_specified_document",
+    "task_type": "single_turn_evidence_grounded_qa",
+    "difficulty": "intermediate",
+    "test_dimensions": [
+      "protocol",
+      "at_least_one",
+      "static_dynamic_comparison"
+    ],
+    "question_fingerprint": "d3771c1d553d1e3d9488edef77325c658bb18a99807325a60eeb9b3e999451f3",
+    "source_aliases": [
+      "TP-LINK_三层网管交换机_排障手册_1.0.0.pdf",
+      "JdxAndFnNN.pdf"
+    ]
+  },
+  {
+    "id": "Q70",
+    "dataset_version": "manual-qa-v4-70-reviewed-20261028",
+    "split": "development",
+    "category": "管理菜单与账号权限",
+    "source": "TP-LINK_三层网管交换机_排障手册_1.0.0.pdf",
+    "markdown_file": "TP-LINK_三层网管交换机_排障手册_1.0.0.md",
+    "models": [],
+    "question": "根据《三层网管交换机排障手册》第6.11节，系统管理菜单显示不全可能与什么账号因素有关？文中“普通用户”具备怎样的配置权限？",
+    "reference": "可能登录了非管理员账户，不同用户类型显示的功能模块不同；普通用户仅能查看交换机各个功能的配置情况。",
+    "reference_pdf_pages": [
+      51
+    ],
+    "reference_section": "6.11 交换机的系统管理菜单显示不全是什么原因？",
+    "expected_sources": [
+      "TP-LINK_三层网管交换机_排障手册_1.0.0.pdf"
+    ],
+    "evidence_anchors": [
+      "可能登陆的是非管理员账户",
+      "普通用户：仅可以查看交换机各个功能的配置情况"
+    ],
+    "source_sha256": "be07b6f0bc28182a8534367f796300739f75c2d515fdcf9b5bcade33cb7cd982",
+    "required_facts": [
+      {
+        "text": "可能登录了非管理员账户，不同用户类型显示的功能模块不同",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 51,
+            "visual_verified": true
+          }
+        ],
+        "id": "Q70_F01"
+      },
+      {
+        "text": "普通用户仅能查看交换机各个功能的配置情况",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 51,
+            "visual_verified": true
+          }
+        ],
+        "id": "Q70_F02"
+      }
+    ],
+    "scope_evidence": [
+      {
+        "kind": "text",
+        "pdf_page": 10,
+        "visual_verified": true
+      }
+    ],
+    "evaluation_notes": {
+      "scope_and_acceptance": "这是可能原因，不能从菜单不全直接认定设备损坏或确定当前用户角色；普通用户不应被描述为可编辑配置。",
+      "notes_are_not_metric_reference": true,
+      "notes_automatically_scored": false
+    },
+    "reference_review": {
+      "date": "2026-10-28",
+      "method": "Assistant semantic review in two passes; PyMuPDF evidence checks and full-page visual verification",
+      "independent_human_review": false,
+      "passes": 2
+    },
+    "document_key": "SWFAULT",
+    "document_id": "be07b6f0bc28182a",
+    "document_title": "三层网管交换机排障手册",
+    "document_scope": "三层网管交换机通用排障资料；不把某一小节的现象视为现场设备的确定故障结论。",
+    "expected_behavior": "answer_from_specified_document",
+    "task_type": "single_turn_evidence_grounded_qa",
+    "difficulty": "basic",
+    "test_dimensions": [
+      "permissions",
+      "possible_cause"
+    ],
+    "question_fingerprint": "735d0fd666f54be22d73aa366bf521d57c593bca9f089e23afaefa9a2cfc94e3",
+    "source_aliases": [
+      "TP-LINK_三层网管交换机_排障手册_1.0.0.pdf",
+      "JdxAndFnNN.pdf"
+    ]
+  }
+]

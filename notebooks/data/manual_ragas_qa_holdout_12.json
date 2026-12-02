@@ -1,0 +1,1295 @@
+[
+  {
+    "id": "N01",
+    "dataset_version": "new-manual-holdout-12-v1.1-20261101",
+    "split": "holdout",
+    "category": "供电优先级",
+    "source": "TP-LINK_TL-7HDAP13000TCS-PoE-DC_安装手册_1.0.0.pdf",
+    "markdown_file": "TP-LINK_TL-7HDAP13000TCS-PoE-DC_安装手册_1.0.0.md",
+    "models": [
+      "TL-7HDAP13000TCS-PoE/DC"
+    ],
+    "question": "根据 TL-7HDAP13000TCS-PoE/DC 安装手册，如果 DC、Passive PoE 和标准 PoE 三种供电同时存在，AP 按什么顺序选择？接入更高优先级电源时，低优先级供电会怎样？",
+    "reference": "供电优先级依次为 DC、Passive PoE、标准 PoE；接入更高优先级的供电设备时，会关断低优先级供电设备。",
+    "reference_pdf_pages": [
+      8
+    ],
+    "reference_printed_pages": [
+      "03"
+    ],
+    "reference_section": "1.2 产品外观 / 供电方式及聚合供电说明",
+    "expected_sources": [
+      "TP-LINK_TL-7HDAP13000TCS-PoE-DC_安装手册_1.0.0.pdf"
+    ],
+    "evidence_anchors": [
+      "优先使用DC供电，其次使用Passive PoE供电，最后使用标准PoE供电",
+      "当有更高优先级供电设备接入时会关断低优先级供电设备"
+    ],
+    "source_sha256": "6db6fd742c4f3bf788abc459299f0fad732c1705798b647793c70eb585fe2a47",
+    "required_facts": [
+      {
+        "id": "N01_F01",
+        "text": "供电优先级为 DC 高于 Passive PoE，高于标准 PoE",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 8,
+            "visual_verified": true,
+            "verification_method": "assistant_inspected_complete_original_pdf_page"
+          }
+        ]
+      },
+      {
+        "id": "N01_F02",
+        "text": "更高优先级供电接入时会关断低优先级供电设备",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 8,
+            "visual_verified": true,
+            "verification_method": "assistant_inspected_complete_original_pdf_page"
+          }
+        ]
+      }
+    ],
+    "evaluation_notes": {
+      "scope_and_acceptance": "须保留三种供电的先后次序。仅回答手册规定的优先级与切换行为，不推断任何双电源电气设计。",
+      "notes_are_not_metric_reference": true,
+      "notes_automatically_scored": false
+    },
+    "document_key": "AP",
+    "document_id": "6db6fd742c4f3bf7",
+    "document_title": "易展版无线吸顶式AP安装手册",
+    "document_scope": "该官方链接提供的TL-7HDAP13000TCS-PoE/DC易展版安装手册，按其中的供电、FAT/FIT及配对条件回答。",
+    "expected_behavior": "answer_from_specified_document",
+    "task_type": "single_turn_evidence_grounded_qa",
+    "difficulty": "basic",
+    "test_dimensions": [
+      "供电优先级",
+      "new_document_generalization"
+    ],
+    "question_fingerprint": "4b9997ac265d9c0d38dd127ae5ebac6eb61d37acb064ebbcd617732812108636",
+    "source_aliases": [
+      "TP-LINK_TL-7HDAP13000TCS-PoE-DC_安装手册_1.0.0.pdf"
+    ],
+    "reference_review": {
+      "method": "original_pdf_text_plus_complete_page_visual_review",
+      "review_date": "2026-11-01",
+      "independent_human_review": false,
+      "reviewed_pdf_pages": [
+        8
+      ],
+      "review_passes": [
+        "source_page_verification",
+        "question_answer_scope_consistency"
+      ]
+    },
+    "scope_evidence": []
+  },
+  {
+    "id": "N02",
+    "dataset_version": "new-manual-holdout-12-v1.1-20261101",
+    "split": "holdout",
+    "category": "供电条件与表格关联",
+    "source": "TP-LINK_TL-7HDAP13000TCS-PoE-DC_安装手册_1.0.0.pdf",
+    "markdown_file": "TP-LINK_TL-7HDAP13000TCS-PoE-DC_安装手册_1.0.0.md",
+    "models": [
+      "TL-7HDAP13000TCS-PoE/DC"
+    ],
+    "question": "TL-7HDAP13000TCS-PoE/DC 只用单个 RJ45 端口接 IEEE 802.3at、输出功率 30W 的电源时，还能保持 BE13000 无线规格吗？此时 10G 电口和 10G SFP+ 光口分别会怎样？",
+    "reference": "不能保持 BE13000，该条件下无线规格为 BE6400；10G 电口速率降到千兆，10G SFP+ 光口不工作。",
+    "reference_pdf_pages": [
+      9
+    ],
+    "reference_printed_pages": [
+      "04"
+    ],
+    "reference_section": "1.2 产品外观 / 供电方式与工作状态对应关系表",
+    "expected_sources": [
+      "TP-LINK_TL-7HDAP13000TCS-PoE-DC_安装手册_1.0.0.pdf"
+    ],
+    "evidence_anchors": [
+      "BE6400",
+      "10G 电口速率降到千兆",
+      "10G SFP+口不工作"
+    ],
+    "source_sha256": "6db6fd742c4f3bf788abc459299f0fad732c1705798b647793c70eb585fe2a47",
+    "required_facts": [
+      {
+        "id": "N02_F01",
+        "text": "单 RJ45、IEEE 802.3at、30W 供电时无线规格为 BE6400，而非 BE13000",
+        "evidence": [
+          {
+            "kind": "table",
+            "pdf_page": 9,
+            "visual_verified": true,
+            "verification_method": "assistant_inspected_complete_original_pdf_page",
+            "row": "单RJ45端口供电 / IEEE 802.3at（输出功率30W）",
+            "column": "无线规格"
+          }
+        ]
+      },
+      {
+        "id": "N02_F02",
+        "text": "在该供电条件下 10G 电口速率降到千兆",
+        "evidence": [
+          {
+            "kind": "table",
+            "pdf_page": 9,
+            "visual_verified": true,
+            "verification_method": "assistant_inspected_complete_original_pdf_page",
+            "row": "单RJ45端口供电 / IEEE 802.3at（输出功率30W）",
+            "column": "备注"
+          }
+        ]
+      },
+      {
+        "id": "N02_F03",
+        "text": "在该供电条件下 10G SFP+ 光口不工作",
+        "evidence": [
+          {
+            "kind": "table",
+            "pdf_page": 9,
+            "visual_verified": true,
+            "verification_method": "assistant_inspected_complete_original_pdf_page",
+            "row": "单RJ45端口供电 / IEEE 802.3at（输出功率30W）",
+            "column": "备注"
+          }
+        ]
+      }
+    ],
+    "evaluation_notes": {
+      "scope_and_acceptance": "题目已给定单RJ45、IEEE 802.3at、输出功率30W，回答不必重复这些前提。三个必答结果是BE6400、电口降为千兆、10G SFP+光口不工作；“1Gbps”“1G”等等义表述可接受。必须避免串用双RJ45的两路30W或单口60W/90W行的结果；不能因未复述供电条件而扣分。可正确补充三频均2×2或发射功率降低，但不要求这些补充。",
+      "notes_are_not_metric_reference": true,
+      "notes_automatically_scored": false
+    },
+    "document_key": "AP",
+    "document_id": "6db6fd742c4f3bf7",
+    "document_title": "易展版无线吸顶式AP安装手册",
+    "document_scope": "该官方链接提供的TL-7HDAP13000TCS-PoE/DC易展版安装手册，按其中的供电、FAT/FIT及配对条件回答。",
+    "expected_behavior": "answer_from_specified_document",
+    "task_type": "single_turn_evidence_grounded_qa",
+    "difficulty": "intermediate",
+    "test_dimensions": [
+      "供电条件与表格关联",
+      "new_document_generalization"
+    ],
+    "question_fingerprint": "d7de90a59810fb632300e41a4f0046f8f52e24f81c81fbd22d468e1afd0da388",
+    "source_aliases": [
+      "TP-LINK_TL-7HDAP13000TCS-PoE-DC_安装手册_1.0.0.pdf"
+    ],
+    "reference_review": {
+      "method": "original_pdf_text_plus_complete_page_visual_review",
+      "review_date": "2026-11-01",
+      "independent_human_review": false,
+      "reviewed_pdf_pages": [
+        9
+      ],
+      "review_passes": [
+        "source_page_verification",
+        "question_answer_scope_consistency"
+      ],
+      "rubric_revision": {
+        "date": "2026-11-01",
+        "version": "new-manual-holdout-12-v1.1-20261101",
+        "reason": "Clarify equivalent answers, implicit question conditions and optional details; preserve PDF facts."
+      }
+    },
+    "scope_evidence": []
+  },
+  {
+    "id": "N03",
+    "dataset_version": "new-manual-holdout-12-v1.1-20261101",
+    "split": "holdout",
+    "category": "配对限制与批量操作",
+    "source": "TP-LINK_TL-7HDAP13000TCS-PoE-DC_安装手册_1.0.0.pdf",
+    "markdown_file": "TP-LINK_TL-7HDAP13000TCS-PoE-DC_安装手册_1.0.0.md",
+    "models": [
+      "TL-7HDAP13000TCS-PoE/DC"
+    ],
+    "question": "按照 TL-7HDAP13000TCS-PoE/DC 安装手册，能用“易展”按键同时给多台待配对 AP 做批量配对吗？按键配对时应控制多少台待配对 AP，批量添加应改用什么方式？",
+    "reference": "不能用按键同时批量配对，按键只支持1对1配对，环境内待配对的易展 AP 数量应为1。需要批量配对时，应登录主 AP 管理页面或 AC 管理页面，批量发现并添加易展设备。",
+    "reference_pdf_pages": [
+      20
+    ],
+    "reference_printed_pages": [
+      "15"
+    ],
+    "reference_section": "4.3 特别说明 / 易展按键配对",
+    "expected_sources": [
+      "TP-LINK_TL-7HDAP13000TCS-PoE-DC_安装手册_1.0.0.pdf"
+    ],
+    "evidence_anchors": [
+      "“易展”按键配对仅支持“1对1”配对",
+      "请确认环境内待配对“易展”AP数量为1",
+      "请登录主AP管理页面（如图4-9）或AC管理页面（如图4-10）批量发现和添加“易展”设备"
+    ],
+    "source_sha256": "6db6fd742c4f3bf788abc459299f0fad732c1705798b647793c70eb585fe2a47",
+    "required_facts": [
+      {
+        "id": "N03_F01",
+        "text": "易展按键配对仅支持1对1，不能同时按键批量配对",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 20,
+            "visual_verified": true,
+            "verification_method": "assistant_inspected_complete_original_pdf_page"
+          }
+        ]
+      },
+      {
+        "id": "N03_F02",
+        "text": "按键配对时环境内待配对的易展 AP 数量应为1",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 20,
+            "visual_verified": true,
+            "verification_method": "assistant_inspected_complete_original_pdf_page"
+          }
+        ]
+      },
+      {
+        "id": "N03_F03",
+        "text": "批量配对通过主 AP 管理页面或 AC 管理页面批量发现和添加设备",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 20,
+            "visual_verified": true,
+            "verification_method": "assistant_inspected_complete_original_pdf_page"
+          }
+        ]
+      }
+    ],
+    "evaluation_notes": {
+      "scope_and_acceptance": "限制对象是同时待配对AP的数量，不是已配对AP总数或网络容量。不能据此宣称整个网络只能容纳一台子AP。",
+      "notes_are_not_metric_reference": true,
+      "notes_automatically_scored": false
+    },
+    "document_key": "AP",
+    "document_id": "6db6fd742c4f3bf7",
+    "document_title": "易展版无线吸顶式AP安装手册",
+    "document_scope": "该官方链接提供的TL-7HDAP13000TCS-PoE/DC易展版安装手册，按其中的供电、FAT/FIT及配对条件回答。",
+    "expected_behavior": "answer_from_specified_document",
+    "task_type": "single_turn_evidence_grounded_qa",
+    "difficulty": "basic",
+    "test_dimensions": [
+      "配对限制与批量操作",
+      "new_document_generalization"
+    ],
+    "question_fingerprint": "a910c839d67442651f054eb199a97c1a8d94fd9684537353e4a18db4a58fc425",
+    "source_aliases": [
+      "TP-LINK_TL-7HDAP13000TCS-PoE-DC_安装手册_1.0.0.pdf"
+    ],
+    "reference_review": {
+      "method": "original_pdf_text_plus_complete_page_visual_review",
+      "review_date": "2026-11-01",
+      "independent_human_review": false,
+      "reviewed_pdf_pages": [
+        20
+      ],
+      "review_passes": [
+        "source_page_verification",
+        "question_answer_scope_consistency"
+      ]
+    },
+    "scope_evidence": []
+  },
+  {
+    "id": "N04",
+    "dataset_version": "new-manual-holdout-12-v1.1-20261101",
+    "split": "holdout",
+    "category": "跨页模式与凭据关联",
+    "source": "TP-LINK_TL-7HDAP13000TCS-PoE-DC_安装手册_1.0.0.pdf",
+    "markdown_file": "TP-LINK_TL-7HDAP13000TCS-PoE-DC_安装手册_1.0.0.md",
+    "models": [
+      "TL-7HDAP13000TCS-PoE/DC"
+    ],
+    "question": "我要用 TP-LINK 商云 APP 通过蓝牙连接 TL-7HDAP13000TCS-PoE/DC。FAT 和 FIT 两种模式下，分别应在哪里开启蓝牙，连接时各用哪套用户名和密码？",
+    "reference": "FAT 模式：登录 AP 的 Web 管理页面，在“系统管理 >> 设备管理 >> 蓝牙功能”开启蓝牙，连接时使用该 AP 的 Web 登录用户名和密码。FIT 模式：在对应 AC 的“AP管理 >> AP设置”页面开启蓝牙串口并设置其用户名和密码、确认保存，连接时使用这套蓝牙串口用户名和密码。",
+    "reference_pdf_pages": [
+      22,
+      23
+    ],
+    "reference_printed_pages": [
+      "17",
+      "18"
+    ],
+    "reference_section": "第5章 蓝牙连接 / 步骤1及步骤2的说明",
+    "expected_sources": [
+      "TP-LINK_TL-7HDAP13000TCS-PoE-DC_安装手册_1.0.0.pdf"
+    ],
+    "evidence_anchors": [
+      "若AP处于FAT AP模式，需登录AP的WEB管理页面，在系统管理>>设备管理>>蓝牙功能处打开按钮即可开启蓝牙功能",
+      "FAT AP模式下输入用户名和密码为该AP的WEB管理页面登录的用户名和密码",
+      "若AP处于FIT AP模式，则需前往对应的无线控制器（AC）管理页面，在AP管理>>AP设置页面，开启并设置蓝牙串口的用户名和密码后点击“确定”即可保存配置",
+      "FIT AP模式下输入用户名和密码为对应无线控制器（AC）管理页面中设置的蓝牙串口的用户名和密码"
+    ],
+    "source_sha256": "6db6fd742c4f3bf788abc459299f0fad732c1705798b647793c70eb585fe2a47",
+    "required_facts": [
+      {
+        "id": "N04_F01",
+        "text": "FAT 模式在 AP Web 页面的系统管理、设备管理、蓝牙功能处开启",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 22,
+            "visual_verified": true,
+            "verification_method": "assistant_inspected_complete_original_pdf_page"
+          }
+        ]
+      },
+      {
+        "id": "N04_F02",
+        "text": "FAT 模式连接蓝牙使用该 AP 的 Web 登录用户名和密码",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 23,
+            "visual_verified": true,
+            "verification_method": "assistant_inspected_complete_original_pdf_page"
+          }
+        ]
+      },
+      {
+        "id": "N04_F03",
+        "text": "FIT 模式在对应 AC 的 AP管理、AP设置页开启并设置蓝牙串口用户名和密码后保存",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 22,
+            "visual_verified": true,
+            "verification_method": "assistant_inspected_complete_original_pdf_page"
+          }
+        ]
+      },
+      {
+        "id": "N04_F04",
+        "text": "FIT 模式连接蓝牙使用 AC 中设置的蓝牙串口用户名和密码",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 23,
+            "visual_verified": true,
+            "verification_method": "assistant_inspected_complete_original_pdf_page"
+          }
+        ]
+      }
+    ],
+    "evaluation_notes": {
+      "scope_and_acceptance": "两种模式的开启位置与凭据必须一一对应。FIT的凭据是AC中设置的蓝牙串口凭据，不能笼统替换成AC管理员登录密码。截图中的示例用户名、密码不是产品通用默认凭据。",
+      "notes_are_not_metric_reference": true,
+      "notes_automatically_scored": false
+    },
+    "document_key": "AP",
+    "document_id": "6db6fd742c4f3bf7",
+    "document_title": "易展版无线吸顶式AP安装手册",
+    "document_scope": "该官方链接提供的TL-7HDAP13000TCS-PoE/DC易展版安装手册，按其中的供电、FAT/FIT及配对条件回答。",
+    "expected_behavior": "answer_from_specified_document",
+    "task_type": "single_turn_evidence_grounded_qa",
+    "difficulty": "intermediate",
+    "test_dimensions": [
+      "跨页模式与凭据关联",
+      "new_document_generalization"
+    ],
+    "question_fingerprint": "e249f304656234dbccc43341add2536c82d35207f917d80709827d3345c5d708",
+    "source_aliases": [
+      "TP-LINK_TL-7HDAP13000TCS-PoE-DC_安装手册_1.0.0.pdf"
+    ],
+    "reference_review": {
+      "method": "original_pdf_text_plus_complete_page_visual_review",
+      "review_date": "2026-11-01",
+      "independent_human_review": false,
+      "reviewed_pdf_pages": [
+        22,
+        23
+      ],
+      "review_passes": [
+        "source_page_verification",
+        "question_answer_scope_consistency"
+      ]
+    },
+    "scope_evidence": []
+  },
+  {
+    "id": "N05",
+    "dataset_version": "new-manual-holdout-12-v1.1-20261101",
+    "split": "holdout",
+    "category": "表格功能与适用例外",
+    "source": "锐捷_RG-EW1200G-PRO_ReyeeOS1.261_用户手册_V1.0.pdf",
+    "markdown_file": "锐捷_RG-EW1200G-PRO_ReyeeOS1.261_用户手册_V1.0.md",
+    "models": [
+      "RG-EW1200G PRO"
+    ],
+    "question": "根据锐捷 RG-EW1200G PRO 的 ReyeeOS 1.261 用户手册，开启“用户隔离”后，连接该 Wi-Fi 的终端还能互相访问吗？智能家居 Wi-Fi 也能配置这个功能吗？",
+    "reference": "开启用户隔离后，接入该 Wi-Fi 的终端相互隔离，不能相互访问；智能家居 Wi-Fi 不支持配置用户隔离。",
+    "reference_pdf_pages": [
+      41
+    ],
+    "reference_printed_pages": [
+      "32"
+    ],
+    "reference_section": "5.1.4 Wi-Fi高级设置 / 表5-1 / 用户隔离",
+    "expected_sources": [
+      "锐捷_RG-EW1200G-PRO_ReyeeOS1.261_用户手册_V1.0.pdf"
+    ],
+    "evidence_anchors": [
+      "开启用户隔离后，接入Wi-Fi的终端之间相互隔离，用户间不能相互访问",
+      "智能家居Wi-Fi不支持配置用户隔离"
+    ],
+    "source_sha256": "b099357b6f168115105b76a1408d7d18c30e4d857f9777e23732200be737ae64",
+    "required_facts": [
+      {
+        "id": "N05_F01",
+        "text": "开启用户隔离后接入该 Wi-Fi 的终端不能相互访问",
+        "evidence": [
+          {
+            "kind": "table",
+            "pdf_page": 41,
+            "visual_verified": true,
+            "verification_method": "assistant_inspected_complete_original_pdf_page",
+            "row": "用户隔离",
+            "column": "说明"
+          }
+        ]
+      },
+      {
+        "id": "N05_F02",
+        "text": "智能家居 Wi-Fi 不支持配置用户隔离",
+        "evidence": [
+          {
+            "kind": "table",
+            "pdf_page": 41,
+            "visual_verified": true,
+            "verification_method": "assistant_inspected_complete_original_pdf_page",
+            "row": "用户隔离",
+            "column": "说明中的例外"
+          }
+        ]
+      }
+    ],
+    "evaluation_notes": {
+      "scope_and_acceptance": "不能把终端间不可互访说成全部终端无法上网；必须保留智能家居Wi-Fi这一例外。",
+      "notes_are_not_metric_reference": true,
+      "notes_automatically_scored": false
+    },
+    "document_key": "RUI",
+    "document_id": "b099357b6f168115",
+    "document_title": "RG-EW1200G PRO ReyeeOS 1.261 用户手册",
+    "document_scope": "RG-EW1200G PRO，ReyeeOS 1.261，文档V1.0；仅在手册明确支持的工作模式内解释功能。",
+    "expected_behavior": "answer_from_specified_document",
+    "task_type": "single_turn_evidence_grounded_qa",
+    "difficulty": "basic",
+    "test_dimensions": [
+      "表格功能与适用例外",
+      "new_document_generalization"
+    ],
+    "question_fingerprint": "c6525191ba34b68f685d00a8f19d092dd768835bcd9adf8369bbff65e28174b3",
+    "source_aliases": [
+      "锐捷_RG-EW1200G-PRO_ReyeeOS1.261_用户手册_V1.0.pdf"
+    ],
+    "reference_review": {
+      "method": "original_pdf_text_plus_complete_page_visual_review",
+      "review_date": "2026-11-01",
+      "independent_human_review": false,
+      "reviewed_pdf_pages": [
+        41
+      ],
+      "review_passes": [
+        "source_page_verification",
+        "question_answer_scope_consistency"
+      ]
+    },
+    "scope_evidence": []
+  },
+  {
+    "id": "N06",
+    "dataset_version": "new-manual-holdout-12-v1.1-20261101",
+    "split": "holdout",
+    "category": "频段参数与条件限制",
+    "source": "锐捷_RG-EW1200G-PRO_ReyeeOS1.261_用户手册_V1.0.pdf",
+    "markdown_file": "锐捷_RG-EW1200G-PRO_ReyeeOS1.261_用户手册_V1.0.md",
+    "models": [
+      "RG-EW1200G PRO"
+    ],
+    "question": "锐捷 RG-EW1200G PRO 的 2.4 GHz 与 5 GHz 分别支持哪些无线频宽？如果开启智能家居 Wi-Fi，2.4 GHz 的频宽设置会多出什么限制？",
+    "reference": "2.4 GHz 支持20 MHz和40 MHz，5 GHz支持20 MHz、40 MHz和80 MHz；开启智能家居 Wi-Fi 后，2.4 GHz 的频宽只能配置为20 MHz。",
+    "reference_pdf_pages": [
+      46
+    ],
+    "reference_printed_pages": [
+      "37"
+    ],
+    "reference_section": "5.1.6 优化Wi-Fi网络 / 4.优化无线频宽",
+    "expected_sources": [
+      "锐捷_RG-EW1200G-PRO_ReyeeOS1.261_用户手册_V1.0.pdf"
+    ],
+    "evidence_anchors": [
+      "路由器2.4 GHz支持20 MHz和40 MHz的频宽",
+      "5 GHz支持20 MHz、40 MHz和80 MHz的频宽",
+      "开启智能家居Wi-Fi后，2.4G的频宽只能配置20MHz"
+    ],
+    "source_sha256": "b099357b6f168115105b76a1408d7d18c30e4d857f9777e23732200be737ae64",
+    "required_facts": [
+      {
+        "id": "N06_F01",
+        "text": "2.4 GHz 支持20 MHz和40 MHz频宽",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 46,
+            "visual_verified": true,
+            "verification_method": "assistant_inspected_complete_original_pdf_page"
+          }
+        ]
+      },
+      {
+        "id": "N06_F02",
+        "text": "5 GHz 支持20 MHz、40 MHz和80 MHz频宽",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 46,
+            "visual_verified": true,
+            "verification_method": "assistant_inspected_complete_original_pdf_page"
+          }
+        ]
+      },
+      {
+        "id": "N06_F03",
+        "text": "开启智能家居 Wi-Fi 后2.4 GHz频宽只能配置20 MHz",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 46,
+            "visual_verified": true,
+            "verification_method": "assistant_inspected_complete_original_pdf_page"
+          }
+        ]
+      }
+    ],
+    "evaluation_notes": {
+      "scope_and_acceptance": "支持范围、推荐值、智能家居模式的强制限制是不同概念。这里问支持范围与条件限制，不强制要求补充手册的频宽推荐值。MHz是频宽，不能误写成GHz载波频率或Mbps吞吐率。",
+      "notes_are_not_metric_reference": true,
+      "notes_automatically_scored": false
+    },
+    "document_key": "RUI",
+    "document_id": "b099357b6f168115",
+    "document_title": "RG-EW1200G PRO ReyeeOS 1.261 用户手册",
+    "document_scope": "RG-EW1200G PRO，ReyeeOS 1.261，文档V1.0；仅在手册明确支持的工作模式内解释功能。",
+    "expected_behavior": "answer_from_specified_document",
+    "task_type": "single_turn_evidence_grounded_qa",
+    "difficulty": "intermediate",
+    "test_dimensions": [
+      "频段参数与条件限制",
+      "new_document_generalization"
+    ],
+    "question_fingerprint": "271c8720a9d62359960afac5bc785c5665b85883812f2c278bb2b07d9292f415",
+    "source_aliases": [
+      "锐捷_RG-EW1200G-PRO_ReyeeOS1.261_用户手册_V1.0.pdf"
+    ],
+    "reference_review": {
+      "method": "original_pdf_text_plus_complete_page_visual_review",
+      "review_date": "2026-11-01",
+      "independent_human_review": false,
+      "reviewed_pdf_pages": [
+        46
+      ],
+      "review_passes": [
+        "source_page_verification",
+        "question_answer_scope_consistency"
+      ]
+    },
+    "scope_evidence": []
+  },
+  {
+    "id": "N07",
+    "dataset_version": "new-manual-holdout-12-v1.1-20261101",
+    "split": "holdout",
+    "category": "功能模式与副作用",
+    "source": "锐捷_RG-EW1200G-PRO_ReyeeOS1.261_用户手册_V1.0.pdf",
+    "markdown_file": "锐捷_RG-EW1200G-PRO_ReyeeOS1.261_用户手册_V1.0.md",
+    "models": [
+      "RG-EW1200G PRO"
+    ],
+    "question": "根据锐捷 RG-EW1200G PRO 用户手册，“硬件加速”只在哪种工作模式下支持？开启后，对终端限速和智能流控分别有什么影响？",
+    "reference": "硬件加速仅在路由模式下支持；开启后，限制终端上网速度将失效，设备会关闭智能流控功能。",
+    "reference_pdf_pages": [
+      68
+    ],
+    "reference_printed_pages": [
+      "59"
+    ],
+    "reference_section": "5.2.15 开启硬件加速",
+    "expected_sources": [
+      "锐捷_RG-EW1200G-PRO_ReyeeOS1.261_用户手册_V1.0.pdf"
+    ],
+    "evidence_anchors": [
+      "本功能仅在路由模式下支持",
+      "开启硬件加速后，可以提高终端上网速度，但是限制终端上网速度将失效",
+      "开启硬件加速后，设备将关闭智能流控功能"
+    ],
+    "source_sha256": "b099357b6f168115105b76a1408d7d18c30e4d857f9777e23732200be737ae64",
+    "required_facts": [
+      {
+        "id": "N07_F01",
+        "text": "硬件加速仅在路由模式下支持",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 68,
+            "visual_verified": true,
+            "verification_method": "assistant_inspected_complete_original_pdf_page"
+          }
+        ]
+      },
+      {
+        "id": "N07_F02",
+        "text": "开启硬件加速后限制终端上网速度将失效",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 68,
+            "visual_verified": true,
+            "verification_method": "assistant_inspected_complete_original_pdf_page"
+          }
+        ]
+      },
+      {
+        "id": "N07_F03",
+        "text": "开启硬件加速后设备会关闭智能流控功能",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 68,
+            "visual_verified": true,
+            "verification_method": "assistant_inspected_complete_original_pdf_page"
+          }
+        ]
+      }
+    ],
+    "evaluation_notes": {
+      "scope_and_acceptance": "不要把同页前一节的端口流控当作本题的智能流控；不要求预测实际测速提升比例，也不能保证一定达到某个速率。",
+      "notes_are_not_metric_reference": true,
+      "notes_automatically_scored": false
+    },
+    "document_key": "RUI",
+    "document_id": "b099357b6f168115",
+    "document_title": "RG-EW1200G PRO ReyeeOS 1.261 用户手册",
+    "document_scope": "RG-EW1200G PRO，ReyeeOS 1.261，文档V1.0；仅在手册明确支持的工作模式内解释功能。",
+    "expected_behavior": "answer_from_specified_document",
+    "task_type": "single_turn_evidence_grounded_qa",
+    "difficulty": "basic",
+    "test_dimensions": [
+      "功能模式与副作用",
+      "new_document_generalization"
+    ],
+    "question_fingerprint": "25a9d39dba9a723f635af3c485b05eda31ca776c71314573ee202112c5823374",
+    "source_aliases": [
+      "锐捷_RG-EW1200G-PRO_ReyeeOS1.261_用户手册_V1.0.pdf"
+    ],
+    "reference_review": {
+      "method": "original_pdf_text_plus_complete_page_visual_review",
+      "review_date": "2026-11-01",
+      "independent_human_review": false,
+      "reviewed_pdf_pages": [
+        68
+      ],
+      "review_passes": [
+        "source_page_verification",
+        "question_answer_scope_consistency"
+      ]
+    },
+    "scope_evidence": []
+  },
+  {
+    "id": "N08",
+    "dataset_version": "new-manual-holdout-12-v1.1-20261101",
+    "split": "holdout",
+    "category": "配置文件操作步骤",
+    "source": "锐捷_RG-EW1200G-PRO_ReyeeOS1.261_用户手册_V1.0.pdf",
+    "markdown_file": "锐捷_RG-EW1200G-PRO_ReyeeOS1.261_用户手册_V1.0.md",
+    "models": [
+      "RG-EW1200G PRO"
+    ],
+    "question": "我已进入锐捷 RG-EW1200G PRO 的“备份与导入”页面。怎样把当前配置备份到电脑，再选择本地已有的备份文件导入？执行导入后，设备会发生什么？",
+    "reference": "点击“备份”，将配置文件下载到本地电脑。导入时先点击“浏览”，选择本地之前备份的配置文件，再点击“导入”；导入配置后设备将重启。",
+    "reference_pdf_pages": [
+      86
+    ],
+    "reference_printed_pages": [
+      "77"
+    ],
+    "reference_section": "5.7.4 配置备份与导入",
+    "expected_sources": [
+      "锐捷_RG-EW1200G-PRO_ReyeeOS1.261_用户手册_V1.0.pdf"
+    ],
+    "evidence_anchors": [
+      "配置备份：点击<备份>，将下载一个配置文件到本地",
+      "配置导入：点击<浏览>，在本地选择之前备份的配置文件，再点击<导入>",
+      "导入配置设备将重启"
+    ],
+    "source_sha256": "b099357b6f168115105b76a1408d7d18c30e4d857f9777e23732200be737ae64",
+    "required_facts": [
+      {
+        "id": "N08_F01",
+        "text": "点击备份将配置文件下载到本地",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 86,
+            "visual_verified": true,
+            "verification_method": "assistant_inspected_complete_original_pdf_page"
+          }
+        ]
+      },
+      {
+        "id": "N08_F02",
+        "text": "先点击浏览并选择本地之前备份的配置文件，再点击导入",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 86,
+            "visual_verified": true,
+            "verification_method": "assistant_inspected_complete_original_pdf_page"
+          }
+        ]
+      },
+      {
+        "id": "N08_F03",
+        "text": "导入配置后设备将重启",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 86,
+            "visual_verified": true,
+            "verification_method": "assistant_inspected_complete_original_pdf_page"
+          }
+        ]
+      }
+    ],
+    "evaluation_notes": {
+      "scope_and_acceptance": "问题已明确在目标页面内，不要求复述菜单路径。必答内容为备份文件下载到本地、浏览并选择本地备份文件后导入、导入后设备重启。未补充恢复出厂建议或版本差异风险，不应因此扣分；有依据且不与核心步骤冲突的补充可接受。同页截图提示版本差距过大可能导致配置信息丢失，并建议先恢复出厂再导入，这些不是本题必答项。不能把建议写成所有导入必须执行的条件，也不能泛化成所有配置文件都不能直接导入或都会丢失配置。",
+      "notes_are_not_metric_reference": true,
+      "notes_automatically_scored": false
+    },
+    "document_key": "RUI",
+    "document_id": "b099357b6f168115",
+    "document_title": "RG-EW1200G PRO ReyeeOS 1.261 用户手册",
+    "document_scope": "RG-EW1200G PRO，ReyeeOS 1.261，文档V1.0；仅在手册明确支持的工作模式内解释功能。",
+    "expected_behavior": "answer_from_specified_document",
+    "task_type": "single_turn_evidence_grounded_qa",
+    "difficulty": "basic",
+    "test_dimensions": [
+      "配置文件操作步骤",
+      "new_document_generalization"
+    ],
+    "question_fingerprint": "31f1aa1c34fc594e712a426d29400705be02adba7e9d9f2d8086cab033d58540",
+    "source_aliases": [
+      "锐捷_RG-EW1200G-PRO_ReyeeOS1.261_用户手册_V1.0.pdf"
+    ],
+    "reference_review": {
+      "method": "original_pdf_text_plus_complete_page_visual_review",
+      "review_date": "2026-11-01",
+      "independent_human_review": false,
+      "reviewed_pdf_pages": [
+        86
+      ],
+      "review_passes": [
+        "source_page_verification",
+        "question_answer_scope_consistency"
+      ],
+      "rubric_revision": {
+        "date": "2026-11-01",
+        "version": "new-manual-holdout-12-v1.1-20261101",
+        "reason": "Clarify equivalent answers, implicit question conditions and optional details; preserve PDF facts."
+      }
+    },
+    "scope_evidence": []
+  },
+  {
+    "id": "N09",
+    "dataset_version": "new-manual-holdout-12-v1.1-20261101",
+    "split": "holdout",
+    "category": "首次登录参数",
+    "source": "腾达_TEG5328F_Web配置指南.pdf",
+    "markdown_file": "腾达_TEG5328F_Web配置指南.md",
+    "models": [
+      "TEG5328F"
+    ],
+    "question": "按照腾达 TEG5328F 的 Web 配置指南，在交换机保持出厂配置时首次用电脑有线登录，电脑的 IP 地址和子网掩码该如何设置？浏览器应访问哪个管理地址，默认用户名与密码是什么？",
+    "reference": "将电脑IP设为192.168.0.X，其中X为2至254且该地址未被局域网其他设备占用，子网掩码为255.255.255.0；浏览器访问192.168.0.1。默认用户名和密码均为admin。",
+    "reference_pdf_pages": [
+      10
+    ],
+    "reference_printed_pages": [
+      "1"
+    ],
+    "reference_section": "1 登录Web管理页面 / 1.1 登录 / 步骤2至4",
+    "expected_sources": [
+      "腾达_TEG5328F_Web配置指南.pdf"
+    ],
+    "evidence_anchors": [
+      "电脑的IP地址可设为192.168.0.X（X为2~254，且未被局域网中其他设备占用）",
+      "子网掩码为255.255.255.0",
+      "交换机的管理IP地址（默认为192.168.0.1）",
+      "输入登录用户名及密码（默认都为admin）"
+    ],
+    "source_sha256": "52b426f9c7011ac8ee6d58c37ac305613579c9b27871d154c21356645729b922",
+    "required_facts": [
+      {
+        "id": "N09_F01",
+        "text": "电脑IP为192.168.0.X，X在2至254之间且地址未被其他设备占用",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 10,
+            "visual_verified": true,
+            "verification_method": "assistant_inspected_complete_original_pdf_page"
+          }
+        ]
+      },
+      {
+        "id": "N09_F02",
+        "text": "电脑子网掩码为255.255.255.0",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 10,
+            "visual_verified": true,
+            "verification_method": "assistant_inspected_complete_original_pdf_page"
+          }
+        ]
+      },
+      {
+        "id": "N09_F03",
+        "text": "默认管理地址为192.168.0.1",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 10,
+            "visual_verified": true,
+            "verification_method": "assistant_inspected_complete_original_pdf_page"
+          }
+        ]
+      },
+      {
+        "id": "N09_F04",
+        "text": "默认登录用户名与密码均为admin",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 10,
+            "visual_verified": true,
+            "verification_method": "assistant_inspected_complete_original_pdf_page"
+          }
+        ]
+      }
+    ],
+    "evaluation_notes": {
+      "scope_and_acceptance": "前提是该指南对应设备的出厂配置，不适用于已改管理IP或密码的设备。给出具体且未占用的192.168.0.2至254地址也可接受；不能只给同网段而漏掉掩码、管理地址或凭据。原始PDF部分汉字无法可靠机器提取，金标准根据整页图像核对，不根据缺失文本推断。",
+      "notes_are_not_metric_reference": true,
+      "notes_automatically_scored": false
+    },
+    "document_key": "TEN",
+    "document_id": "52b426f9c7011ac8",
+    "document_title": "三层网管型交换机Web配置指南",
+    "document_scope": "指南适用于TEG5328P-24-410W与TEG5328F，正文通常以TEG5328P-24-410W为例。本题只用共同的登录、账户、配置保存与VLAN说明，不把示例机型的PoE能力归给TEG5328F。",
+    "expected_behavior": "answer_from_specified_document",
+    "task_type": "single_turn_evidence_grounded_qa",
+    "difficulty": "intermediate",
+    "test_dimensions": [
+      "首次登录参数",
+      "new_document_generalization"
+    ],
+    "question_fingerprint": "a17dc0152543fcc8cea3533bf72a0db3c9d42d6b5cb09d2977323ec2101fbcf9",
+    "source_aliases": [
+      "腾达_TEG5328F_Web配置指南.pdf"
+    ],
+    "reference_review": {
+      "method": "original_pdf_text_plus_complete_page_visual_review",
+      "review_date": "2026-11-01",
+      "independent_human_review": false,
+      "reviewed_pdf_pages": [
+        10
+      ],
+      "review_passes": [
+        "source_page_verification",
+        "question_answer_scope_consistency"
+      ]
+    },
+    "scope_evidence": [
+      {
+        "kind": "text",
+        "pdf_page": 3,
+        "visual_verified": true
+      },
+      {
+        "kind": "table",
+        "pdf_page": 3,
+        "row": "TEG5328F",
+        "column": "型号",
+        "visual_verified": true
+      }
+    ]
+  },
+  {
+    "id": "N10",
+    "dataset_version": "new-manual-holdout-12-v1.1-20261101",
+    "split": "holdout",
+    "category": "账户角色与权限边界",
+    "source": "腾达_TEG5328F_Web配置指南.pdf",
+    "markdown_file": "腾达_TEG5328F_Web配置指南.md",
+    "models": [
+      "TEG5328F"
+    ],
+    "question": "根据腾达 TEG5328F Web 配置指南，我想给运维人员一个能修改配置、但不能升级软件、恢复出厂或管理用户的账户，应选择哪种用户类型？它与“普通用户”的权限有什么区别？",
+    "reference": "应选择“操作用户”（手册正文也称“普通操作用户”）。操作用户可进行除软件升级、恢复出厂设置、管理用户之外的所有操作；“普通用户”是查询用户，只能查询交换机配置，不能承担上述配置修改工作。",
+    "reference_pdf_pages": [
+      84
+    ],
+    "reference_printed_pages": [
+      "75"
+    ],
+    "reference_section": "8 设备管理 / 8.1 用户管理",
+    "expected_sources": [
+      "腾达_TEG5328F_Web配置指南.pdf"
+    ],
+    "evidence_anchors": [
+      "操作用户",
+      "普通操作用户，可以进行除软件升级、恢复出厂设置、管理用户以外的所有操作",
+      "普通查询用户，只能进行交换机配置查询"
+    ],
+    "source_sha256": "52b426f9c7011ac8ee6d58c37ac305613579c9b27871d154c21356645729b922",
+    "required_facts": [
+      {
+        "id": "N10_F01",
+        "text": "应选择操作用户这一账户类型",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 84,
+            "visual_verified": true,
+            "verification_method": "assistant_inspected_complete_original_pdf_page"
+          }
+        ]
+      },
+      {
+        "id": "N10_F02",
+        "text": "操作用户可进行除软件升级、恢复出厂设置、管理用户以外的所有操作",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 84,
+            "visual_verified": true,
+            "verification_method": "assistant_inspected_complete_original_pdf_page"
+          }
+        ]
+      },
+      {
+        "id": "N10_F03",
+        "text": "普通用户只能查询交换机配置",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 84,
+            "visual_verified": true,
+            "verification_method": "assistant_inspected_complete_original_pdf_page"
+          }
+        ]
+      }
+    ],
+    "evaluation_notes": {
+      "scope_and_acceptance": "“操作用户”和手册正文中的“普通操作用户”为本题可接受的同义表述；它们不同于只能查询配置的“普通用户”。需正确选择角色并说明与查询用户的区别。问题已给定三类禁止操作，回答不必机械重复它们，但不得声称该角色可以升级软件、恢复出厂或管理用户。若复述权限范围，三类禁止操作必须正确。本题不询问账户数量，不要求补充最多8个用户。",
+      "notes_are_not_metric_reference": true,
+      "notes_automatically_scored": false
+    },
+    "document_key": "TEN",
+    "document_id": "52b426f9c7011ac8",
+    "document_title": "三层网管型交换机Web配置指南",
+    "document_scope": "指南适用于TEG5328P-24-410W与TEG5328F，正文通常以TEG5328P-24-410W为例。本题只用共同的登录、账户、配置保存与VLAN说明，不把示例机型的PoE能力归给TEG5328F。",
+    "expected_behavior": "answer_from_specified_document",
+    "task_type": "single_turn_evidence_grounded_qa",
+    "difficulty": "intermediate",
+    "test_dimensions": [
+      "账户角色与权限边界",
+      "new_document_generalization"
+    ],
+    "question_fingerprint": "359cbc6d4342732cd9ffebdecccf02ec6ba0b2b2ed415a64ad89749a6613cbd2",
+    "source_aliases": [
+      "腾达_TEG5328F_Web配置指南.pdf"
+    ],
+    "reference_review": {
+      "method": "original_pdf_text_plus_complete_page_visual_review",
+      "review_date": "2026-11-01",
+      "independent_human_review": false,
+      "reviewed_pdf_pages": [
+        84
+      ],
+      "review_passes": [
+        "source_page_verification",
+        "question_answer_scope_consistency"
+      ],
+      "rubric_revision": {
+        "date": "2026-11-01",
+        "version": "new-manual-holdout-12-v1.1-20261101",
+        "reason": "Clarify equivalent answers, implicit question conditions and optional details; preserve PDF facts."
+      }
+    },
+    "scope_evidence": [
+      {
+        "kind": "text",
+        "pdf_page": 3,
+        "visual_verified": true
+      },
+      {
+        "kind": "table",
+        "pdf_page": 3,
+        "row": "TEG5328F",
+        "column": "型号",
+        "visual_verified": true
+      }
+    ]
+  },
+  {
+    "id": "N11",
+    "dataset_version": "new-manual-holdout-12-v1.1-20261101",
+    "split": "holdout",
+    "category": "页面生效与全局保存",
+    "source": "腾达_TEG5328F_Web配置指南.pdf",
+    "markdown_file": "腾达_TEG5328F_Web配置指南.md",
+    "models": [
+      "TEG5328F"
+    ],
+    "question": "在腾达 TEG5328F 的 Web 管理页面中，我修改配置后已点当前页面的“确定”。按指南，重启交换机前还需要做什么，才能避免配置丢失？这个操作与“确定”有什么区别？",
+    "reference": "重启前还应点击页面右上角的“保存配置”，进行全局保存，以免配置信息丢失。“确定”用于保存当前页面配置并使其生效，与重启前要求的全局保存不是同一个操作。",
+    "reference_pdf_pages": [
+      14,
+      95
+    ],
+    "reference_printed_pages": [
+      "5",
+      "86"
+    ],
+    "reference_section": "2.2 常用元素 / 确定；8.4 管理维护 / 重启交换机注意事项",
+    "expected_sources": [
+      "腾达_TEG5328F_Web配置指南.pdf"
+    ],
+    "evidence_anchors": [
+      "重启前，先点击页面右上角的保存配置进行全局保存，以免配置信息丢失",
+      "用于保存当前页面配置，并使配置生效"
+    ],
+    "source_sha256": "52b426f9c7011ac8ee6d58c37ac305613579c9b27871d154c21356645729b922",
+    "required_facts": [
+      {
+        "id": "N11_F01",
+        "text": "重启前点击页面右上角的保存配置进行全局保存，以免配置丢失",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 95,
+            "visual_verified": true,
+            "verification_method": "assistant_inspected_complete_original_pdf_page"
+          }
+        ]
+      },
+      {
+        "id": "N11_F02",
+        "text": "确定仅用于保存当前页面配置并使配置生效，与所需全局保存不同",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 14,
+            "visual_verified": true,
+            "verification_method": "assistant_inspected_complete_original_pdf_page",
+            "row": "确定",
+            "column": "说明"
+          }
+        ]
+      }
+    ],
+    "evaluation_notes": {
+      "scope_and_acceptance": "必须区分当前页面确定与右上角全局保存，不能用下载备份到电脑替代全局保存。不宣称所有其他品牌或当前固件均采用此规则。",
+      "notes_are_not_metric_reference": true,
+      "notes_automatically_scored": false
+    },
+    "document_key": "TEN",
+    "document_id": "52b426f9c7011ac8",
+    "document_title": "三层网管型交换机Web配置指南",
+    "document_scope": "指南适用于TEG5328P-24-410W与TEG5328F，正文通常以TEG5328P-24-410W为例。本题只用共同的登录、账户、配置保存与VLAN说明，不把示例机型的PoE能力归给TEG5328F。",
+    "expected_behavior": "answer_from_specified_document",
+    "task_type": "single_turn_evidence_grounded_qa",
+    "difficulty": "intermediate",
+    "test_dimensions": [
+      "页面生效与全局保存",
+      "new_document_generalization"
+    ],
+    "question_fingerprint": "4dfb211359e45612a9b89df8f94b5ce2eddf57838fad45d8c4cb9888c7089e46",
+    "source_aliases": [
+      "腾达_TEG5328F_Web配置指南.pdf"
+    ],
+    "reference_review": {
+      "method": "original_pdf_text_plus_complete_page_visual_review",
+      "review_date": "2026-11-01",
+      "independent_human_review": false,
+      "reviewed_pdf_pages": [
+        14,
+        95
+      ],
+      "review_passes": [
+        "source_page_verification",
+        "question_answer_scope_consistency"
+      ]
+    },
+    "scope_evidence": [
+      {
+        "kind": "text",
+        "pdf_page": 3,
+        "visual_verified": true
+      },
+      {
+        "kind": "table",
+        "pdf_page": 3,
+        "row": "TEG5328F",
+        "column": "型号",
+        "visual_verified": true
+      }
+    ]
+  },
+  {
+    "id": "N12",
+    "dataset_version": "new-manual-holdout-12-v1.1-20261101",
+    "split": "holdout",
+    "category": "VLAN表格与类型对照",
+    "source": "腾达_TEG5328F_Web配置指南.pdf",
+    "markdown_file": "腾达_TEG5328F_Web配置指南.md",
+    "models": [
+      "TEG5328F"
+    ],
+    "question": "根据腾达 TEG5328F Web 配置指南，Access 和 Trunk 两种端口类型在允许的 VLAN 数量和常用连接对象上有什么区别？",
+    "reference": "Access端口只属于一个VLAN，一般用于连接电脑等用户终端；Trunk端口允许多个VLAN通过，可以接收和发送多个VLAN的报文，常用于交换机之间的连接。",
+    "reference_pdf_pages": [
+      26
+    ],
+    "reference_printed_pages": [
+      "17"
+    ],
+    "reference_section": "4.2.2 配置VLAN / 端口成员参数说明 / 链路类型",
+    "expected_sources": [
+      "腾达_TEG5328F_Web配置指南.pdf"
+    ],
+    "evidence_anchors": [
+      "Access：只属于一个VLAN",
+      "一般用于连接用户终端设备（如计算机）",
+      "Trunk：允许多个VLAN通过，可以接收和发送多个VLAN的报文",
+      "常用于交换机之间级联的端口"
+    ],
+    "source_sha256": "52b426f9c7011ac8ee6d58c37ac305613579c9b27871d154c21356645729b922",
+    "required_facts": [
+      {
+        "id": "N12_F01",
+        "text": "Access端口只属于一个VLAN",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 26,
+            "visual_verified": true,
+            "verification_method": "assistant_inspected_complete_original_pdf_page",
+            "row": "链路类型 / Access",
+            "column": "说明"
+          }
+        ]
+      },
+      {
+        "id": "N12_F02",
+        "text": "Access端口一般连接电脑等用户终端",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 26,
+            "visual_verified": true,
+            "verification_method": "assistant_inspected_complete_original_pdf_page",
+            "row": "链路类型 / Access",
+            "column": "说明"
+          }
+        ]
+      },
+      {
+        "id": "N12_F03",
+        "text": "Trunk端口允许多个VLAN通过并收发多个VLAN的报文",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 26,
+            "visual_verified": true,
+            "verification_method": "assistant_inspected_complete_original_pdf_page",
+            "row": "链路类型 / Trunk",
+            "column": "说明"
+          }
+        ]
+      },
+      {
+        "id": "N12_F04",
+        "text": "Trunk端口常用于交换机之间的连接",
+        "evidence": [
+          {
+            "kind": "text",
+            "pdf_page": 26,
+            "visual_verified": true,
+            "verification_method": "assistant_inspected_complete_original_pdf_page",
+            "row": "链路类型 / Trunk",
+            "column": "说明"
+          }
+        ]
+      }
+    ],
+    "evaluation_notes": {
+      "scope_and_acceptance": "两类端口的VLAN数量和常见用途必须对应正确。“一般”“常用”不是绝对禁止其他接法；手册也有Hybrid类型，不能说交换机之间唯一允许使用Trunk。本题不要求给出Tag转发规则。",
+      "notes_are_not_metric_reference": true,
+      "notes_automatically_scored": false
+    },
+    "document_key": "TEN",
+    "document_id": "52b426f9c7011ac8",
+    "document_title": "三层网管型交换机Web配置指南",
+    "document_scope": "指南适用于TEG5328P-24-410W与TEG5328F，正文通常以TEG5328P-24-410W为例。本题只用共同的登录、账户、配置保存与VLAN说明，不把示例机型的PoE能力归给TEG5328F。",
+    "expected_behavior": "answer_from_specified_document",
+    "task_type": "single_turn_evidence_grounded_qa",
+    "difficulty": "basic",
+    "test_dimensions": [
+      "VLAN表格与类型对照",
+      "new_document_generalization"
+    ],
+    "question_fingerprint": "4e551e7ea9e017e2befbd3af032bf740ea5093fccff4c3669d01d13615b71caa",
+    "source_aliases": [
+      "腾达_TEG5328F_Web配置指南.pdf"
+    ],
+    "reference_review": {
+      "method": "original_pdf_text_plus_complete_page_visual_review",
+      "review_date": "2026-11-01",
+      "independent_human_review": false,
+      "reviewed_pdf_pages": [
+        26
+      ],
+      "review_passes": [
+        "source_page_verification",
+        "question_answer_scope_consistency"
+      ]
+    },
+    "scope_evidence": [
+      {
+        "kind": "text",
+        "pdf_page": 3,
+        "visual_verified": true
+      },
+      {
+        "kind": "table",
+        "pdf_page": 3,
+        "row": "TEG5328F",
+        "column": "型号",
+        "visual_verified": true
+      }
+    ]
+  }
+]

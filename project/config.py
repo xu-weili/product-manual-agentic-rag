@@ -1,0 +1,88 @@
+import os
+
+# 数据目录
+_BASE_DIR = os.path.dirname(os.path.dirname(__file__))
+
+MARKDOWN_DIR = os.path.join(_BASE_DIR, "markdown_docs")
+PARENT_STORE_PATH = os.path.join(_BASE_DIR, "parent_store")
+QDRANT_DB_PATH = os.path.join(_BASE_DIR, "qdrant_db")
+
+# Qdrant
+CHILD_COLLECTION = "document_child_chunks"
+SPARSE_VECTOR_NAME = "sparse"
+
+# 模型
+DENSE_MODEL = "batiai/qwen3-embedding:0.6b"
+SPARSE_MODEL = "Qdrant/bm25"
+SPARSE_IMPL = "bigram_bm25"  # 中文二元组 BM25；兼容后端可选 fastembed
+SPARSE_STATS_PATH = os.path.join(_BASE_DIR, "sparse_stats.json")
+SPARSE_REFERENCE_AVGDL = 128.0  # 新索引默认值；已有索引沿用持久化基准
+LLM_MODEL = os.getenv("MODEL_NAME", "deepseek-v4.1-flash-1017")
+JUDGE_MODEL = os.getenv("JUDGE_MODEL_NAME") or os.getenv("EVAL_JUDGE_MODEL") or "deepseek-v4.1-flash-1017"
+LLM_TEMPERATURE = 0
+LLM_SEED = 42
+
+# OpenAI 兼容 API
+OPENAI_API_KEY = os.getenv("OPENAI_API_KEY", "")
+OPENAI_BASE_URL = os.getenv("OPENAI_BASE_URL", "")
+
+# 检索与重排序
+RETRIEVAL_SCORE_THRESHOLD = None  # RRF 分数采用排序尺度
+RETRIEVAL_CANDIDATE_K = 30
+DEFAULT_RETRIEVAL_K = 7
+MAX_RETRIEVAL_RESULTS = 20
+
+RERANK_ENABLED = True
+RERANK_MODEL_ID = "Xenova/bge-reranker-base"
+RERANK_MODEL_REVISION = "cbd4c47f870c4bb77534e06b8853de9c6e958b82"
+RERANK_MODEL_FILE = "onnx/model_quantized.onnx"
+RERANK_MODEL_SHA256 = "dd98f3e67837d23210a6b7550c08cced4f61845b940ac45be3565840a10f3244"
+RERANK_MODEL_PATH = os.path.join(_BASE_DIR, "models", "bge-reranker-base-int8")
+RERANK_MAX_LENGTH = 512
+RERANK_QUERY_MAX_TOKENS = 128
+RERANK_WINDOW_OVERLAP = 64
+RERANK_BATCH_SIZE = 2
+RERANK_THREADS = 4
+RERANK_CACHE_MAX_ENTRIES = 32  # 整组候选评分缓存；0 为关闭
+CHILD_CHUNK_SEPARATOR = "\n\n<CHILD_CHUNK_BOUNDARY>\n\n"
+
+# Agent 执行与上下文
+RESEARCH_CONTROL_ENABLED = True
+CONSERVATIVE_TASK_MERGE_ENABLED = True  # 仅合并已核验的相邻故障项
+MAX_NO_NEW_EVIDENCE_ROUNDS = 2
+MAX_TOOL_CALLS = 5
+MAX_ITERATIONS = 6
+GRAPH_RECURSION_LIMIT = 50
+MAIN_HISTORY_MESSAGES_TO_KEEP = 4
+SCOPE_CATALOG_MAX_CARDS = 64
+SCOPE_CARD_EXCERPT_CHARS = 320
+SCOPE_ANALYSIS_REPAIR_ATTEMPTS = 1
+QUERY_ANALYSIS_FORMAT_REPAIR_ATTEMPTS = 1  # 查询分析共享的格式纠正预算
+QUERY_ANALYSIS_MAX_TOKENS = None
+QUERY_ANALYSIS_RAW_LOG_DIR = os.path.join(_BASE_DIR, "logs", "query_analysis")
+QUERY_ANALYSIS_RAW_LOG_MAX_CHARS = 32768
+QUERY_ANALYSIS_RAW_LOG_MAX_FILES = 40
+BASE_TOKEN_THRESHOLD = 4000
+TOKEN_GROWTH_FACTOR = 0.9
+
+# 执行日志
+EXECUTION_LOGGING_ENABLED = True
+EXECUTION_LOG_MAX_CHARS = 1200
+EXECUTION_LOG_USE_COLOR = True
+
+# 文档切分
+CHILD_CHUNK_SIZE = 500
+CHILD_CHUNK_OVERLAP = 100
+MIN_PARENT_SIZE = 2000
+MAX_PARENT_SIZE = 4000
+HEADERS_TO_SPLIT_ON = [
+    ("#", "H1"),
+    ("##", "H2"),
+    ("###", "H3")
+]
+
+# 可选 Langfuse
+LANGFUSE_ENABLED = os.environ.get("LANGFUSE_ENABLED", "false").lower() == "true"
+LANGFUSE_PUBLIC_KEY = os.environ.get("LANGFUSE_PUBLIC_KEY", "")
+LANGFUSE_SECRET_KEY = os.environ.get("LANGFUSE_SECRET_KEY", "")
+LANGFUSE_BASE_URL = os.environ.get("LANGFUSE_BASE_URL", "http://localhost:3000")
