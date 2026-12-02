@@ -33,3 +33,7 @@ diagnostics/
 .artifacts/
 .codex/
 .tmp/
+
+# 仅发布配套示例手册，其他 PDF 仍忽略。
+!/data/manuals/*.pdf
+!/data/manuals/*.PDF

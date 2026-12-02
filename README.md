@@ -51,7 +51,7 @@ python project/scripts/prepare_reranker.py --download
 .\start.ps1
 ```
 
-打开 [本地界面](http://127.0.0.1:7860)，上传手册即可提问。
+打开 [本地界面](http://127.0.0.1:7860)。仓库附带与评测题库对应的 [13 份产品手册 PDF](data/manuals/)。首次运行时，在“文档管理”页选择该目录下的 PDF，点击“添加到知识库”，等待入库完成后再提问；也可以上传自己的 PDF 或 Markdown。
 
 当前为本地单用户模式，重排序在 CPU 执行。知识库存储在本机，提问及检索片段会发送至配置的模型 API。可选 [Docker 配置](project/Dockerfile)，需连接外部 Ollama 并挂载重排序模型。
 
@@ -72,4 +72,4 @@ python project/scripts/prepare_reranker.py --download
 
 ## 许可
 
-源码采用 [MIT 许可证](LICENSE)，保留原版权声明。PDF 解析依赖 [PyMuPDF（AGPL／商业双重许可）](https://pymupdf.readthedocs.io/en/latest/about.html#license-and-copyright)，其余依赖和模型遵循各自许可。手册原文版权归原厂商所有，仓库不包含 PDF 原件或模型权重。
+源码采用 [MIT 许可证](LICENSE)，保留原版权声明。PDF 解析依赖 [PyMuPDF（AGPL／商业双重许可）](https://pymupdf.readthedocs.io/en/latest/about.html#license-and-copyright)，其余依赖和模型遵循各自许可。示例手册 PDF 的版权及使用要求以原文件声明为准，不适用本项目的 MIT 许可证；模型权重需另行下载。
